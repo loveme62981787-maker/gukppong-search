@@ -2,9 +2,9 @@
  "schema": 1,
  "updated": "2026-11-30",
  "cursor": {
-  "KR": 8,
-  "JP": 8,
-  "TW": 8
+  "KR": 0,
+  "JP": 0,
+  "TW": 0
  },
  "items": {
   "dymrsnOOCps": {
@@ -10563,7 +10563,92 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "단수이 지우펀 대만 여행 브이로그"
+  },
+  "qm1qjC2Fiyc": {
+   "id": "qm1qjC2Fiyc",
+   "title": "【海外の反応】イギリス家族が夢見た初めての日本｜子どもたちに贈られた奇跡のサプライズ",
+   "channel": "世界が見た日本",
+   "channel_id": "UCbxNI8FR_7vWM9fOFIBUC3Q",
+   "subs": null,
+   "views": 620608,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1016,
+   "published": "2026-07-24",
+   "first_seen": "2026-11-30",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "b137HqaS3B4": {
+   "id": "b137HqaS3B4",
+   "title": "【海外の反応】アメリカで突然日本が人気を集めている理由 | 日本旅行に行く本当の理由 | 日本へ旅行するアメリカ人の特徴",
+   "channel": "心に響くJAPAN",
+   "channel_id": "UC9nno-RvznKgbgCW8vfiH4g",
+   "subs": null,
+   "views": 326095,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1030,
+   "published": "2026-07-09",
+   "first_seen": "2026-11-30",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "fQLXZs8AL1Y": {
+   "id": "fQLXZs8AL1Y",
+   "title": "【海外の反応】世界中を旅してきたイギリス人一家が初めて来た日本｜ロンドンの歩道が汚く見えた",
+   "channel": "田中オリビア",
+   "channel_id": "UCHpdG9xE8TDOOetPgw0YNXg",
+   "subs": null,
+   "views": 1009076,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1114,
+   "published": "2026-09-09",
+   "first_seen": "2026-11-30",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "3ORbq7vzxFY": {
+   "id": "3ORbq7vzxFY",
+   "title": "【海外の反応】日本に来た海外の人達が必ず旅行プランに入れることは、、、#海外の反応",
+   "channel": "マイクの国際便",
+   "channel_id": "UCZ7CDkahkaTBxD4SVPRGYbw",
+   "subs": null,
+   "views": 111965,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1083,
+   "published": "2026-06-25",
+   "first_seen": "2026-11-30",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "vzOr3gZNj2Q": {
+   "id": "vzOr3gZNj2Q",
+   "title": "1월1일에 문 연 곳 찾기. 도쿄 한달살기(22)",
+   "channel": "박태원의 일기장 \bTaewonDiary",
+   "channel_id": "UCh39KwZgIiCeoSeCKswFx5w",
+   "subs": null,
+   "views": 4468,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1153,
+   "published": "2025-06-15",
+   "first_seen": "2026-11-30",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "대만 현지 체험 일상 한달살기"
   }
  },
- "collected_at": "2026-11-29T21:26:41Z"
+ "collected_at": "2026-11-30T10:31:37Z"
 }
