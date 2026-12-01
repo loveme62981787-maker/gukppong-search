@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -10648,7 +10648,75 @@
    "lf_country": "JP",
    "lf_basis": "ko_region",
    "lf_query": "대만 현지 체험 일상 한달살기"
+  },
+  "CPChbIgKU6U": {
+   "id": "CPChbIgKU6U",
+   "title": "후쿠오카 소도시 시골 여행🌳후쿠오카 여행인데 외국인 하나 없는 찐 일본인들의 여행지에서 감성 고민가와 온천 여행까지♨️",
+   "channel": "센님 Sennim",
+   "channel_id": "UCd1Wpsy9DpP521nPlRLq0PA",
+   "subs": null,
+   "views": 37131,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1287,
+   "published": "2026-01-27",
+   "first_seen": "2026-12-01",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 시골 체험"
+  },
+  "V5XPQIbiT9I": {
+   "id": "V5XPQIbiT9I",
+   "title": "Packing for Japan: What Tourists Get Wrong (From a Tour Guide)",
+   "channel": "PiQtour Japan",
+   "channel_id": "UCoC6YquSPNoXwJ9dZzL7_Ag",
+   "subs": null,
+   "views": 281930,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1286,
+   "published": "2025-12-26",
+   "first_seen": "2026-12-01",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Japan local experience"
+  },
+  "dZpUQggBqcE": {
+   "id": "dZpUQggBqcE",
+   "title": "【海外の反応】「日本人に聞くのが一番！」外国人の流行を無視した日本の食体験",
+   "channel": "気になる日本",
+   "channel_id": "UCBPjEKNN6JpuBKcf2fbVNJg",
+   "subs": null,
+   "views": 17320,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 880,
+   "published": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 旅行 体験"
+  },
+  "o2cz88Nsf5k": {
+   "id": "o2cz88Nsf5k",
+   "title": "【海外感動秘話】【生存確率0%】大国が日本に絶対に手を出せない理由。ハーバード大教授が明かす「日本人の恐るべき秘密」に外国人学生が号泣…",
+   "channel": "「海外の反応 日本」",
+   "channel_id": "UC3b8g2TloO63oFeW7npFzxw",
+   "subs": null,
+   "views": 34191,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 6124,
+   "published": "2026-11-12",
+   "first_seen": "2026-12-01",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 初めて 感動"
   }
  },
- "collected_at": "2026-11-30T10:31:37Z"
+ "collected_at": "2026-12-01T04:09:00Z"
 }
