@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -10716,7 +10716,92 @@
    "lf_country": "JP",
    "lf_basis": "foreign_title",
    "lf_query": "外国人 日本 初めて 感動"
+  },
+  "a_HUlZhYfPY": {
+   "id": "a_HUlZhYfPY",
+   "title": "나혼자 도쿄 여행.ᐟ🇯🇵 배낭 하나 들고 문구 쇼핑하러••🩷 예쁜거 하울도 잔뜩~🛍️",
+   "channel": "로즈하 ROSEHA",
+   "channel_id": "UCbqgVmgxLanKtuHcYSyYqkg",
+   "subs": null,
+   "views": 242570,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 3155,
+   "published": "2025-10-06",
+   "first_seen": "2026-12-02",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "n7S7E7Ym_XI": {
+   "id": "n7S7E7Ym_XI",
+   "title": "고난과 역경의 도쿄vlog (눈물나게 맛난 음식으로 치유한)",
+   "channel": "찰스엔터",
+   "channel_id": "UCCZ-gBdN59pF39tbm16xvdQ",
+   "subs": null,
+   "views": 1332083,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2563,
+   "published": "2025-12-16",
+   "first_seen": "2026-12-02",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "jnP26DJ4Eok": {
+   "id": "jnP26DJ4Eok",
+   "title": "Japanese React to \"Culture Shocks I experienced in the Philippines 필리핀에서 받은 문화 충격\"",
+   "channel": "Yoshi the Japanese Guy",
+   "channel_id": "UCeT1qAcQxLP6cEfbMe85QCQ",
+   "subs": null,
+   "views": 376928,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 720,
+   "published": "2021-04-27",
+   "first_seen": "2026-12-02",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners react Japan hospitality"
+  },
+  "rtvuyMdq0zI": {
+   "id": "rtvuyMdq0zI",
+   "title": "혼자 대만 타이베이 여행 🇹🇼 2박3일 최애 디저트추천 🍰 현지인 맛집까지 안가면 후회하는 핫플모음",
+   "channel": "고요비koyobi",
+   "channel_id": "UCASXEOh4LJxWdk2hZnsfNYw",
+   "subs": null,
+   "views": 264482,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1754,
+   "published": "2025-04-08",
+   "first_seen": "2026-12-02",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "타이베이 대만 여행 브이로그"
+  },
+  "XE0lajaSkl4": {
+   "id": "XE0lajaSkl4",
+   "title": "대만 자매여행 브이로그🇹🇼 | 예스진지 버스투어, 지우펀 야경, 스펀 천등 날리기✨ 타이베이 3박4일 마지막 이야기(feat. 호텔 단수😭)",
+   "channel": "김쪼렙",
+   "channel_id": "UCSnRKThHPgI3nxv4oaDyHMw",
+   "subs": null,
+   "views": 614,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 909,
+   "published": "2026-06-10",
+   "first_seen": "2026-12-02",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "단수이 지우펀 대만 여행 브이로그"
   }
  },
- "collected_at": "2026-12-01T04:09:00Z"
+ "collected_at": "2026-12-02T11:59:15Z"
 }
