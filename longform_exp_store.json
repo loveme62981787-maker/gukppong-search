@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "cursor": {
-  "KR": 8,
-  "JP": 8,
-  "TW": 8
+  "KR": 0,
+  "JP": 0,
+  "TW": 0
  },
  "items": {
   "dymrsnOOCps": {
@@ -10801,7 +10801,109 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "단수이 지우펀 대만 여행 브이로그"
+  },
+  "QEFNqozmQUE": {
+   "id": "QEFNqozmQUE",
+   "title": "The Chui Show: FILIPINO tries BEST KOREAN Street Food of SEOUL! 100 Hours of EATING in KOREA",
+   "channel": "The Chui Show",
+   "channel_id": "UCJX9p4c81NoZ4_TFME-yY6g",
+   "subs": null,
+   "views": 1538707,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 8926,
+   "published": "2024-09-07",
+   "first_seen": "2026-12-04",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigner Jeju Busan travel vlog"
+  },
+  "ztOSU863lWY": {
+   "id": "ztOSU863lWY",
+   "title": "「同じアジアなのに!!」中国旅行の生中継に世界が驚愕!!日本と中国を旅したドイツ人の映像が世界で恐怖された理由【海外の反応】【海外から見た日本】",
+   "channel": "海外から見た日本",
+   "channel_id": "UCfrOpKvZ9lBBY95lHN5vPUw",
+   "subs": null,
+   "views": 285288,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 996,
+   "published": "2026-09-22",
+   "first_seen": "2026-12-04",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "XyPEjyx5GNI": {
+   "id": "XyPEjyx5GNI",
+   "title": "【海外の反応】アメリカ人女性が日本旅行にばかりこだわる理由 | 日本旅行は特別だって?! | 日本人が知らない日本の本当の魅力",
+   "channel": "心に響くJAPAN",
+   "channel_id": "UC9nno-RvznKgbgCW8vfiH4g",
+   "subs": null,
+   "views": 259740,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 801,
+   "published": "2026-07-01",
+   "first_seen": "2026-12-04",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "RyBEb1PNnn8": {
+   "id": "RyBEb1PNnn8",
+   "title": "「日本のカッパ橋は大人の秘密基地だぞ！！！」ベテラン日本旅行客が次々にカッパ橋に沼るｗｗ→ハマりすぎる外国人が続出ｗ",
+   "channel": "【海外の反応】海外ネキの衝撃JAPAN",
+   "channel_id": "UC8d_A5O820dhr6iOistfruQ",
+   "subs": null,
+   "views": 18387,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 738,
+   "published": "2026-10-01",
+   "first_seen": "2026-12-04",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "jg805_2tocM": {
+   "id": "jg805_2tocM",
+   "title": "「よろしゅうおたの申します！」日本旅行中の外国人観光客が京都祇園の伝統行事を初めて目の当たりにして目を丸くする！祇園甲部 八朔 2026",
+   "channel": "Mr.Travel",
+   "channel_id": "UCIPL3O289KMC0nXFi3mrjLg",
+   "subs": null,
+   "views": 104421,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2770,
+   "published": "2026-08-01",
+   "first_seen": "2026-12-04",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "日本 旅行 外國人 體驗"
+  },
+  "uHNX2VtT980": {
+   "id": "uHNX2VtT980",
+   "title": "【海外の反応】日本人は外国人をどう見ている？豪州人父子が体験した日本の本当の姿",
+   "channel": "ニッポン余談",
+   "channel_id": "UC4celHRXZtceIANxlLWGdsw",
+   "subs": null,
+   "views": 2198,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1284,
+   "published": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "日本 旅行 外國人 體驗"
   }
  },
- "collected_at": "2026-12-02T11:59:15Z"
+ "collected_at": "2026-12-03T16:03:44Z"
 }
