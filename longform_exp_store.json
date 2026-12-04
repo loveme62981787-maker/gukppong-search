@@ -2,9 +2,9 @@
  "schema": 1,
  "updated": "2026-12-04",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -10903,7 +10903,24 @@
    "lf_country": "JP",
    "lf_basis": "foreign_title",
    "lf_query": "日本 旅行 外國人 體驗"
+  },
+  "Yv29-jUrO7g": {
+   "id": "Yv29-jUrO7g",
+   "title": "First Time in TOKYO, JAPAN 🇯🇵 | Shibuya Airbnb •  Travel Tips • Itinerary & Expenses | 4-Day Guide ♡",
+   "channel": "Ellyssa May Cedilla",
+   "channel_id": "UCSmNY1s8fFnlxq5hetnO8TQ",
+   "subs": null,
+   "views": 25037,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 3598,
+   "published": "2026-09-26",
+   "first_seen": "2026-12-04",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Japan local experience"
   }
  },
- "collected_at": "2026-12-03T16:03:44Z"
+ "collected_at": "2026-12-04T13:37:36Z"
 }
