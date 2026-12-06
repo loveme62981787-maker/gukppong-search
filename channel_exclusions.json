@@ -8,16 +8,29 @@
         "Danny and Diggy"
       ],
       "reason": "사용자 요청으로 사이트에서 제외 (2026-11-23)"
+    },
+    {
+      "id": "UC_qVkDhyZipFkS9nUS-b5-Q",
+      "handle": "@nandjinjapan",
+      "names": [
+        "Nicole and James in Japan",
+        "Nicole & James in Japan"
+      ],
+      "reason": "사용자 블랙리스트 제외 (2026-12-06)"
     }
   ],
   "video_ids": [
     "1pukmFkZJTg",
     "2oIbNMGMQtc",
     "5LoUtud7T30",
+    "7pxrlwlGXx8",
     "AQWzJtQRglk",
+    "I_ofHcLRT-E",
     "auYGI1Z_DHk",
+    "i1aBi-VLPrw",
     "j3TTYMbIROU",
     "jtX-0sGEtoM",
+    "kT-s_yz7KZo",
     "otRIB73EF6g"
   ]
 }
