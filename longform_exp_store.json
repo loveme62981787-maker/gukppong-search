@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -11651,7 +11651,92 @@
    "lf_country": "TW",
    "lf_basis": "foreign_title",
    "lf_query": "外國人 台灣 體驗 第一次"
+  },
+  "pvtmoDDaM00": {
+   "id": "pvtmoDDaM00",
+   "title": "전세계 외국인들은 한국여행에 열광중! 한국와서 가장 먼저 찾는 의외의 장소는？｜해외감동사연",
+   "channel": "온기너머",
+   "channel_id": "UCc1--vHbjCghdzEE-bZRTyg",
+   "subs": null,
+   "views": 7,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2311,
+   "published": "2026-11-21",
+   "first_seen": "2026-12-07",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 반응 친절"
+  },
+  "m7oVt1CAa7A": {
+   "id": "m7oVt1CAa7A",
+   "title": "한국에서 지갑 분실하고 모든 걸 포기했는데… 다시 온 연락에 놀란 외국인 여행자",
+   "channel": "거기서 왜 한국이?",
+   "channel_id": "UCUGQA2GdZ3UXZRjDftmi9xg",
+   "subs": null,
+   "views": 71,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1258,
+   "published": "2026-11-27",
+   "first_seen": "2026-12-07",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 반응 친절"
+  },
+  "SYFRKmDlH0s": {
+   "id": "SYFRKmDlH0s",
+   "title": "＂한국은 이미 미래에 살고 있다＂ 외국인들이 직접 겪고 충격받은 한국의 일상들｜해외감동사연",
+   "channel": "온기너머",
+   "channel_id": "UCc1--vHbjCghdzEE-bZRTyg",
+   "subs": null,
+   "views": 1242,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2539,
+   "published": "2026-11-16",
+   "first_seen": "2026-12-07",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 반응 친절"
+  },
+  "lDek90oxm2c": {
+   "id": "lDek90oxm2c",
+   "title": "최고의 맛집 찾아 떠난 일본 미식 여행 [일본1]",
+   "channel": "여행가 제이 [Traveler JAY]",
+   "channel_id": "UCxU8QX7IRRIW0VLuoWWoxbw",
+   "subs": null,
+   "views": 948163,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1218,
+   "published": "2023-11-21",
+   "first_seen": "2026-12-07",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "GM_QzKfDfUo": {
+   "id": "GM_QzKfDfUo",
+   "title": "대만 미녀와 밤문화 경험하다 이성 잃는 여행-[대만3]",
+   "channel": "시도 sido",
+   "channel_id": "UChFf1JrHBdsy3LS3m9cX89Q",
+   "subs": null,
+   "views": 83031,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 770,
+   "published": "2024-04-07",
+   "first_seen": "2026-12-07",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "외국인 대만 여행 체험"
   }
  },
- "collected_at": "2026-12-06T09:25:57Z"
+ "collected_at": "2026-12-06T21:28:48Z"
 }
