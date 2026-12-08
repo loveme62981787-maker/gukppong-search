@@ -106,7 +106,5 @@ test("위기·도움·자국비교 소재가 단순 먹방 단독 스크립트�
   assert.equal(rTwistFood.detail.foodOnly, false, "한입 반전 먹방은 단순 먹방 제외");
   assert.ok(rTwistFood.total > rFood.total, `twistFood=${rTwistFood.total} vs food=${rFood.total}`);
   assert.ok(rCrisis.detail.twistCore <= 18 && rCrisis.detail.crisisBonus <= 7);
-  assert.equal(rCrisis.detail.privacyCrisis, true);
-  assert.ok(rCrisis.flags.some(f => f.includes("얼굴")));
   assert.ok(rCrisis.total > rFood.total, `crisis=${rCrisis.total} vs food=${rFood.total}`);
 });

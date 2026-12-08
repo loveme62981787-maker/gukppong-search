@@ -12,7 +12,7 @@
       hi: "10분에 6개 이상 (반전·비교·교통·인정미가 고르게 등장)", lo: "사건·반전 없이 '맛있다' 반복·준비 잡담 위주"},
     {key: "reaction", label: "반응 강도", max: 15, desc: "말문 막힘·눈물·체류 연장 결심 같은 강한 감정 변화가 있는가 ('맛있다·예쁘다'는 중반응으로 하향)",
       hi: "'절대 2박 더 연장할래', '할 말을 잃었다', '눈물이 났다'", lo: "'맛있어요, 예뻐요'만 반복"},
-    {key: "twist", label: "반전·낙차·위기해소", max: 25, desc: "생각 뒤집힘·자국 비교 충격(최대 18점) + 돌발 위기→현지 도움 추가 보너스(최대 7점). ※ 응급실·파출소·아기 장면은 얼굴·신상을 가려도 이야기가 성립할 때만 가점",
+    {key: "twist", label: "반전·낙차·위기해소", max: 25, desc: "생각 뒤집힘·자국 비교 충격(최대 18점) + 돌발 위기→현지 도움 추가 보너스(최대 7점)",
       hi: "'기대 뒤집힘+가격/속도 비교(18점)' + '타이어 펑크 도움·파출소 환대(+7점)'", lo: "갈등·비교·위기 없이 코스만 순서대로 소개"},
     {key: "rarity", label: "소재 희소성", max: 15, desc: "흔한 서울·도쿄 코스가 아닌 지방·신선한 체험인가. 사건·비교·반전 없이 먹기만 하면 희소성 최대 6점 상한 (스린 야시장도 좋은 사건이 있으면 감점 면제)",
       hi: "울릉도·시코쿠·타이난/가오슝·닝샤/라오허제·안경/의료 체험", lo: "사건·반전 없이 먹기만 반복(상한 6점), 경복궁→명동 코스"},
@@ -118,9 +118,6 @@
     /(under|less than|in just|only)\s+(\d+|one|two|three|five|ten|fifteen)\s+(minutes?|mins?|seconds?|dollars?|bucks)/i,
     /(미국|유럽|영국|호주|중국|본국).{0,40}(비교|달러|분 ?만|초 ?만|무료|공짜|배)/
   ];
-  // 위기 가점 안전 조건: 응급실·파출소·아기 장면은 얼굴·신상·의료정보 보호 확인 경고
-  const PRIVACY_CRISIS_RE = /\b(baby|toddler|stroller|emergency room|hospital|clinic|police station|police officer|koban)\b|응급실|병원|파출소|아기|유모차/i;
-
   const SPONSOR_RE = /sponsor|promo code|use my code|discount code|link in (the )?description|#ad\b|paid partnership|affiliate|klook|hotels\.com|\bdji\b|osmo|booking\.com|thanks to .{0,30} for (sponsoring|making)/i;
   const SENSITIVE_RE = /dokdo|takeshima|liancourt|comfort women|prostitut|north korea|racis[tm]|homeless|terrorist/i;
   const PROFANITY_RE = /\b(fuck\w*|shit\w*|bitch\w*|bastard\w*|asshole\w*|cunt\w*)\b/gi;
@@ -239,10 +236,6 @@
     const cliche = count(lower, CLICHE) + shilinPenalty, rare = count(lower, RARE_PLACES);
     const shortStrong = p.sentences.filter(s => has(norm(s), STRONG) && s.split(/\s+/).length <= 10).length;
 
-    // 위기 가점 안전 조건 경고 (응급실·파출소·아기 장면: 얼굴·신상·의료정보 보호 확인)
-    const privacyCrisis = crisisN > 0 && PRIVACY_CRISIS_RE.test(p.clean);
-    if (privacyCrisis) flags.push("응급실·파출소·아기 장면이 있어요. 아이 얼굴·타인 신상·의료정보를 가려도 이야기가 성립할 때만 위기 가점을 인정하세요.");
-
     // 단순 먹방 상한 판별: 사건·비교·반전 없이 음식/카페 비중 >= 85%일 때만 희소성 최대 6점 상한 (고정 감점 폐지)
     const foodPts = perCat.filter(c => FOOD_ONLY_CAT_IDS.has(c.id)).reduce((a, c) => a + c.points, 0);
     const foodOnly = points > 0 && (foodPts / points >= 0.85) && twistN === 0 && crisisN === 0 && compareN === 0;
@@ -270,7 +263,7 @@
     return {
       total, grade: gradeOf(total), points: Math.round(points * 2) / 2, parts, perCat, quotes, flags,
       minutes: Math.round(minutes * 10) / 10, per10: Math.round(per10 * 10) / 10, words: p.words, sentences: p.sentences.length, lang,
-      detail: {strongN, midN, twistN, crisisN, compareN, twistCore, crisisBonus, foodOnly, privacyCrisis, negN, cliche, rare}
+      detail: {strongN, midN, twistN, crisisN, compareN, twistCore, crisisBonus, foodOnly, negN, cliche, rare}
     };
   }
 
