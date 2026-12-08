@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -11872,7 +11872,24 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "대만 현지 체험 일상 한달살기"
+  },
+  "9-Cm8wcHT8E": {
+   "id": "9-Cm8wcHT8E",
+   "title": "Korea🇰🇷 Vlog First Time In Seoul - I Was Shocked! 🇰🇷 ",
+   "channel": "Masti time vlog ",
+   "channel_id": "UCMye3afhPOHHMEueT9Anx9w",
+   "subs": null,
+   "views": 28,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 748,
+   "published": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigner first time Korea travel vlog"
   }
  },
- "collected_at": "2026-12-07T10:28:48Z"
+ "collected_at": "2026-12-08T03:10:26Z"
 }
