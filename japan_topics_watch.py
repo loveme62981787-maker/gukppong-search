@@ -31,37 +31,46 @@ MAX_ITEMS = 500
 
 # 주제 이름 -> (판별 정규식(JS·파이썬 공통 문법만 사용, 대소문자 무시), 설명)
 TOPICS = {
-    "👨‍👩‍👧 가족 첫 방일·서프라이즈": (
-        r"\bfamily\b(?!\s?mart)|\bparents?\b|\bmom\b|\bdad\b|\bmother\b|\bfather\b|grandparents?|grandma|grandpa|\bsurprise|first visit|"
-        r"가족|부모님|엄마|아빠|어머니|아버지|서프라이즈|첫 방일|家族|サプライズ",
-        "중위 9.5만 · 평균의 2.35배"),
-    "🍣 일식·첫입 리액션": (
-        r"sushi|ramen|wagyu|tempura|takoyaki|okonomiyaki|yakitori|udon|\bsoba\b|katsu|omakase|onigiri|japanese food|first bite|"
-        r"first time (trying|eating|tasting)|try(ing)? japanese|taste test|일식|스시|초밥|라멘|와규|첫입|첫 입|먹방|寿司|ラーメン",
-        "중위 7.4만 · 평균의 1.83배"),
+    "👶 아기·약자·가족 × 일본 대비": (
+        r"\bbaby\b|\btoddler\b|stroller|wheelchair|elderly|pregnant|\bfamily\b(?!\s?mart)|\bparents?\b|\bmom\b|\bdad\b|\bmother\b|\bfather\b|"
+        r"grandparents?|grandma|grandpa|\bsurprise|first visit|아기|유모차|휠체어|가족|부모님|엄마|아빠|서프라이즈|첫 방일|子連れ|赤ちゃん|家族|サプライズ",
+        "API 395만 뷰급 1순위 · 아기·가족·불편조건 × 일본 현장 대비"),
+    "🆚 타국 비교·서비스 충격·체류연장": (
+        r"after (china|europe|america|usa|paris|london)|compared to (home|america|europe|us|uk)|making glasses|jins|zoff|optician|eye exam|"
+        r"hospital.{0,20}japan|dentist.{0,20}japan|extend(ed|ing)? (my|our) stay|stay longer|don'?t want to leave|"
+        r"안경|병원|체류 연장|延泊|眼鏡|メガネ|病院|比較",
+        "API 213만~243만 뷰 · 타국 직후 비교 & 안경·병원·체류 연장 결심"),
+    "🚄 1장면 즉각 반응·접객·친절": (
+        r"shinkansen.{0,20}(passing|speed|fast|reaction)|omotenashi|hospitality|customer service|politeness|\bpolite\b|kindness|so kind|\bmanners\b|"
+        r"considerate|courtesy|lost (wallet|phone)|lost and found|stranger helped|접객|친절|배려|오모테나시|신칸센|おもてなし|新幹線",
+        "API 680만 쇼츠급 · 1장면 충격 반응 + 오모테나시·분실물"),
     "🏮 이자카야·밤 술자리": (
         r"izakaya|이자카야|\bsake\b|사케|nomihodai|bar hopping|yokocho|golden gai|nightlife|night out|highball|하이볼|술집|술자리|居酒屋|飲み会|"
         r"drinking in (japan|tokyo|osaka)",
         "중위 4.7만 · 평균의 1.16배"),
-    "🙇 접객·친절·배려": (
-        r"omotenashi|hospitality|customer service|politeness|\bpolite\b|kindness|so kind|\bmanners\b|considerate|courtesy|lost (wallet|phone)|"
-        r"lost and found|접객|친절|배려|오모테나시|서비스 정신|おもてなし",
-        "중위 4만 · 평균의 1.00배"),
+    "🍣 일식·첫입 리액션 (보조)": (
+        r"sushi|ramen|wagyu|tempura|takoyaki|okonomiyaki|yakitori|udon|\bsoba\b|katsu|omakase|onigiri|japanese food|first bite|"
+        r"first time (trying|eating|tasting)|try(ing)? japanese|taste test|일식|스시|초밥|라멘|와규|첫입|첫 입|먹방|寿司|ラーメン",
+        "보조 갈래 · 단순 먹방 단독 금지, 반전·장인정신 동반 시만 채택"),
 }
 QUERIES = {
-    "👨‍👩‍👧 가족 첫 방일·서프라이즈": [
-        "family first time in Japan", "parents first time Japan reaction", "surprising my family with a Japan trip", "family trip Japan vlog",
-        "bringing my parents to Japan", "grandparents first time Japan", "외국인 가족 첫 일본 방문", "일본 가족 여행 외국인 반응"],
-    "🍣 일식·첫입 리액션": [
-        "first time trying Japanese food reaction", "foreigners try Japanese food first time", "sushi first time reaction Japan",
-        "ramen in Japan first time reaction", "wagyu first time Japan", "외국인 일본 음식 첫 입 반응", "외국인 스시 처음 먹어봄 일본"],
+    "👶 아기·약자·가족 × 일본 대비": [
+        "traveling Japan with baby toddler subway", "Tokyo stroller baby foreigners shocked", "wheelchair accessible Japan reaction",
+        "family first time in Japan", "parents first time Japan reaction", "surprising my family with a Japan trip",
+        "외국인 아기 데리고 일본 지하철", "일본 가족 여행 외국인 반응"],
+    "🆚 타국 비교·서비스 충격·체류연장": [
+        "visiting Japan after China culture shock", "making glasses in Japan JINS Zoff shocked", "Japan hospital emergency room cost foreigner",
+        "extending my stay in Japan Kyoto", "Japan vs Europe America culture shock", "why I don't want to leave Japan",
+        "일본 안경 맞추기 외국인 충격", "일본 병원 외국인 반응"],
+    "🚄 1장면 즉각 반응·접객·친절": [
+        "Shinkansen passing platform foreigners reaction", "Japanese hospitality foreigners shocked", "omotenashi foreigners reaction",
+        "Japan customer service shocked tourist", "stranger helped me in Japan kindness", "lost wallet Japan returned tourist",
+        "외국인이 감동한 일본 친절", "일본 접객 서비스 외국인 반응"],
     "🏮 이자카야·밤 술자리": [
         "izakaya first time foreigner", "izakaya Japan night out foreigners", "Japanese bar hopping first time", "Golden Gai foreigners",
         "Omoide Yokocho foreigners", "Tokyo izakaya night drinking vlog", "nomihodai Japan foreigners", "외국인 일본 이자카야 체험"],
-    "🙇 접객·친절·배려": [
-        "Japanese hospitality foreigners shocked", "omotenashi foreigners reaction", "Japan customer service shocked tourist",
-        "politeness in Japan foreigners reaction", "kindness of Japanese people tourist", "lost wallet Japan returned tourist",
-        "외국인이 감동한 일본 친절", "일본 접객 서비스 외국인 반응"],
+    "🍣 일식·첫입 리액션 (보조)": [
+        "first time trying Japanese food reaction", "wagyu first time Japan reaction", "Japanese chef craftsmanship foreigners shocked"],
 }
 SORTS = ["EgIQAQ%3D%3D", "CAISBAgEEAE%3D", "CAMSAhAB"]  # 관련도순 / 이번 달 최신순 / 조회수순(전체 기간)
 JP_WORDS = ["japan", "japanese", "tokyo", "osaka", "kyoto", "hokkaido", "fukuoka", "okinawa", "일본", "도쿄", "오사카", "교토", "日本", "東京", "大阪", "京都"]

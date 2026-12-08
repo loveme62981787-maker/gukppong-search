@@ -83,3 +83,22 @@ test("영어가 아닌 스크립트는 정확도 경고", () => {
   const es = "Hola chicos hoy vamos a la calle y vamos a comer algo muy rico porque tenemos hambre y luego vamos a casa a descansar un poco. ".repeat(12);
   assert.ok(S.estimate(es, {}).flags.some(f => f.includes("영어")));
 });
+
+test("위기·도움·자국비교 소재가 단순 먹방 단독 스크립트보다 높은 점수를 받는다", () => {
+  const foodOnly = `
+  We went to Shilin night market and tried bubble tea and xiao long bao. It was delicious and tasty.
+  Then we ate beef noodle soup at Din Tai Fung. So good and yummy. The mango shaved ice was nice and sweet.
+  `.repeat(8);
+  const crisisCompare = `
+  We got a flat tire cycling around Tainan and a local rider made a U-turn and helped us fix it for free! I was speechless and crying.
+  Compared to back home in America where this costs $100, here in Taiwan it took under 5 minutes and was free.
+  We also traveled with our baby stroller on the MRT and strangers immediately offered us seats. I want to extend our stay.
+  `.repeat(6);
+  const rFood = S.estimate(foodOnly, {ver: "tw", minutes: 12});
+  const rCrisis = S.estimate(crisisCompare, {ver: "tw", minutes: 12});
+  assert.equal(rFood.detail.foodOnly, true);
+  assert.ok(rFood.flags.some(f => f.includes("단순 먹방")));
+  assert.ok(rCrisis.detail.crisisN > 0 && rCrisis.detail.compareN > 0);
+  assert.ok(rCrisis.parts.twist > rFood.parts.twist);
+  assert.ok(rCrisis.total > rFood.total, `crisis=${rCrisis.total} vs food=${rFood.total}`);
+});

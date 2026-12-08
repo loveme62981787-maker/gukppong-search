@@ -128,7 +128,7 @@ GROUPS = [
         ("올리브영 같은 드럭스토어", r"olive ?young|올리브영|health and beauty store|olive young haul|drug ?store.{0,10}korea", "Olive Young haul foreigners first time"),
         ("성형·피부과 접근성", r"plastic surgery|cosmetic surgery|dermatolog|skin (clinic|treatment)|성형|피부과|aesthetic clinic|botox|laser (treatment|clinic)|derma clinic", "foreigner dermatology skin clinic Korea cost"),
         ("미용실 가격과 속도", r"hair ?salon|haircut|hairdresser|\bperm\b|미용실|barber|hair (dye|color|colour)|salon.{0,10}(price|korea)", "foreigner hair salon Korea price haircut"),
-        ("안경점 당일 제작", r"glasses.{0,20}(korea|same.?day|cheap|made)|eyeglasses|optician|안경|same.?day (glasses|lenses)|optical shop", "foreigner glasses Korea same day made cheap"),
+        ("안경점 당일 제작", r"glasses.{0,20}(korea|same.?day|cheap|made|15 ?min|minutes)|eyeglasses|optician|안경|same.?day (glasses|lenses)|optical shop", "making glasses in Korea 15 minutes vs US foreigners shocked"),
         ("남성 그루밍·화장품", r"men'?s (grooming|skincare|makeup|cosmetics)|male (beauty|makeup|skincare)|남성 (화장품|그루밍|메이크업)|korean men.{0,15}(makeup|skincare|grooming)", "Korean men grooming makeup skincare foreigners"),
         ("온라인 쇼핑 반품 속도", r"return (policy|speed|process)|refund|반품|online shopping.{0,15}(return|korea)|coupang return|free returns?|easy return", "Korea online shopping return refund speed foreigners"),
     ]),
@@ -159,14 +159,14 @@ GROUPS = [
         ("국립박물관·무료 전시", r"national museum|국립중앙박물관|free (museum|exhibit|exhibition)|무료 전시|museum.{0,15}(free|korea)|museum of korea", "National Museum of Korea free exhibit foreigners"),
     ]),
     ("🎓 사회 시스템·교육", "설명이 필요한 주제 — 반응 인터뷰와 궁합이 좋다", [
-        ("교육열이 도시 분위기까지 만드는 점", r"education (fever|system|culture)|교육열|study hard|academic pressure|school culture|korean students|competition.{0,15}school", "Korean education system study culture foreigners reaction"),
+        ("교육열이 도시 분위기까지 만드는 점", r"education (fever|system|culture)|교육열|study hard|academic pressure|school culture|korean students|competition.{0,15}school|school.{0,15}vs (us|america)", "Korean school culture vs US foreigners shocked reaction"),
         ("수능 날 도시 전체가 반응하는 문화", r"suneung|수능|csat|college entrance exam|exam day|test day", "Suneung exam day Korea whole country foreigners"),
         ("학원가 풍경", r"hagwon|학원|cram school|academy district|daechi|대치|private academy|tutoring", "Korean hagwon cram school district foreigners"),
         ("DMZ처럼 분단 현실을 체감하는 특수성", r"\bdmz\b|demilitarized|panmunjom|판문점|분단|\bjsa\b|imjingak|임진각|dora observatory|north korea border", "DMZ tour foreigners Korea division"),
         ("군 복무", r"military service|군 복무|korean army|conscription|군대|enlist|national service|bts.{0,15}military", "Korean military service conscription foreigners react"),
         ("아파트 단지 중심의 생활 편의성", r"apartment (complex|life|living|tour)|아파트|korean apartment|apt complex|high.?rise (living|apartment)", "Korean apartment complex living convenience foreigners"),
         ("동네마다 병원·약국·편의점이 몰린 구조", r"everything (in|within) walking|walkable|within walking distance|병원.{0,6}약국.{0,6}편의점|clinic.{0,10}pharmacy.{0,10}convenience", "Korea neighborhood hospital pharmacy convenience store everywhere foreigners"),
-        ("의료보험·병원비", r"health ?insurance|의료보험|\bnhis\b|national health|건강보험|medical (bill|insurance|cost)|hospital (bill|cost)|병원비|cheap (healthcare|doctor)", "Korea national health insurance hospital bill foreigners"),
+        ("의료보험·병원비", r"health ?insurance|의료보험|\bnhis\b|national health|건강보험|medical (bill|insurance|cost)|hospital (bill|cost)|emergency room|\ber\b.{0,15}korea|응급실|병원비|cheap (healthcare|doctor)", "Korea emergency room hospital bill vs US foreigners shocked"),
         ("분리수거·쓰레기 종량제", r"recycling|분리수거|trash (bag|rules?|system)|garbage|쓰레기|종량제|waste (sorting|separation)|food waste|음식물", "Korea recycling trash bag rules foreigners"),
         ("본인인증·모바일 신분증", r"digital id|mobile id|본인인증|identity verification|모바일 신분증|real.?name (verification|system)|resident registration number", "Korea mobile ID identity verification foreigners"),
         ("전세라는 제도", r"jeonse|전세|key money|deposit.{0,10}rent|\bwolse\b|월세|rental system|housing deposit", "Korea jeonse rental system foreigners explained"),
@@ -177,11 +177,11 @@ GROUPS = [
         ("\"눈치\"가 생활 시스템으로 작동하는 점", r"nunchi|눈치|reading the room|read the (air|room)|social awareness", "nunchi Korean culture foreigners explained"),
         ("줄 서기 질서", r"queue|queuing|line(s)? up|줄 ?서|waiting in line|orderly|standing in line|줄서기", "Korea queue order waiting in line foreigners"),
         ("나이·호칭 문화 (형·누나·선배)", r"age (culture|hierarchy)|hyung|noona|sunbae|oppa|unnie|호칭|형|누나|선배|korean age", "Korean age culture hyung noona sunbae foreigners"),
-        ("덤·서비스로 나오는 정", r"jeong|free (extra|service)|덤|서비스로|extra food|bonus (food|side)|generous|ajumma|아줌마|이모", "Korean jeong generosity free service extra foreigners"),
+        ("덤·서비스로 나오는 정", r"jeong|free (extra|service)|덤|서비스로|extra food|bonus (food|side)|generous|ajumma|아줌마|이모|stranger helped|rural korea.{0,20}kind|시골.{0,10}인심", "rural Korea kindness stranger helped foreigners shocked"),
         ("처음 만나 나이부터 묻는 문화", r"asks? (my |your )?age|ask(ed|ing)? (me )?how old|how old are you|나이부터|나이 ?묻|age question|age.{0,10}first meeting", "Koreans ask your age first meeting foreigners"),
         ("커플 기념일·커플룩", r"couple (outfit|look|clothes|culture|anniversary|items?|ring)|커플룩|커플 기념일|100 days|matching outfit|anniversar", "Korean couple culture matching outfits anniversaries foreigners"),
         ("단체 사진 포즈", r"group photo|단체 ?사진|v sign|peace sign|photo pose|사진 포즈|selfie culture|photo spot", "Korean group photo pose V sign foreigners"),
-        ("배려석·자리 양보", r"give up (a |your |my )?seat|seat (for|offered)|자리 ?양보|배려석|offering (a )?seat|courtesy seat|priority seat", "Korea giving up seat subway culture foreigners"),
+        ("배려석·자리 양보", r"give up (a |your |my )?seat|seat (for|offered)|자리 ?양보|배려석|offering (a )?seat|courtesy seat|priority seat|baby|stroller|유모차", "traveling Korea with baby stroller subway kindness foreigners"),
     ]),
     ("🎤 K팝·팬덤·콘텐츠", "이미 검색량이 있는 갈래 — 진입은 쉽고 경쟁도 세다", [
         ("아이돌·팬덤·응원봉", r"idol|fandom|fan ?(club|culture)|light ?stick|응원봉|아이돌|팬덤|army bomb|blackpink|stray kids|newjeans|aespa|\btwice\b|seventeen|\bbts\b", "K-pop idol fandom lightstick foreigners experience"),
@@ -208,7 +208,7 @@ JP_WORDS = ["japan", "japanese", "tokyo", "osaka", "kyoto", "hokkaido", "okinawa
 WORDS = JP_WORDS if JP else KR_WORDS
 FOREIGN_VIEW = re.compile(r"foreigners?|tourists?|expats?|first time|react|reaction|\btry\b|\btried\b|trying|experience|living in|moved to|vlog|외국인|외국 ?사람|해외 ?(반응|네티즌|감동)|반응|체험|처음|첫|놀란|충격|감동", re.I)
 # 영어 강의·회화 교재형 영상은 외국인의 경험이 아니므로 제외 (수집과 사이트 분류에 모두 적용)
-EXCLUDE = r"영어 ?회화|회화 표현|english (lesson|conversation|phrases)|learn english|영어 ?공부|한국어 ?(강의|수업)|korean lesson|learn korean|일본어 ?(강의|수업|회화)|japanese (lesson|class|course|conversation|phrases)|learn japanese|keigo lesson|日本語.{0,4}(講座|レッスン)"
+EXCLUDE = r"영어 ?회화|회화 표현|english (lesson|conversation|phrases)|learn english|영어 ?공부|한국어 ?(강의|수업)|korean lesson|learn korean|일본어 ?(강의|수업|회화)|japanese (lesson|class|course|conversation|phrases)|learn japanese|keigo lesson|日本語.{0,4}(講座|レッスン)|스푸파|스트리트 ?푸드 ?파이터|백종원|원나잇 ?푸드트립|배틀트립"
 EXCLUDE_RE = re.compile(EXCLUDE, re.I)
 FILL = "--fill" in sys.argv   # 영상이 적은 꼭지(WEAK_MAX 미만)만 검색어를 늘려 더 깊게 찾아 기존 결과에 합친다 (검색 순위만으로 꼭지를 붙이지 않는다)
 WEAK_MAX = 8

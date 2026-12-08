@@ -27,17 +27,32 @@ SORTS = ["EgIQAQ%3D%3D", "CAISBAgEEAE%3D", "CAMSAhAB"]   # 관련도순 / 이번
 # 사이트(index.html)의 TW_RE·NONTW_RE 와 같은 기준
 TW_RE = re.compile(r"\btaiwan\b|taipei|kaohsiung|tainan|taichung|hualien|taitung|jiufen|shifen|alishan|sun moon lake|kenting|tamsui|danshui|ximending|shilin|raohe|台灣|臺灣|台湾|台北|高雄|台南|台中|花蓮|花莲|九份|대만|타이완|타이베이|가오슝|타이난|타이중|지우펀|đài loan|ไต้หวัน|taiw[aá]n|tai[wo]an|ta[iï]wan|taïwan", re.I)
 NONTW_RE = re.compile(r"strait|invasion|\bpla\b|military|\btsmc\b|\bchips?\b|semiconductor|election|president|geopolit|\bwar\b|missile|tariff|trump|biden|\bnews\b|breaking|해협|침공|군사|반도체|선거|대통령|지정학|台海|兩岸|两岸|解放軍|選舉|總統|\bguerre\b|\bchine\b|conflit|\bkrieg\b|\bguerra\b|\bchina\b.{0,12}\b(vs|versus|conflict|threat)|politique|elecciones|presidente|militar|\bchiny\b|ukraine|война", re.I)
-EXCLUDE_RE = re.compile(r"official (music )?video|lyrics|\bmv\b|full album|\bost\b|asmr|gameplay|walkthrough|trailer|react(s|ion)? to .*(song|mv|trailer)", re.I)
+EXCLUDE_RE = re.compile(
+    r"official (music )?video|lyrics|\bmv\b|full album|\bost\b|asmr|gameplay|walkthrough|trailer|"
+    r"react(s|ion)? to .*(song|mv|trailer)|스푸파|스트리트 ?푸드 ?파이터|백종원|원나잇 ?푸드트립|배틀트립|"
+    r"걸어서 세계속으로|세계테마기행|\b(kbs|mbc|sbs|tvn|jtbc|ytn)\b|연합뉴스|tv조선",
+    re.I,
+)
 
-TOPICS_EN = ["night market", "street food", "MRT subway", "bubble tea", "Jiufen", "Shifen sky lantern", "Taipei 101", "Alishan", "Sun Moon Lake", "Kenting", "Tainan food", "Taichung",
-             "Kaohsiung", "Hualien Taroko Gorge", "Taitung", "Beitou hot spring", "convenience store 7-Eleven", "scooter", "safe solo female", "cost of living", "moving to",
-             "expat life", "teaching English", "breakfast", "temple", "lantern festival", "Din Tai Fung", "beef noodle soup", "high speed rail", "Yilan", "Penghu", "Taroko",
-             "National Palace Museum", "Shilin night market", "Ximending", "Tamsui", "Elephant Mountain", "Cijin island", "Pingxi", "Lukang", "Taiwan vs", "hiking", "cycling around",
-             "road trip", "motorcycle", "cafes", "hotel stay", "weekend", "day trip from Taipei", "foreigners react", "first impressions", "honest thoughts", "culture shock", "kindness of locals"]
+TOPICS_EN = [
+    # 1순위: 위기·도움·인정미·약자 동반 (API 98만~166만 뷰 폭발 검증)
+    "flat tire cycling help", "lost helped by locals", "police station kindness", "wheelchair accessible",
+    "stranger helped me", "hospital emergency", "kindness of locals", "traveling with baby toddler",
+    # 2순위: 타국 비교·물가/속도 숫자·일상 시스템 충격 (API 63만~467만 뷰 검증)
+    "Taiwan vs Japan", "Taiwan vs Korea", "MRT subway clean order", "3am convenience store 7-Eleven",
+    "highway rest stop", "traditional Chinese characters", "free refill kindness", "cost of living vs US",
+    "safe solo female", "high speed rail", "cycling around", "moving to", "expat life", "culture shock",
+    # 3순위: 호감 야시장(닝샤·라오허제)·지방 도시·자연·온천 (스린·단순 카페/버블티 축소)
+    "Ningxia night market", "Raohe night market", "Tainan", "Kaohsiung", "Taitung", "Hualien Taroko Gorge",
+    "Taichung", "Yilan", "Penghu", "Lukang", "Alishan", "Sun Moon Lake", "Kenting", "Jiufen", "Shifen sky lantern",
+    "Beitou hot spring", "Tamsui", "Cijin island", "Pingxi", "Elephant Mountain", "National Palace Museum",
+    "scooter", "temple", "lantern festival", "hiking", "road trip", "motorcycle", "first impressions", "honest thoughts",
+]
 LEAD_EN = ["Taiwan {t}", "Taiwan {t} vlog", "I visited Taiwan {t}", "first time in Taiwan {t}"]
 QUERIES_OTHER = [
-    "대만 여행 브이로그", "타이베이 여행", "대만 야시장", "지우펀 여행", "대만 3박4일", "대만 맛집 투어", "대만 편의점", "타이중 여행", "가오슝 여행", "대만 외국인 반응", "대만 한달살기", "대만 혼자 여행",
-    "台湾旅行 vlog", "台北 食べ歩き", "台湾 夜市", "九份 旅行", "台湾 一人旅", "台湾 2泊3日", "台湾 コンビニ", "台中 旅行", "高雄 旅行", "台湾 初めて", "台湾 移住",
+    "대만 친절 감동", "대만 자전거 일주 도움", "대만 병원 응급실", "대만 물가 충격", "대만 외국인 반응", "대만 혼자 여행",
+    "대만 여행 브이로그", "타이베이 여행", "닝샤 야시장", "라오허제 야시장", "타이난 여행", "타이중 여행", "가오슝 여행", "대만 편의점", "대만 한달살기",
+    "台湾 親切 感動", "台湾 助けてくれた", "台湾 子連れ 旅行", "台湾旅行 vlog", "台湾 夜市", "台湾 一人旅", "台湾 コンビニ", "台中 旅行", "高雄 旅行", "台湾 初めて", "台湾 移住",
     "viaje a Taiwán vlog", "Taiwán qué ver", "mudarse a Taiwán", "voyage Taïwan vlog", "Taïwan que faire", "vivre à Taïwan", "เที่ยวไต้หวัน", "ไต้หวัน vlog", "du lịch Đài Loan", "Đài Loan vlog",
     "liburan ke Taiwan", "Taiwan vlog Indonesia", "Taiwan travel Filipino", "Taiwan trip Malaysia", "Taiwan Reise", "Tayvan gezisi", "Taiwan Indian vlog", "Taiwan travel Hindi", "Taiwan Telugu vlog",
 ]
