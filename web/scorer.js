@@ -6,30 +6,30 @@
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.GukScore = api;
 })(typeof self !== "undefined" ? self : this, function () {
-  // ---- 1) 점수 기준 (100점 — 2026-12-08 API 286편 실측 반영 업그레이드) ----
+  // ---- 1) 점수 기준 (100점 — 2026-12-08 API 286편 + Claude 4대 보완 반영) ----
   const RUBRIC = [
-    {key: "density", label: "포인트 밀도", max: 20, desc: "사건·대비·시스템 체험 포인트가 10분당 몇 개 나오는가 (단순 먹방 감탄 나열은 0.5 상한)",
-      hi: "10분에 6개 이상 (위기·도움·교통·물가 대비가 고르게 등장)", lo: "단순 먹방 '맛있다' 반복·준비 잡담 위주"},
+    {key: "density", label: "포인트 밀도", max: 20, desc: "사건·대비·시스템 체험 포인트가 10분당 몇 개 나오는가 (단순 먹방 반복은 0.5 상한, 한입 반전·비교 동반 시 1.0 인정)",
+      hi: "10분에 6개 이상 (반전·비교·교통·인정미가 고르게 등장)", lo: "사건·반전 없이 '맛있다' 반복·준비 잡담 위주"},
     {key: "reaction", label: "반응 강도", max: 15, desc: "말문 막힘·눈물·체류 연장 결심 같은 강한 감정 변화가 있는가 ('맛있다·예쁘다'는 중반응으로 하향)",
       hi: "'절대 2박 더 연장할래', '할 말을 잃었다', '눈물이 났다'", lo: "'맛있어요, 예뻐요'만 반복"},
-    {key: "twist", label: "반전·낙차·위기해소", max: 25, desc: "기대 반전 + 돌발 위기→현지 도움(펑크·응급실·파출소·아기/휠체어) + 자국 비교·구체 가격/속도 숫자 충격",
-      hi: "'자전거 펑크 나자 유턴해 고쳐줌', '1살 아기와 지하철', '1분 만에 상차림'", lo: "갈등·비교·위기 없이 코스만 순서대로 소개"},
-    {key: "rarity", label: "소재 희소성", max: 15, desc: "흔한 서울·도쿄·스린야시장·단독 먹방이 아니라 지방·신선한 상황·희소 체험인가 (단독 먹방 -6점)",
-      hi: "울릉도·시코쿠·타이난/가오슝·닝샤/라오허제·안경/응급실 체험", lo: "경복궁→명동, 스린 야시장, 단순 먹방 단독 영상"},
+    {key: "twist", label: "반전·낙차·위기해소", max: 25, desc: "생각 뒤집힘·자국 비교 충격(최대 18점) + 돌발 위기→현지 도움 추가 보너스(최대 7점). ※ 응급실·파출소·아기 장면은 얼굴·신상을 가려도 이야기가 성립할 때만 가점",
+      hi: "'기대 뒤집힘+가격/속도 비교(18점)' + '타이어 펑크 도움·파출소 환대(+7점)'", lo: "갈등·비교·위기 없이 코스만 순서대로 소개"},
+    {key: "rarity", label: "소재 희소성", max: 15, desc: "흔한 서울·도쿄 코스가 아닌 지방·신선한 체험인가. 사건·비교·반전 없이 먹기만 하면 희소성 최대 6점 상한 (스린 야시장도 좋은 사건이 있으면 감점 면제)",
+      hi: "울릉도·시코쿠·타이난/가오슝·닝샤/라오허제·안경/의료 체험", lo: "사건·반전 없이 먹기만 반복(상한 6점), 경복궁→명동 코스"},
     {key: "thumb", label: "썸네일·쇼츠화", max: 15, desc: "롱폼 썸네일과 파생 쇼츠로 바로 뽑히는 짧은 직접 인용구·충격 장면·숫자 대비가 있는가",
-      hi: "10단어 이내 강렬 인용구 + 위기/반전/숫자 비교 1장면", lo: "설명 위주 가이드, 쇼츠로 자를 결정적 순간 없음"},
+      hi: "10단어 이내 강렬 인용구 + 반전/비교/위기 1장면", lo: "설명 위주 가이드, 쇼츠로 자를 결정적 순간 없음"},
     {key: "favor", label: "호의 일관성", max: 10, desc: "영상 전체 흐름이 호의적인가. 불평·논란·광고 구간은 감점",
       hi: "불평이 거의 없고 '고마워요'·재방문 의사로 끝남", lo: "숙소 혹평·바가지·비하 발언·스폰서 구간"}
   ];
   const GRADES = [
-    {g: "S", min: 85, label: "바로 쓸 만한 소재 (롱폼+쇼츠 동시 폭발권)"},
-    {g: "A", min: 70, label: "좋은 소재 (구간 편집으로 더 좋아짐)"},
-    {g: "B", min: 55, label: "참고할 만한 소재 (손질 필요)"},
+    {g: "S", min: 82, label: "바로 쓸 만한 소재 (롱폼+쇼츠 동시 폭발권)"},
+    {g: "A", min: 68, label: "좋은 소재 (구간 편집으로 더 좋아짐)"},
+    {g: "B", min: 54, label: "참고할 만한 소재 (손질 필요)"},
     {g: "C", min: 0, label: "단독으로는 약함 (단순 먹방·장면만 컷으로)"}
   ];
   const gradeOf = n => (GRADES.find(x => n >= x.min) || GRADES[GRADES.length - 1]).g;
-  // 포인트 1개 = 외국인이 (a) 한국·일본·대만의 구체적 장면을 직접 겪고 (b) 놀람·감탄·비교·위기해소 반응을 보인 것. 단순 음식 감탄·약반응은 0.5개
-  const POINT_RULE = "외국인이 한국·일본·대만의 구체적 장면을 직접 겪고 놀람·비교·위기해소·강한 감동을 보인 것이 1개예요. 단순 먹방 감탄이나 약한 반응은 0.5개, 같은 장면의 반복은 1개로 합쳐요.";
+  // 포인트 1개 = 외국인이 (a) 한국·일본·대만의 구체적 장면을 직접 겪고 (b) 놀람·감탄·비교·반전·위기해소 반응을 보인 것. 단순 먹방 반복·약반응은 0.5개
+  const POINT_RULE = "외국인이 한국·일본·대만의 구체적 장면을 직접 겪고 놀람·비교·반전·위기해소를 보인 것이 1개예요. 먹방도 한입에 생각이 뒤집히면 1개, 반전 없이 '맛있다'만 반복하면 0.5개예요.";
 
   // ---- 2) 국뽕 포인트 갈래 (한국 12갈래 / 일본 12갈래 / 대만 12갈래) ----
   const FOOD_ONLY_CAT_IDS = new Set(["food", "cafe", "nightmarket_tw", "breakfast_tw", "tea_fruit_tw"]);
@@ -79,7 +79,6 @@
   };
 
   // ---- 3) 반응·반전·위기해소·자국비교·부정·주의 어휘 ----
-  // 단순 먹방 감탄사(delicious, so good 등)는 MEDIUM으로 하향, 행동결심·눈물·말문막힘 어휘 강화
   const STRONG = [
     "amazing", "incredible", "insane", "unbelievable", "best", "stunning", "breathtaking", "wow",
     "love it", "loved it", "obsessed", "perfect", "can't believe", "cannot believe", "never seen",
@@ -102,33 +101,36 @@
     /not expecting/, /to my surprise/, /surprisingly/, /turned out/,
     /i thought .{0,60}\bbut\b/, /expected .{0,60}\b(but|and)\b/, /plot twist/,
     /actually .{0,30}\b(better|good|amazing|great)\b/, /unexpected/, /(shocked|stunned)/,
-    /better than (i|we) (expected|thought)/, /changed my (mind|mind about)/, /i was wrong/
+    /better than (i|we) (expected|thought)/, /changed my (mind|mind about)/, /i was wrong/,
+    /thought i would hate/, /hated the smell.{0,40}(love|amazing|good|wow)/
   ];
-  // 신규 1: 돌발 위기·약자·불편 상황 → 현지 도움·배려 해소 (166만~395만 뷰급 핵심 신호)
+  // 돌발 위기·약자·불편 상황 → 현지 도움·배려 해소 (추가 최대 7점 보너스)
   const CRISIS_HELP = [
     /(flat tire|puncture|broke down|broken|stuck|trapped|lost my|lost our|got lost|missed the|wrong train|wrong bus|emergency|hospital|clinic|sick|injured|fever|rainstorm|pouring).{0,90}(help|helped|kind|saved|fixed|gave|free|drive|drove|took us|police|station|staff|local|stranger)/i,
     /(help|helped|saved|fixed|rescued|gave us|invited us|paid for|refused to take money|wouldn'?t let us pay).{0,60}(stranger|local|police|driver|owner|grandma|grandpa|staff|cyclist|rider)/i,
     /(baby|toddler|stroller|wheelchair|disabled|elderly|pregnant|60-?year|70-?year|80-?year).{0,80}(subway|train|bus|mrt|help|seat|kind|easy|accessible|amazed|shocked|cried|tears)/i,
     /(위기|펑크|고장|길 ?잃|응급실|병원|파출소|휠체어|유모차|아기).{0,50}(도움|도와|친절|감동|눈물|배려|무료)/
   ];
-  // 신규 2: 자국/타국 비교 + 구체 가격·속도·시간 숫자 충격
+  // 자국/타국 비교 + 구체 가격·속도·시간 숫자 충격 (생각 뒤집힘과 합쳐 최대 18점)
   const COMPARE_NUM = [
     /(compared to|back home|in (the )?(us|usa|uk|america|europe|canada|australia|france|germany|china|london|new york)|unlike (the )?(us|europe|home)|where i'?m from).{0,80}(\$\d+|\d+\s?(dollars?|bucks|euros?|pounds?|won|yen|ntd|minutes?|mins?|seconds?|hours?|times|%|percent)|free|cheap|fast|clean|safe)/i,
     /(\$\d+|\d+\s?(dollars?|bucks|euros?|pounds?|minutes?|mins?|seconds?|seconds? later|yen|won|ntd)).{0,60}(compared to|back home|in america|in the us|in europe|here it'?s|only cost|took only|within|less than)/i,
     /(under|less than|in just|only)\s+(\d+|one|two|three|five|ten|fifteen)\s+(minutes?|mins?|seconds?|dollars?|bucks)/i,
     /(미국|유럽|영국|호주|중국|본국).{0,40}(비교|달러|분 ?만|초 ?만|무료|공짜|배)/
   ];
+  // 위기 가점 안전 조건: 응급실·파출소·아기 장면은 얼굴·신상·의료정보 보호 확인 경고
+  const PRIVACY_CRISIS_RE = /\b(baby|toddler|stroller|emergency room|hospital|clinic|police station|police officer|koban)\b|응급실|병원|파출소|아기|유모차/i;
 
   const SPONSOR_RE = /sponsor|promo code|use my code|discount code|link in (the )?description|#ad\b|paid partnership|affiliate|klook|hotels\.com|\bdji\b|osmo|booking\.com|thanks to .{0,30} for (sponsoring|making)/i;
   const SENSITIVE_RE = /dokdo|takeshima|liancourt|comfort women|prostitut|north korea|racis[tm]|homeless|terrorist/i;
   const PROFANITY_RE = /\b(fuck\w*|shit\w*|bitch\w*|bastard\w*|asshole\w*|cunt\w*)\b/gi;
-  // 흔한 코스(희소성 감점) — 대만 스린야시장·단순 먹방 클리셰 보강
+  // 흔한 코스(희소성 감점) — 스린 야시장은 사건·반전 없을 때만 조건부 감점
   const CLICHE = [
     "myeongdong", "gyeongbokgung", "namsan", "n seoul tower", "hongdae", "gangnam", "itaewon", "dongdaemun",
     "shibuya", "shinjuku", "akihabara", "asakusa", "harajuku", "tokyo tower", "starfield",
-    "shilin", "shilin night market", "din tai fung", "bubble tea", "boba", "xiao long bao", "스린 야시장"
+    "din tai fung", "bubble tea", "boba", "xiao long bao"
   ];
-  // 덜 쓰인 지역·호감 로컬(희소성 가점) — 대만 지방·닝샤/라오허제 보강
+  const SHILIN_RE = /shilin|스린 ?야시장/i;
   const RARE_PLACES = [
     "jeonju", "gyeongju", "ulleung", "dokdo", "andong", "hahoe", "sokcho", "gangneung", "tongyeong", "yeosu", "jeju", "muju", "suwon", "daegu",
     "shikoku", "kyushu", "okinawa", "hokkaido", "kagoshima", "kumamoto", "hakuba", "shirakawa", "matsushima", "awaji", "takamatsu", "tokashiki", "nara", "miyajima", "hiroshima", "fuji",
@@ -170,7 +172,7 @@
     return hit / tokens.length > 0.18 ? "en" : "other";
   }
 
-  // 포인트 찾기: 단순 음식/카페 카테고리는 위기·비교 신호가 없으면 최대 0.5점으로 상한 제한
+  // 포인트 찾기: 먹방도 한입에 생각이 뒤집히는 반전(TWIST)·비교(COMPARE_NUM)·위기(CRISIS_HELP)가 붙으면 1.0점 인정, 단순 '맛있다' 반복만 0.5점 상한
   function findPoints(sentences, cats) {
     const found = [];
     sentences.forEach((s, i) => {
@@ -180,9 +182,9 @@
         const near = [sentences[i - 1], s, sentences[i + 1]].filter(Boolean).map(norm).join(" ");
         const strong = has(t, STRONG) || has(near, STRONG);
         const mid = has(t, MEDIUM);
-        const hasEvent = CRISIS_HELP.some(re => re.test(near)) || COMPARE_NUM.some(re => re.test(near));
+        const hasTwistOrEvent = TWIST.some(re => re.test(near)) || CRISIS_HELP.some(re => re.test(near)) || COMPARE_NUM.some(re => re.test(near));
         let value = strong ? 1 : mid ? 0.5 : 0;
-        if (FOOD_ONLY_CAT_IDS.has(c.id) && !hasEvent && value > 0.5) value = 0.5;
+        if (FOOD_ONLY_CAT_IDS.has(c.id) && !hasTwistOrEvent && value > 0.5) value = 0.5;
         if (value) found.push({cat: c, idx: i, value, text: s});
       });
     });
@@ -233,20 +235,30 @@
     const negN = p.sentences.filter(s => has(norm(s), NEG)).length;
     const negRate = negN / n * 100;
     const catN = perCat.length;
-    const cliche = count(lower, CLICHE), rare = count(lower, RARE_PLACES);
+    const shilinPenalty = SHILIN_RE.test(p.clean) && crisisN === 0 && twistN === 0 ? 1 : 0;
+    const cliche = count(lower, CLICHE) + shilinPenalty, rare = count(lower, RARE_PLACES);
     const shortStrong = p.sentences.filter(s => has(norm(s), STRONG) && s.split(/\s+/).length <= 10).length;
 
-    // 단독 먹방 페널티 판별: 전체 포인트 중 음식/카페/야시장/차 비중 >= 85%이고 위기·비교 신호 0건
+    // 위기 가점 안전 조건 경고 (응급실·파출소·아기 장면: 얼굴·신상·의료정보 보호 확인)
+    const privacyCrisis = crisisN > 0 && PRIVACY_CRISIS_RE.test(p.clean);
+    if (privacyCrisis) flags.push("응급실·파출소·아기 장면이 있어요. 아이 얼굴·타인 신상·의료정보를 가려도 이야기가 성립할 때만 위기 가점을 인정하세요.");
+
+    // 단순 먹방 상한 판별: 사건·비교·반전 없이 음식/카페 비중 >= 85%일 때만 희소성 최대 6점 상한 (고정 감점 폐지)
     const foodPts = perCat.filter(c => FOOD_ONLY_CAT_IDS.has(c.id)).reduce((a, c) => a + c.points, 0);
-    const foodOnly = points > 0 && (foodPts / points >= 0.85) && crisisN === 0 && compareN === 0;
-    if (foodOnly) flags.push("단순 먹방·카페 비중이 높아 쇼츠·롱폼 폭발력이 낮을 수 있어요(-6점 반영). 위기·가격비교·인정미 사건 유무를 확인하세요.");
+    const foodOnly = points > 0 && (foodPts / points >= 0.85) && twistN === 0 && crisisN === 0 && compareN === 0;
+    if (foodOnly) flags.push("사건·비교·반전 없이 먹기만 하는 비중이 높아 희소성 최대 6점으로 제한했어요. 한입 반전이나 가격·인정미 장면이 있는지 확인하세요.");
+
+    // 반전·낙차·위기해소(25점) = 생각 뒤집힘·비교 충격(최대 18점) + 위기→도움 보너스(최대 7점)
+    const twistCore = clamp(twistN * 4 + compareN * 4, 0, 18);
+    const crisisBonus = clamp(crisisN * 4, 0, 7);
+    const rawRarity = clamp(Math.round(4 + catN * 1 + Math.min(rare, 3) * 2 - Math.min(cliche, 4) * 1.2), 0, 15);
 
     const parts = {
       density: points < 3 ? clamp(Math.round(3 + points * 2), 0, 9) : clamp(Math.round(4 + 2.6 * per10), 0, 20),
       reaction: Math.round(15 * Math.min(1, r / 40)),
-      twist: clamp(twistN * 4 + crisisN * 6 + compareN * 4, 0, 25),
-      rarity: clamp(Math.round(4 + catN * 1 + Math.min(rare, 3) * 2 - Math.min(cliche, 4) * 1.2 - (foodOnly ? 6 : 0)), 0, 15),
-      thumb: clamp(Math.round(2 + shortStrong * 1.5 + Math.min(crisisN, 2) * 2 + Math.min(compareN, 2) * 1.5), 0, 15),
+      twist: twistCore + crisisBonus,
+      rarity: foodOnly ? Math.min(rawRarity, 6) : rawRarity,
+      thumb: clamp(Math.round(2 + shortStrong * 1.5 + Math.min(twistN + compareN, 3) * 1.5 + Math.min(crisisN, 2) * 1.5), 0, 15),
       favor: clamp(Math.round(10 - negRate * 0.8 - (SPONSOR_RE.test(p.clean) ? 1 : 0)), 1, 10)
     };
     const total = Object.values(parts).reduce((a, b) => a + b, 0);
@@ -258,7 +270,7 @@
     return {
       total, grade: gradeOf(total), points: Math.round(points * 2) / 2, parts, perCat, quotes, flags,
       minutes: Math.round(minutes * 10) / 10, per10: Math.round(per10 * 10) / 10, words: p.words, sentences: p.sentences.length, lang,
-      detail: {strongN, midN, twistN, crisisN, compareN, foodOnly, negN, cliche, rare}
+      detail: {strongN, midN, twistN, crisisN, compareN, twistCore, crisisBonus, foodOnly, privacyCrisis, negN, cliche, rare}
     };
   }
 

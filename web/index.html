@@ -459,9 +459,9 @@ V.forEach(v => {
   if (v._gc.length || v._topics.length || v._jt.length) { s += 10; why.push("분류된 주제"); }
   const mo = momentum(v); if (mo != null && mo > 0) { s += Math.min(mo / 0.05, 1) * 5; why.push("조회수 일 +" + (mo * 100).toFixed(1) + "%"); }   // 증가 가점은 0~5 (감소해도 감점하지 않음)
   const hasCrisis = CRISIS_TITLE_RE.test(v.title), hasCompare = COMPARE_TITLE_RE.test(v.title);
-  if (hasCrisis) { s += 8; v._hook += 1; why.push("위기·도움·약자 대비 +8"); }
+  if (hasCrisis) { s += 7; v._hook += 1; why.push("위기·도움·약자 대비 +7 (얼굴·신상 보호 확인)"); }
   if (hasCompare) { s += 6; v._hook += 1; why.push("자국 비교·숫자 충격 +6"); }
-  if (FOOD_ONLY_TITLE_RE.test(v.title) && !hasCrisis && !hasCompare && ic === 0) { s -= 10; why.push("단순 먹방·스린 감점 -10"); }
+  if (FOOD_ONLY_TITLE_RE.test(v.title) && !hasCrisis && !hasCompare && ic === 0 && hw === 0) { s -= 6; why.push("사건·반전 없는 단순 먹방 -6"); }
   if (TV_CLIP_RE.test(v.title)) { s -= 25; v._gate = false; why.push("TV 방송 클립 제외 -25"); }
   v._score = Math.max(0, Math.min(100, Math.round(s)));
   // 3) 등급 (관문을 통과한 영상만) + 상한 + 수동 검수

@@ -26,7 +26,7 @@ test("기준 데이터: 항목 배점 합은 100, 등급 기준은 큰 값부터
   assert.equal(S.RUBRIC.reduce((a, r) => a + r.max, 0), 100);
   const mins = S.GRADES.map(g => g.min);
   assert.deepEqual(mins, [...mins].sort((a, b) => b - a));
-  assert.equal(S.gradeOf(85), "S"); assert.equal(S.gradeOf(70), "A"); assert.equal(S.gradeOf(55), "B"); assert.equal(S.gradeOf(54), "C"); assert.equal(S.gradeOf(0), "C");
+  assert.equal(S.gradeOf(82), "S"); assert.equal(S.gradeOf(68), "A"); assert.equal(S.gradeOf(54), "B"); assert.equal(S.gradeOf(53), "C"); assert.equal(S.gradeOf(0), "C");
 });
 
 test("갈래는 한국·일본 각각 12개", () => {
@@ -89,16 +89,24 @@ test("위기·도움·자국비교 소재가 단순 먹방 단독 스크립트�
   We went to Shilin night market and tried bubble tea and xiao long bao. It was delicious and tasty.
   Then we ate beef noodle soup at Din Tai Fung. So good and yummy. The mango shaved ice was nice and sweet.
   `.repeat(8);
+  const foodTwist = `
+  We went to Shilin night market and I thought I would hate stinky tofu, I hated the smell but surprisingly it turned out amazing and blew me away!
+  Compared to back home in America where snacks cost $15, here it was only $2. I can't believe how good this is.
+  `.repeat(6);
   const crisisCompare = `
   We got a flat tire cycling around Tainan and a local rider made a U-turn and helped us fix it for free! I was speechless and crying.
   Compared to back home in America where this costs $100, here in Taiwan it took under 5 minutes and was free.
   We also traveled with our baby stroller on the MRT and strangers immediately offered us seats. I want to extend our stay.
   `.repeat(6);
   const rFood = S.estimate(foodOnly, {ver: "tw", minutes: 12});
+  const rTwistFood = S.estimate(foodTwist, {ver: "tw", minutes: 12});
   const rCrisis = S.estimate(crisisCompare, {ver: "tw", minutes: 12});
   assert.equal(rFood.detail.foodOnly, true);
-  assert.ok(rFood.flags.some(f => f.includes("단순 먹방")));
-  assert.ok(rCrisis.detail.crisisN > 0 && rCrisis.detail.compareN > 0);
-  assert.ok(rCrisis.parts.twist > rFood.parts.twist);
+  assert.ok(rFood.parts.rarity <= 6, "단순 먹방 희소성 상한 6점: " + rFood.parts.rarity);
+  assert.equal(rTwistFood.detail.foodOnly, false, "한입 반전 먹방은 단순 먹방 제외");
+  assert.ok(rTwistFood.total > rFood.total, `twistFood=${rTwistFood.total} vs food=${rFood.total}`);
+  assert.ok(rCrisis.detail.twistCore <= 18 && rCrisis.detail.crisisBonus <= 7);
+  assert.equal(rCrisis.detail.privacyCrisis, true);
+  assert.ok(rCrisis.flags.some(f => f.includes("얼굴")));
   assert.ok(rCrisis.total > rFood.total, `crisis=${rCrisis.total} vs food=${rFood.total}`);
 });
