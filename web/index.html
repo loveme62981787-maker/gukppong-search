@@ -405,9 +405,9 @@ const HOOK_W = ["난리", "화제", "실화", "역대급", "viral", "trending", 
 // 국적 단어는 '사람' 단어와 붙어 있을 때만 근거로 인정한다 ('미국 야구 하이라이트' 같은 것은 통과시키지 않는다)
 const NAT_KO = "미국|영국|프랑스|독일|캐나다|호주|브라질|러시아|인도|베트남|태국|필리핀|터키|튀르키예|네덜란드|이탈리아|스페인|아일랜드|벨기에|폴란드|스웨덴|일본|중국|아프리카|남미|유럽";
 const PEOPLE_KO = "인|사람|가족|대가족|부부|커플|부모님|부모|할머니|할아버지|친구들|친구|여성|남성|여자|남자|여고생|학생|관광객|유튜버|셰프|감독|배우";
-const NAT_EN = "american|british|canadian|australian|french|german|indian|dutch|brazilian|russian|italian|spanish|irish|swedish|polish|turkish|vietnamese|thai|filipino|chinese|japanese";
-const PEOPLE_EN = "couple|family|parents|tourists?|girls?|guys?|men|man|women|woman|friends|kids|grandma|grandpa|mom|dad|youtuber|chef|students?|actors?|director|visitors?";
-const FOREIGN_RE = new RegExp("foreigner|tourist|expat|react|reaction|first time|my first|i tried|we tried|trying|living in|moved to|외국인|외국 ?사람|해외 ?반응|해외 ?네티즌|처음|반응|(할리우드|헐리웃|헐리우드) ?(감독|배우)|hollywood (director|actor|actors|stars?)|(" + NAT_KO + ")(" + PEOPLE_KO + ")|(" + NAT_EN + ") (" + PEOPLE_EN + ")", "i");
+const NAT_EN = "americans?|british|canadians?|australians?|french|germans?|indians?|dutch|brazilians?|russians?|italians?|spanish|mexicans?|irish|swedish|polish|turkish|vietnamese|thai|filipinos?|chinese|japanese";
+const PEOPLE_EN = "couple|family|parents|tourists?|girls?|guys?|men|man|women|woman|friends|kids|baby|toddler|grandma|grandpa|mom|dad|wife|husband|youtuber|chef|students?|actors?|director|visitors?";
+const FOREIGN_RE = new RegExp("foreigner|tourist|expat|react|reaction|first time|my first|i tried|we tried|trying|living in|moved to|visited|visiting|travel(ing|ling)? (to|in)|trip to|\\d+ days in|solo (trip|travel)|\\bvlog\\b|외국인|외국 ?사람|해외 ?반응|해외 ?네티즌|처음|반응|外国人|海外の反応|来日|訪日|初体験|初めての日本|(할리우드|헐리웃|헐리우드) ?(감독|배우)|hollywood (director|actor|actors|stars?)|(" + NAT_KO + ")(" + PEOPLE_KO + ")|(" + NAT_EN + ") (" + PEOPLE_EN + ")|\\b(americans|canadians|australians|germans|indians|brazilians|russians|italians|mexicans|filipinos)\\b", "i");
 const REVERSE_RE = /koreans? (shocked|react|reaction|surprised|see|try|tries|are|in|visit|visits|travel)|한국인.{0,12}(놀라|충격|반응|깜짝)|한국인(의|이) .{0,10}(미국|일본|중국|유럽|해외).{0,6}(여행|방문)/i;   // 한국인이 외국 것을 보고 놀라거나 외국에 가는 역방향
 const FANGRP = "bts|방탄|blackpink|블랙핑크|newjeans|뉴진스|aespa|에스파|stray kids|enhypen|seventeen|riize";
 const FAN_RE = new RegExp("(" + FANGRP + ").{0,30}(reaction|react|mv|music video|리액션|반응|뮤직비디오)|(reaction|react|리액션|반응).{0,15}(" + FANGRP + ")", "i");   // 단순 팬 리액션
@@ -437,9 +437,10 @@ V.forEach(v => {
   // 1) 관문
   const target = ["한국", "일본", "대만", "both"].includes(v._subj);
   const ic = issueCount(t);
-  // 외국인 체험·반응의 근거는 제목의 외국인 표시뿐이다. '비한글 채널'이나 분류된 주제는 근거가 아니다 (한국인이 운영하는 영어 채널이 섞이므로)
-  const exp = FOREIGN_RE.test(v.title) || v._kind === "foreign" || (Array.isArray(v.sources) && v.sources.includes("taiwan_exp"));
-  const offTopic = OTHER_RE.test(v.title) && !["한국", "대만"].includes(v._subj);   // 중국 등이 소재인 영상 ('중국 사건에 대한 일본 반응' 등)
+  const EXP_SRCS = ["taiwan_exp", "global_topic", "global_topic_jp", "jp_topic", "experience", "longform_exp", "kr_regional"];
+  const hasExpSrc = EXP_SRCS.includes(v.section) || (Array.isArray(v.sources) && v.sources.some(src => EXP_SRCS.includes(src)));
+  const exp = FOREIGN_RE.test(v.title) || v._kind === "foreign" || hasExpSrc;
+  const offTopic = OTHER_RE.test(v.title) && !["한국", "일본", "대만", "both"].includes(v._subj);   // 대상국(한·일·대만)과 무관한 제3국 단독 영상만 제외
   const topicOK = target && !offTopic && !REVERSE_RE.test(v.title) && !FAN_RE.test(v.title) && (exp || ic >= 1);
   // 롱폼 확인: 길이가 확인된 181초 이상만 등급을 준다 (쇼츠는 제외, 길이를 모르는 영상은 '길이 확인 필요'로 따로 둔다)
   v._pendingLen = topicOK && v.duration_sec == null;
@@ -456,7 +457,7 @@ V.forEach(v => {
   const days = v.published ? (nowMs - new Date(v.published).getTime()) / 86400000 : 999;
   if (days <= 14) { s += 10; why.push("최근 2주"); } else if (days <= 30) { s += 7; why.push("최근 한 달"); } else if (days <= 90) s += 4;
   if (exp) { s += 10; why.push("외국인 체험·반응"); }
-  if (v._gc.length || v._topics.length || v._jt.length) { s += 10; why.push("분류된 주제"); }
+  if (v._gc.length || (v._jgc && v._jgc.length) || v._topics.length || v._jt.length) { s += 10; why.push("분류된 주제"); }
   const mo = momentum(v); if (mo != null && mo > 0) { s += Math.min(mo / 0.05, 1) * 5; why.push("조회수 일 +" + (mo * 100).toFixed(1) + "%"); }   // 증가 가점은 0~5 (감소해도 감점하지 않음)
   const hasCrisis = CRISIS_TITLE_RE.test(v.title), hasCompare = COMPARE_TITLE_RE.test(v.title);
   if (hasCrisis) { s += 7; v._hook += 1; why.push("위기·도움·약자 대비 +7"); }
