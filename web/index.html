@@ -203,7 +203,7 @@ textarea{width:100%;min-height:64px;resize:vertical;font-size:13px}
 <!-- 위에서 아래로: 검색·정렬 → 자주 쓰는 필터(등급·유형·나라) → 선택한 필터 요약 → 접힌 세부 필터 탭 → 결과 수 → 카드 -->
 <div class="bar vmode">
   <input id="q" placeholder="제목·채널·메모 검색">
-  <select id="sort"><option value="new">새로 들어온 순</option><option value="pub">업로드 최신순</option><option value="views">조회수순</option><option value="ratio">구독자 대비 조회수순</option><option value="score">🏆 검토 우선순위(점수)순</option><option value="myscore">🎯 내 채점 점수순 (채점한 영상만 앞에)</option><option value="subs">구독자순</option><option value="length">영상 길이순</option></select>
+  <select id="sort"><option value="score" selected>🏆 검토 우선순위(점수)순</option><option value="new">새로 들어온 순</option><option value="pub">업로드 최신순</option><option value="views">조회수순</option><option value="ratio">구독자 대비 조회수순</option><option value="myscore">🎯 내 채점 점수순 (채점한 영상만 앞에)</option><option value="subs">구독자순</option><option value="length">영상 길이순</option></select>
   <select id="dir"><option value="desc">내림차순 (큰 것부터)</option><option value="asc">오름차순 (작은 것부터)</option></select></div>
 <div class="quick kindrow" id="listrow">
   <div class="qg kindseg"><b>📂 목록</b><span id="lists" style="display:contents"></span></div>
@@ -278,20 +278,20 @@ textarea{width:100%;min-height:64px;resize:vertical;font-size:13px}
 <script src="channels.js" onerror="window.CHANNELS=[]"></script>
 <script src="viral.js" onerror="window.VIRAL=[]"></script>
 <script src="experience.js" onerror="window.EXPERIENCE=[]; window.EXP_TOPICS={}"></script>
-<script src="japan_topics.js" onerror="window.JP_TOPIC_ITEMS=[]; window.JP_TOPICS={}"></script>
-<script src="global_topics.js" onerror="window.GLOBAL_ITEMS=[]; window.GLOBAL_TOPICS=[]"></script>
-<script src="global_topics_jp.js" onerror="window.GLOBAL_ITEMS_JP=[]; window.GLOBAL_TOPICS_JP=[]"></script>
+<script src="japan_topics.js?v=20261209" onerror="window.JP_TOPIC_ITEMS=[]; window.JP_TOPICS={}"></script>
+<script src="global_topics.js?v=20261209" onerror="window.GLOBAL_ITEMS=[]; window.GLOBAL_TOPICS=[]"></script>
+<script src="global_topics_jp.js?v=20261209" onerror="window.GLOBAL_ITEMS_JP=[]; window.GLOBAL_TOPICS_JP=[]"></script>
 <script src="topic_candidates.js" onerror="window.TOPIC_CANDIDATES=[]"></script>
 <script src="experience_assignments.js" onerror="window.EXPERIENCE_ASSIGNMENTS={}"></script>
 <script src="channel_country.js" onerror="window.CHANNEL_COUNTRY={}"></script>
 <script src="benchmark.js" onerror="window.BENCHMARK=[]"></script>
-<script src="taiwan_exp.js" onerror="window.TAIWAN_EXP=[]"></script>
+<script src="taiwan_exp.js?v=20261209" onerror="window.TAIWAN_EXP=[]"></script>
 <script src="alerts.js" onerror="window.ALERTS=[]"></script>
 <script src="reference.js" onerror="window.REFERENCE=[]"></script>
 <script src="curation.js" onerror="window.CURATION={promote:[],demote:{},exclude:[]}"></script>
-<script src="scorer.js" onerror="window.GukScore=null"></script>
-<script src="scores.js" onerror="window.SCORES={items:[]}"></script>
-<script src="auto_scores.js" onerror="window.AUTO_SCORES={items:[]}"></script>
+<script src="scorer.js?v=20261209" onerror="window.GukScore=null"></script>
+<script src="scores.js?v=20261209" onerror="window.SCORES={items:[]}"></script>
+<script src="auto_scores.js?v=20261209" onerror="window.AUTO_SCORES={items:[]}"></script>
 <script src="cc_videos.js?v=cc65n1101" onerror="window.CC_VIDEOS=[]"></script>
 <script src="video_licenses.js?v=cc65n1101" onerror="window.VIDEO_LICENSES={schema:1,items:{}}"></script>
 <script src="breakouts.js" onerror="window.breakoutInfo=null"></script>
@@ -414,12 +414,15 @@ const FAN_RE = new RegExp("(" + FANGRP + ").{0,30}(reaction|react|mv|music video
 const OTHER_RE = /중국|china|chinese|베트남|vietnam|인도\s|india/i;   // 소재가 제3국인 영상 (한국이 함께 나오지 않으면 대상국 관문에서 제외)
 const PROMO_RE = /seoul syndrome|main film|official (mv|music video|trailer|teaser|film)|\bteaser\b|\btrailer\b|공식 (영상|티저|트레일러)/i;   // 공식 홍보 영상
 const OFFICIAL_CH_RE = /대한민국정부|visit ?seoul|visit ?korea|한국관광공사|korea\.net|kocis|문화체육관광부|서울특별시|official|공식/i;           // 정부·공식 기관 채널
-// [2026-12-08 업그레이드] 🏆 검토 우선순위(점수)순에 위기·도움·약자대비·자국비교 가점 및 단순 먹방·TV클립 감점 직접 반영
-const CRISIS_TITLE_RE = /flat tire|puncture|lost (my|our|wallet|phone)|helped|stranger|police|koban|hospital|emergency|clinic|\bbaby\b|\btoddler\b|stroller|wheelchair|elderly|kindness|extend(ed|ing)? (my|our) stay|stay longer|don'?t want to leave|아기|유모차|휠체어|응급실|병원|파출소|펑크|분실물|도움|친절|인정미|연장|延泊|子連れ|赤ちゃん|親切|助けて/i;
-const COMPARE_TITLE_RE = /\bvs\.?\b|compared to|after (china|europe|america|us|uk)|back home|glasses|jins|zoff|optician|school culture|cost of living|3am|rest stop|\$\d+|\d+\s?(min|mins|minutes|sec|seconds|dollars?|bucks|분|초|달러|엔|원)|안경|물가|가성비|비교/i;
-const FOOD_ONLY_TITLE_RE = /mukbang|eat(ing)? (street )?food|food tour|bubble tea|boba|xiao long bao|din tai fung|shilin|beef noodle|cafe vlog|coffee shop|맛있는|먹방|맛집 투어|스린 ?야시장|샤오롱바오|버블티|카페 투어|食べ歩き/i;
+// [2026-12-09 업그레이드] 🏆 검토 우선순위(점수)순에 위기·도움·약자대비·자국비교 가점, 대만 주제 보정, 단순 먹방·2차 반응 편집·TV클립 감점 직접 반영
+const CRISIS_TITLE_RE = /flat tire|puncture|broken down|stranded|lost (my|our|wallet|phone|passport|bag)|helped|stranger|police|koban|hospital|emergency|clinic|ambulance|\bbaby\b|\btoddler\b|stroller|wheelchair|elderly|grandma|grandpa|pregnant|kindness|moved to tears|crying|tears|speechless|extend(ed|ing)? (my|our) stay|stay longer|don'?t want to leave|never leaving|아기|유모차|휠체어|응급실|병원|파출소|경찰|펑크|분실물|지갑|여권|도움|친절|인정미|눈물|울었|감동|연장|延泊|子連れ|赤ちゃん|親切|助けて|落とし物|財布|病院|感動|涙/i;
+const COMPARE_TITLE_RE = /\bvs\.?\b|compared to|better than|after (china|europe|america|us|uk|korea|japan|taiwan)|back home|in america|in the us|in europe|glasses|jins|zoff|optician|school culture|cost of living|cheaper than|3am|midnight|rest stop|highway|cleanest|safest|bullet train|shinkansen|ktx|\bhsr\b|안경|물가|가성비|비교|미국보다|유럽보다|일본보다|한국보다|휴게소|새벽|치안/i;
+const PRICE_NUM_RE = /\$\d+|\d+\s?(min|mins|minutes|sec|seconds|dollars?|bucks|분|초|달러|엔|원)/i;
+const FOOD_ONLY_TITLE_RE = /street food|mukbang|eat(ing)? (street |only |everything)|food tour|food challenge|food marathon|bubble tea|boba|xiao long bao|din tai fung|shilin|beef noodle|cafe vlog|coffee shop|맛있는|먹방|맛집 ?투어|스린 ?야시장|샤오롱바오|버블티|카페 ?투어|食べ歩き|グルメ|대왕연어초밥|교자집|야시장 먹방/i;
+const REACTION_COMP_RE = /\[?(대만|해외|일본|중국|외국인|미국)(·[가-힣]+)?반응\]?|【海外の反応】|海外の反応まとめ|がXで増殖/i;
 const TV_CLIP_RE = /스푸파|스트리트 ?푸드 ?파이터|백종원|원나잇 ?푸드트립|배틀트립|걸어서 세계속으로|세계테마기행/i;
-const GRADE_CUT = {S: 60, A: 50, B: 42};   // 점수 기준선 (관문을 통과한 영상의 점수 분포를 보고 정함)
+const TW_TOPIC_RE = /night market|ningxia|raohe|\bmrt\b|high speed rail|\bhsr\b|7-?eleven|convenience store|cycling|bicycle|scooter|train|tainan|kaohsiung|taitung|hualien|taichung|alishan|sun moon lake|jiufen|shifen|kenting|hot spring|beitou|temple|safe|kindness|friendly|hospital|police|cost of living|living in taiwan|moving to taiwan|expat|culture shock|야시장|닝샤|라오허제|고속철|편의점|자전거|친절|감동|인정미|물가|타이난|가오슝|화롄|타이둥|타이중|아리산|온천|한달살기|親切|感動|夜市|コンビニ|子連れ|一人旅|移住/i;
+const GRADE_CUT = {S: 56, A: 46, B: 36};   // 점수 기준선 (조회수 편중 완화 + 위기·비교 가점 반영)
 const CUR = window.CURATION || {promote: [], demote: {}, exclude: []};
 const nowMs = Date.now();
 const issueCount = t => { const m = ISSUE_W.filter(w => t.includes(w)); return m.filter(w => !m.some(o => o !== w && o.includes(w))).length; };   // '세계 최초'가 걸리면 '최초'는 세지 않는다
@@ -437,7 +440,7 @@ V.forEach(v => {
   // 1) 관문
   const target = ["한국", "일본", "대만", "both"].includes(v._subj);
   const ic = issueCount(t);
-  const EXP_SRCS = ["taiwan_exp", "global_topic", "global_topic_jp", "jp_topic", "experience", "longform_exp", "kr_regional"];
+  const EXP_SRCS = ["taiwan_exp", "global_topic", "global_topic_jp", "jp_topic", "global", "global_jp", "japan", "experience", "longform_exp", "kr_regional"];
   const hasExpSrc = EXP_SRCS.includes(v.section) || (Array.isArray(v.sources) && v.sources.some(src => EXP_SRCS.includes(src)));
   const exp = FOREIGN_RE.test(v.title) || v._kind === "foreign" || hasExpSrc;
   const offTopic = OTHER_RE.test(v.title) && !["한국", "일본", "대만", "both"].includes(v._subj);   // 대상국(한·일·대만)과 무관한 제3국 단독 영상만 제외
@@ -447,23 +450,26 @@ V.forEach(v => {
   v._gate = topicOK && v.duration_sec != null && v.duration_sec >= LONG_MIN_SEC;
   v._type = ic >= 1 ? "사건형" : "체험형";
   v._pending = false;
-  // 2) 점수
+  // 2) 점수 (조회수 편중 완화 + 위기·도움·자국비교 최우선 + 단순 먹방·2차 반응 편집 감점)
   let s = 0;
-  s += Math.max(0, Math.min(30, (Math.log10(Math.max(views, 1)) - 4) / 3 * 30)); why.push("조회수 " + fmt(views));
-  if (v.subs != null && views >= 20000) { const r = views / Math.max(v.subs, 1000); s += Math.min(r / 15, 1) * 10; if (r >= 3) why.push("구독자 대비 " + r.toFixed(1) + "배" + (v.subs < 1000 ? " (구독자 1천 미만은 1천으로 보정)" : "")); }   // 구독자 결측은 1로 대체하지 않고, 극소 분모는 1천으로 보정
-  if (ic) { s += ic >= 2 ? 15 : 10; why.push("사건 단어 " + ic); }
-  const hw = HOOK_W.filter(w => t.includes(w)).length; if (hw) { s += hw >= 3 ? 15 : hw === 2 ? 12 : 8; why.push("후킹어 " + hw); }
-  v._hook = hw + ic;   // S 조건: 후킹어나 사건 단어가 하나는 있어야 한다 (조회수만 높은 일반 브이로그를 S로 올리지 않기 위해)
+  s += Math.max(0, Math.min(24, (Math.log10(Math.max(views, 1)) - 3) / 4 * 24)); why.push("조회수 " + fmt(views));
+  if (v.subs != null && views >= 10000) { const r = views / Math.max(v.subs, 1000); s += Math.min(r / 15, 1) * 10; if (r >= 3) why.push("구독자 대비 " + r.toFixed(1) + "배" + (v.subs < 1000 ? " (구독자 1천 미만은 1천으로 보정)" : "")); }   // 구독자 결측은 1로 대체하지 않고, 극소 분모는 1천으로 보정
+  if (ic) { s += ic >= 2 ? 12 : 8; why.push("사건 단어 " + ic); }
+  const hw = HOOK_W.filter(w => t.includes(w)).length; if (hw) { s += hw >= 3 ? 12 : hw === 2 ? 9 : 6; why.push("후킹어 " + hw); }
+  v._hook = hw + ic;   // S 조건: 후킹어·사건 단어·위기/비교 신호 중 하나 이상 있어야 한다
   const days = v.published ? (nowMs - new Date(v.published).getTime()) / 86400000 : 999;
-  if (days <= 14) { s += 10; why.push("최근 2주"); } else if (days <= 30) { s += 7; why.push("최근 한 달"); } else if (days <= 90) s += 4;
+  if (days <= 14) { s += 8; why.push("최근 2주"); } else if (days <= 30) { s += 6; why.push("최근 한 달"); } else if (days <= 90) s += 3;
   if (exp) { s += 10; why.push("외국인 체험·반응"); }
-  if (v._gc.length || (v._jgc && v._jgc.length) || v._topics.length || v._jt.length) { s += 10; why.push("분류된 주제"); }
+  if (v._gc.length || (v._jgc && v._jgc.length) || v._topics.length || v._jt.length || (v._subj === "대만" && TW_TOPIC_RE.test(v.title))) { s += 10; why.push("분류된 주제"); }
   const mo = momentum(v); if (mo != null && mo > 0) { s += Math.min(mo / 0.05, 1) * 5; why.push("조회수 일 +" + (mo * 100).toFixed(1) + "%"); }   // 증가 가점은 0~5 (감소해도 감점하지 않음)
-  const hasCrisis = CRISIS_TITLE_RE.test(v.title), hasCompare = COMPARE_TITLE_RE.test(v.title);
-  if (hasCrisis) { s += 7; v._hook += 1; why.push("위기·도움·약자 대비 +7"); }
-  if (hasCompare) { s += 6; v._hook += 1; why.push("자국 비교·숫자 충격 +6"); }
-  if (FOOD_ONLY_TITLE_RE.test(v.title) && !hasCrisis && !hasCompare && ic === 0 && hw === 0) { s -= 6; why.push("사건·반전 없는 단순 먹방 -6"); }
-  if (TV_CLIP_RE.test(v.title)) { s -= 25; v._gate = false; why.push("TV 방송 클립 제외 -25"); }
+  const isFood = FOOD_ONLY_TITLE_RE.test(v.title);
+  const hasCrisis = CRISIS_TITLE_RE.test(v.title);
+  const hasCompare = COMPARE_TITLE_RE.test(v.title) || (!isFood && PRICE_NUM_RE.test(v.title));
+  if (hasCrisis) { s += 14; v._hook += 1; why.push("위기·도움·약자 대비 +14"); }
+  if (hasCompare) { s += 11; v._hook += 1; why.push("자국 비교·숫자 충격 +11"); }
+  if (isFood && !hasCrisis && !COMPARE_TITLE_RE.test(v.title)) { s -= 14; why.push("단순 먹방·야시장 -14"); }
+  if (REACTION_COMP_RE.test(v.title)) { s -= 18; why.push("2차 반응 편집 채널 -18"); }
+  if (TV_CLIP_RE.test(v.title)) { s -= 30; v._gate = false; why.push("TV 방송 클립 제외 -30"); }
   v._score = Math.max(0, Math.min(100, Math.round(s)));
   // 3) 등급 (관문을 통과한 영상만) + 상한 + 수동 검수
   let g = v._gate ? (v._score >= GRADE_CUT.S ? "S" : v._score >= GRADE_CUT.A ? "A" : v._score >= GRADE_CUT.B ? "B" : "C") : (v._score >= GRADE_CUT.A ? "A" : v._score >= GRADE_CUT.B ? "B" : "C");
@@ -825,9 +831,9 @@ const scGSel = new Set(), scVSel = new Set();
 const scGradeOK = (v, k) => v._sc && (k === "scored" ? !v._sc.held : k === "A" ? ["S", "A"].includes(scGrade(v._sc)) : scGrade(v._sc) === k);
 if (SCI.length) {
   document.getElementById("scgrp").hidden = false;
-  mkMulti(document.getElementById("scg"), [["scored", "🎯 채점됨", V.filter(v => scGradeOK(v, "scored")).length], ["A", "A 이상 (70점~)", V.filter(v => scGradeOK(v, "A")).length], ["B", "B (55~69)", V.filter(v => scGradeOK(v, "B")).length], ["C", "C (54 이하)", V.filter(v => scGradeOK(v, "C")).length], ["H", "보류", V.filter(v => scGradeOK(v, "H")).length]], scGSel, V.length, () => render());
+  mkMulti(document.getElementById("scg"), [["scored", "🎯 채점됨", V.filter(v => scGradeOK(v, "scored")).length], ["A", "A 이상 (68점~)", V.filter(v => scGradeOK(v, "A")).length], ["B", "B (54~67)", V.filter(v => scGradeOK(v, "B")).length], ["C", "C (53 이하)", V.filter(v => scGradeOK(v, "C")).length], ["H", "보류", V.filter(v => scGradeOK(v, "H")).length]], scGSel, V.length, () => render());
   mkMulti(document.getElementById("scv"), [["kr", "🇰🇷 한국판", V.filter(v => v._sc && v._sc.ver === "kr").length], ["jp", "🇯🇵 일본판", V.filter(v => v._sc && v._sc.ver === "jp").length]], scVSel, V.length, () => render());
-  document.querySelectorAll("#scg .chip").forEach(b => { const t = {scored: "스크립트를 읽고 직접 채점한 영상만 (제목·조회수 기준 🏆 등급과 별개)", A: "70점 이상 (S 85+, A 70~84)", B: "55~69점", C: "54점 이하 — 단독으로는 약하고 장면만 컷으로 쓰기 좋은 영상", H: "대사가 거의 없어 점수를 내지 않은 영상"}[b.dataset.k]; if (t) b.title = t; });
+  document.querySelectorAll("#scg .chip").forEach(b => { const t = {scored: "스크립트를 읽고 직접 채점한 영상만 (제목·조회수 기준 🏆 등급과 별개)", A: "68점 이상 (S 82+, A 68~81)", B: "54~67점", C: "53점 이하 — 단독으로는 약하고 장면만 컷으로 쓰기 좋은 영상", H: "대사가 거의 없어 점수를 내지 않은 영상"}[b.dataset.k]; if (t) b.title = t; });
 }
 [["rxkr", "kr_ex", "🚫 서울·부산·제주 제외", "한국 소재 영상 중 제목에 다른 지역 이름(경주·강원·전라·경남 등)이 있고, 서울·부산·제주(제주도 전역)와 다른 나라 지명은 없는 영상. 지역 근거가 없으면 지방으로 보지 않아요. 데이터는 지우지 않고 화면에서만 걸러요."],
   ["rxjp", "jp_ex", "🚫 도쿄 제외", "일본 소재 영상 중 제목에 다른 지역 이름(오사카·교토·홋카이도 등)이 있고, 도쿄와 다른 나라 지명은 없는 영상. 지역 근거가 없으면 지방으로 보지 않아요."],
@@ -1726,7 +1732,7 @@ function buildScoreRubric() {
     row.append(lb, bar, ce("div", "dsc", r.desc + " · 높은 예: " + r.hi + " · 낮은 예: " + r.lo)); s3.append(row);
   });
   const s4 = ce("div", "sc-sec"); s4.append(ce("h2", "", "③ 등급"));
-  const gr = ce("div", "sc-grades"); GS.GRADES.forEach(g => { const d = ce("div"); d.append(ce("b", "tag sc-" + g.g, g.g), ce("span", "", g.g === "C" ? "54점 이하" : g.min + "점 이상")); d.append(ce("div", "sc-mute", g.label)); gr.append(d); });
+  const gr = ce("div", "sc-grades"); GS.GRADES.forEach(g => { const d = ce("div"); d.append(ce("b", "tag sc-" + g.g, g.g), ce("span", "", g.g === "C" ? "53점 이하" : g.min + "점 이상")); d.append(ce("div", "sc-mute", g.label)); gr.append(d); });
   s4.append(gr, ce("p", "sc-mute", "대사가 거의 없는 영상(음악·자막 비어 있음)은 점수를 내지 않고 '보류'로 둬요. 억지로 낸 점수는 의미가 없기 때문이에요."));
   const s5 = ce("div", "sc-sec"); s5.append(ce("h2", "", "④ 나라별 감탄 포인트 정식 12갈래 (한국 12갈래 · 일본 12갈래 · 대만 12갈래 — 점수판정기준_Argon용.md 기준)"));
   [["kr", "🇰🇷 한국판 (@코리아탐방록 · a25a1307)"], ["jp", "🇯🇵 일본판 (@ニッポン反応ラボ · b7f5aa8d)"], ["tw", "🇹🇼 대만판 (@世界讚台灣 · 1c939cde)"]].forEach(([k, l]) => { if (!GS.CATS[k]) return; s5.append(ce("h3", "", l)); const w = ce("div", "tags"); GS.CATS[k].forEach(c => w.append(ce("span", "tag", c.name))); s5.append(w); });
@@ -1746,7 +1752,7 @@ function renderScoreLog() {
   const stat = ce("div", "sc-stat");
   [["채점 완료", done.length + "개"], ["🇰🇷 한국판 평균", avg(done.filter(x => x.ver === "kr")) + "점 (" + done.filter(x => x.ver === "kr").length + "개)"], ["🇯🇵 일본판 평균", avg(done.filter(x => x.ver === "jp")) + "점 (" + done.filter(x => x.ver === "jp").length + "개)"], ["🇹🇼 대만판 평균", avg(done.filter(x => x.ver === "tw")) + "점 (" + done.filter(x => x.ver === "tw").length + "개)"], ["보류", held.length + "개"]].forEach(([k, v]) => { const d = ce("div"); d.append(k + " ", ce("b", "", v)); stat.append(d); });
   st.append(stat);
-  const bins = [["S", "S 85+"], ["A", "A 70~84"], ["B", "B 55~69"], ["C", "C ~54"]], cnt = Object.fromEntries(bins.map(([g]) => [g, done.filter(x => scGrade(x) === g).length])), mx = Math.max(1, ...Object.values(cnt));
+  const bins = [["S", "S 82+"], ["A", "A 68~81"], ["B", "B 54~67"], ["C", "C ~53"]], cnt = Object.fromEntries(bins.map(([g]) => [g, done.filter(x => scGrade(x) === g).length])), mx = Math.max(1, ...Object.values(cnt));
   const hist = ce("div", "sc-hist"); bins.forEach(([g, l]) => { const c = ce("div"), i = ce("i"); i.style.height = Math.round(cnt[g] / mx * 52) + "px"; c.append(i, ce("div", "", l + " · " + cnt[g])); hist.append(c); });
   st.append(hist, ce("p", "sc-mute", "점수 분포: 한 번 보고 고르는 용도예요. 점수가 높다고 반드시 조회수가 잘 나오는 것은 아니에요."));
   root.append(st);
@@ -1754,7 +1760,7 @@ function renderScoreLog() {
   const bar = ce("div", "bar"); bar.style.padding = "0";
   const chips = (arr, key) => arr.forEach(([k, l]) => { const b = ce("button", "chip" + (scLog[key] === k ? " on" : ""), l); b.onclick = () => { scLog[key] = k; renderScoreLog(); }; bar.append(b); });
   chips([["all", "전체"], ["kr", "🇰🇷 한국판"], ["jp", "🇯🇵 일본판"], ["tw", "🇹🇼 대만판"]], "ver"); bar.append(ce("span", "sc-mute", "·"));
-  chips([["all", "모든 등급"], ["A", "A 이상 (70+)"], ["B", "B"], ["C", "C"]], "grade");
+  chips([["all", "모든 등급"], ["A", "A 이상 (68+)"], ["B", "B"], ["C", "C"]], "grade");
   const sel = ce("select"); [["score", "점수 높은 순"], ["points", "포인트 많은 순"], ["min", "긴 영상 순"], ["new", "기록 최신 순"]].forEach(([k, l]) => { const o = ce("option", "", l); o.value = k; sel.append(o); }); sel.value = scLog.sort; sel.onchange = () => { scLog.sort = sel.value; renderScoreLog(); }; bar.append(sel);
   const lab = ce("label", "sc-mute"), cb = ce("input"); lab.style.cssText = "display:inline-flex;gap:6px;align-items:center;white-space:nowrap"; cb.type = "checkbox"; cb.checked = scLog.held; cb.style.cssText = "flex:none;min-width:0;width:16px;padding:0"; cb.onchange = () => { scLog.held = cb.checked; renderScoreLog(); }; lab.append(cb, " 보류 포함"); bar.append(lab);
   root.append(bar);

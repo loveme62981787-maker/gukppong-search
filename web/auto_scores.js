@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     panel.append(lists);
     const pool=poolFor(), grades=ce('div','bar'); grades.id='my-score-grades';
-    for(const [key,label] of [['scored','채점 완료'],['A','A 이상 (70점~)'],['B','B (55~69)'],['C','C (54 이하)'],['held','채점 보류'],['unscored','미채점']]) {
+    for(const [key,label] of [['scored','채점 완료'],['A','A 이상 (68점~)'],['B','B (54~67)'],['C','C (53 이하)'],['held','채점 보류'],['unscored','미채점']]) {
       const b=ce('button','chip'+(state.grade===key?' on':''),label+' '+pool.filter(v=>matches(v,key)).length);
       b.onclick=()=>{state.grade=key;draw();};grades.append(b);
     }
