@@ -278,7 +278,7 @@ textarea{width:100%;min-height:64px;resize:vertical;font-size:13px}
 <script src="channels.js" onerror="window.CHANNELS=[]"></script>
 <script src="viral.js" onerror="window.VIRAL=[]"></script>
 <script src="experience.js" onerror="window.EXPERIENCE=[]; window.EXP_TOPICS={}"></script>
-<script src="japan_topics.js?v=20261209" onerror="window.JP_TOPIC_ITEMS=[]; window.JP_TOPICS={}"></script>
+<script src="japan_topics.js?v=20261209b" onerror="window.JP_TOPIC_ITEMS=[]; window.JP_TOPICS={}"></script>
 <script src="global_topics.js?v=20261209" onerror="window.GLOBAL_ITEMS=[]; window.GLOBAL_TOPICS=[]"></script>
 <script src="global_topics_jp.js?v=20261209" onerror="window.GLOBAL_ITEMS_JP=[]; window.GLOBAL_TOPICS_JP=[]"></script>
 <script src="topic_candidates.js" onerror="window.TOPIC_CANDIDATES=[]"></script>
@@ -419,7 +419,8 @@ const CRISIS_TITLE_RE = /flat tire|puncture|broken down|stranded|lost (my|our|wa
 const COMPARE_TITLE_RE = /\bvs\.?\b|compared to|better than|after (china|europe|america|us|uk|korea|japan|taiwan)|back home|in america|in the us|in europe|glasses|jins|zoff|optician|school culture|cost of living|cheaper than|3am|midnight|rest stop|highway|cleanest|safest|bullet train|shinkansen|ktx|\bhsr\b|안경|물가|가성비|비교|미국보다|유럽보다|일본보다|한국보다|휴게소|새벽|치안/i;
 const PRICE_NUM_RE = /\$\d+|\d+\s?(min|mins|minutes|sec|seconds|dollars?|bucks|분|초|달러|엔|원)/i;
 const FOOD_ONLY_TITLE_RE = /street food|mukbang|eat(ing)? (street |only |everything)|food tour|food challenge|food marathon|bubble tea|boba|xiao long bao|din tai fung|shilin|beef noodle|cafe vlog|coffee shop|맛있는|먹방|맛집 ?투어|스린 ?야시장|샤오롱바오|버블티|카페 ?투어|食べ歩き|グルメ|대왕연어초밥|교자집|야시장 먹방/i;
-const REACTION_COMP_RE = /\[?(대만|해외|일본|중국|외국인|미국)(·[가-힣]+)?반응\]?|【海外の反応】|海外の反応まとめ|がXで増殖/i;
+const REACTION_COMP_RE = /\[?(대만|해외|일본|중국|외국인|미국)(·[가-힣]+)?반응\]?|【海外の反応】|海外の反応まとめ|がXで増殖|\[?(overseas|foreign) reactions?\]?/i;
+const BLACKLIST_CH_RE = /danny\s*(&|and)\s*diggy|nicole\s*(&|and)\s*james\s*in\s*japan/i;
 const TV_CLIP_RE = /스푸파|스트리트 ?푸드 ?파이터|백종원|원나잇 ?푸드트립|배틀트립|걸어서 세계속으로|세계테마기행/i;
 const TW_TOPIC_RE = /night market|ningxia|raohe|\bmrt\b|high speed rail|\bhsr\b|7-?eleven|convenience store|cycling|bicycle|scooter|train|tainan|kaohsiung|taitung|hualien|taichung|alishan|sun moon lake|jiufen|shifen|kenting|hot spring|beitou|temple|safe|kindness|friendly|hospital|police|cost of living|living in taiwan|moving to taiwan|expat|culture shock|야시장|닝샤|라오허제|고속철|편의점|자전거|친절|감동|인정미|물가|타이난|가오슝|화롄|타이둥|타이중|아리산|온천|한달살기|親切|感動|夜市|コンビニ|子連れ|一人旅|移住/i;
 const GRADE_CUT = {S: 56, A: 46, B: 36};   // 점수 기준선 (조회수 편중 완화 + 위기·비교 가점 반영)
@@ -470,6 +471,7 @@ V.forEach(v => {
   if (isFood && !hasCrisis && !COMPARE_TITLE_RE.test(v.title)) { s -= 14; why.push("단순 먹방·야시장 -14"); }
   if (REACTION_COMP_RE.test(v.title)) { s -= 18; why.push("2차 반응 편집 채널 -18"); }
   if (TV_CLIP_RE.test(v.title)) { s -= 30; v._gate = false; why.push("TV 방송 클립 제외 -30"); }
+  if (BLACKLIST_CH_RE.test(v.channel || "")) { s = 0; v._gate = false; why.push("저작권 블랙리스트 채널 제외"); }
   v._score = Math.max(0, Math.min(100, Math.round(s)));
   // 3) 등급 (관문을 통과한 영상만) + 상한 + 수동 검수
   let g = v._gate ? (v._score >= GRADE_CUT.S ? "S" : v._score >= GRADE_CUT.A ? "A" : v._score >= GRADE_CUT.B ? "B" : "C") : (v._score >= GRADE_CUT.A ? "A" : v._score >= GRADE_CUT.B ? "B" : "C");
@@ -608,6 +610,7 @@ const kindOf = v => {
   const hr = hangulRatio(v.title);
   if (hr >= 0.3) return ["local", "추정: 한국어 제목(한글 비율 " + Math.round(hr * 100) + "%)이라 현지 채널이 편집·소개한 영상으로 봄 (외국인이 한국어로 운영하는 채널이면 분류 바꾸기)"];
   if (hasKana(v.title)) return v._subj === "일본" ? ["local", "추정: 일본어 제목 + 일본 주제라 현지 편집·소개로 봄"] : ["unk", "추정: 일본어 제목이지만 주제가 한국·혼합이라 원본인지 알 수 없음"];
+  if (v._subj === "일본" && (hasKana(v.channel || "") || /\[?(overseas|foreign) reactions?\]?|日本食冒険記|訪日|日本に涙|ブラボージャパン/i.test((v.title || "") + " " + (v.channel || "")))) return ["local", "추정: 일본어 채널명 또는 해외반응(Overseas/Foreign Reaction) 편집·인터뷰 채널이라 현지 채널로 봄"];
   if (/[가-힣]/.test(v.channel)) return ["unk", "추정: 제목은 외국어인데 채널명이 한글이라 누가 운영하는지 알 수 없음 (확인 후 분류 바꾸기)"];
   if (REF_IDS.has(v.channel_id)) return ["unk", "추정: 벤치마킹 목록에 있는 채널이라 원본으로 단정할 수 없음"];
   if (!["한국", "일본"].includes(v._subj)) return ["unk", "추정: 대상국이 불분명하거나 한일 혼합"];

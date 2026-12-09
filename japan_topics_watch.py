@@ -26,8 +26,15 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "web", "japan_topics.js")
 STORE = os.path.join(BASE, "japan_topics_store.json")
 KST = timezone(timedelta(hours=9))
-MIN_SEC = 181
-MAX_ITEMS = 500
+MIN_SEC = 601
+MAX_ITEMS = 900
+EXCLUDE_JP_RE = re.compile(
+    r"official (music )?video|lyrics|\[?(overseas|foreign) reactions?\]?|海外の反応|"
+    r"danny\s*(&|and)\s*diggy|nicole\s*(&|and)\s*james\s*in\s*japan|"
+    r"日本食冒険記|ブラボージャパン|訪日ありがとう|日本に涙した旅人たち",
+    re.I,
+)
+KANA_RE = re.compile(r"[ぁ-んァ-ヶ]")
 
 # 주제 이름 -> (판별 정규식(JS·파이썬 공통 문법만 사용, 대소문자 무시), 설명)
 TOPICS = {
@@ -55,22 +62,34 @@ TOPICS = {
 }
 QUERIES = {
     "👶 아기·약자·가족 × 일본 대비": [
-        "traveling Japan with baby toddler subway", "Tokyo stroller baby foreigners shocked", "wheelchair accessible Japan reaction",
-        "family first time in Japan", "parents first time Japan reaction", "surprising my family with a Japan trip",
-        "외국인 아기 데리고 일본 지하철", "일본 가족 여행 외국인 반응"],
+        "traveling Japan with baby toddler vlog", "Japan with a baby stroller vlog", "Tokyo with toddler family vlog",
+        "wheelchair accessible Japan travel vlog", "first time in Japan with parents vlog", "bringing my parents to Japan first time",
+        "taking my mom to Japan first time vlog", "taking my dad to Japan first time vlog",
+        "family first time in Japan vlog", "surprising my parents Japan trip", "kids first time in Japan travel vlog",
+        "외국인 아기 데리고 일본 여행", "일본 가족 여행 외국인 브이로그",
+    ],
     "🆚 타국 비교·서비스 충격·체류연장": [
-        "visiting Japan after China culture shock", "making glasses in Japan JINS Zoff shocked", "Japan hospital emergency room cost foreigner",
-        "extending my stay in Japan Kyoto", "Japan vs Europe America culture shock", "why I don't want to leave Japan",
-        "일본 안경 맞추기 외국인 충격", "일본 병원 외국인 반응"],
+        "visiting Japan after China culture shock", "Japan after Europe travel vlog", "Japan vs America culture shock vlog",
+        "making glasses in Japan JINS Zoff", "buying glasses in Japan 30 minutes", "Japan hospital emergency room foreigner vlog",
+        "going to a doctor clinic in Japan foreigner", "we extended our stay in Japan", "extending my trip in Japan vlog",
+        "why I don't want to leave Japan vlog", "living in Japan vs USA cost of living", "Japanese school culture foreigner",
+        "일본 안경 맞추기 외국인", "일본 병원 외국인 체험",
+    ],
     "🚄 1장면 즉각 반응·접객·친절": [
-        "Shinkansen passing platform foreigners reaction", "Japanese hospitality foreigners shocked", "omotenashi foreigners reaction",
-        "Japan customer service shocked tourist", "stranger helped me in Japan kindness", "lost wallet Japan returned tourist",
-        "외국인이 감동한 일본 친절", "일본 접객 서비스 외국인 반응"],
+        "lost my wallet in Japan returned", "lost phone in Japan police koban", "Japanese kindness stranger helped me vlog",
+        "Japanese hospitality blew our minds", "rural Japan kindness locals travel vlog", "Shinkansen first time reaction vlog",
+        "Sunrise Izumo sleeper train Japan vlog", "Japanese highway rest stop service area vlog",
+        "walking alone at night Tokyo solo female vlog", "cycling across Japan locals kindness vlog",
+        "Japan customer service shocked tourist vlog", "omotenashi Japan first time vlog",
+    ],
     "🏮 이자카야·밤 술자리": [
-        "izakaya first time foreigner", "izakaya Japan night out foreigners", "Japanese bar hopping first time", "Golden Gai foreigners",
-        "Omoide Yokocho foreigners", "Tokyo izakaya night drinking vlog", "nomihodai Japan foreigners", "외국인 일본 이자카야 체험"],
+        "izakaya first time foreigner Japan vlog", "Japanese bar hopping first time vlog", "Golden Gai Omoide Yokocho vlog",
+        "Kanazawa Takayama Japan travel vlog", "Kyushu road trip Japan travel vlog", "Hokkaido winter trip first time vlog",
+        "staying in a traditional ryokan Japan first time", "Japanese convenience store 7-eleven first time vlog",
+    ],
     "🍣 일식·첫입 리액션 (보조)": [
-        "first time trying Japanese food reaction", "wagyu first time Japan reaction", "Japanese chef craftsmanship foreigners shocked"],
+        "first time trying Japanese food Japan vlog", "wagyu first time Japan travel vlog", "Japanese chef craftsmanship vlog",
+    ],
 }
 SORTS = ["EgIQAQ%3D%3D", "CAISBAgEEAE%3D", "CAMSAhAB"]  # 관련도순 / 이번 달 최신순 / 조회수순(전체 기간)
 JP_WORDS = ["japan", "japanese", "tokyo", "osaka", "kyoto", "hokkaido", "fukuoka", "okinawa", "일본", "도쿄", "오사카", "교토", "日本", "東京", "大阪", "京都"]
@@ -110,7 +129,7 @@ def main():
                         continue  # 한국이 함께 나오는 영상은 일본 주제가 아니므로 제외
                     if v["duration_sec"] is not None and v["duration_sec"] < MIN_SEC:
                         continue  # 쇼츠 제외 (길이를 모르면 유지)
-                    if re.search(r"official (music )?video|lyrics", text.lower()):
+                    if EXCLUDE_JP_RE.search(text) or KANA_RE.search(v["channel"]):
                         continue
                     v.update(country="일본", topics=topics)
                     found.setdefault(v["id"], v)
