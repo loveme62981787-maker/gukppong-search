@@ -4,7 +4,7 @@
 //  demote  : 최대 A 까지만 (사건·성과가 확인되면 S 재심사). status 'pending' = 사건 확인 대기
 //  exclude : 등급을 주지 않는다 (역방향·단순 팬 반응·한국과 무관 등)
 window.CURATION = {
-  promote: ["lN58VScauho", "WeK6MYYkjIo", "7mCYhMQaIl8", "Gg2jgCmsKj8", "A52vP_u0dqU", "0H2ipX9FKSo"],
+  promote: ["lN58VScauho", "WeK6MYYkjIo", "7mCYhMQaIl8", "Gg2jgCmsKj8", "A52vP_u0dqU", "0H2ipX9FKSo", "vZIXSQlzJKA", "MnW8hTrQRyY", "Qu0cjHiZY7s", "pzs1NJD5Hi4", "O_x51xnRSYc", "WxjX6SL1bDs", "rFj7klft5K4"],
   demote: {
     "x4k-f4J0rPY": "pending", "dw73VBUuKsY": "pending", "IbkYgEA5hGk": "pending",   // 국뽕 후킹은 강하지만 구체적 사건·성과 확인 필요
     "TuA67Mwqh94": "", "-2PBULqHSRs": "", "Ho8m7E3v96o": "", "pg3JEEOMsoc": "", "gcX4mY9f-10": "", "fhMW-iiWmOU": "", "CFou0Hx-KSY": "",

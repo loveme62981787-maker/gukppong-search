@@ -203,7 +203,7 @@ textarea{width:100%;min-height:64px;resize:vertical;font-size:13px}
 <!-- 위에서 아래로: 검색·정렬 → 자주 쓰는 필터(등급·유형·나라) → 선택한 필터 요약 → 접힌 세부 필터 탭 → 결과 수 → 카드 -->
 <div class="bar vmode">
   <input id="q" placeholder="제목·채널·메모 검색">
-  <select id="sort"><option value="score" selected>🏆 검토 우선순위(점수)순</option><option value="new">새로 들어온 순</option><option value="pub">업로드 최신순</option><option value="views">조회수순</option><option value="ratio">구독자 대비 조회수순</option><option value="myscore">🎯 내 채점 점수순 (채점한 영상만 앞에)</option><option value="subs">구독자순</option><option value="length">영상 길이순</option></select>
+  <select id="sort"><option value="score" selected>🏆 검토 우선순위(점수)순 (전체 추천)</option><option value="myscore">🎯 엄선 자막 채점순 (따로 고른 핵심 소재 먼저)</option><option value="new">새로 들어온 순</option><option value="pub">업로드 최신순</option><option value="views">조회수순</option><option value="ratio">구독자 대비 조회수순</option><option value="subs">구독자순</option><option value="length">영상 길이순</option></select>
   <select id="dir"><option value="desc">내림차순 (큰 것부터)</option><option value="asc">오름차순 (작은 것부터)</option></select></div>
 <div class="quick kindrow" id="listrow">
   <div class="qg kindseg"><b>📂 목록</b><span id="lists" style="display:contents"></span></div>
@@ -278,19 +278,19 @@ textarea{width:100%;min-height:64px;resize:vertical;font-size:13px}
 <script src="channels.js" onerror="window.CHANNELS=[]"></script>
 <script src="viral.js" onerror="window.VIRAL=[]"></script>
 <script src="experience.js" onerror="window.EXPERIENCE=[]; window.EXP_TOPICS={}"></script>
-<script src="japan_topics.js?v=20261209b" onerror="window.JP_TOPIC_ITEMS=[]; window.JP_TOPICS={}"></script>
-<script src="global_topics.js?v=20261209" onerror="window.GLOBAL_ITEMS=[]; window.GLOBAL_TOPICS=[]"></script>
+<script src="japan_topics.js?v=20261209c" onerror="window.JP_TOPIC_ITEMS=[]; window.JP_TOPICS={}"></script>
+<script src="global_topics.js?v=20261209c" onerror="window.GLOBAL_ITEMS=[]; window.GLOBAL_TOPICS=[]"></script>
 <script src="global_topics_jp.js?v=20261209" onerror="window.GLOBAL_ITEMS_JP=[]; window.GLOBAL_TOPICS_JP=[]"></script>
 <script src="topic_candidates.js" onerror="window.TOPIC_CANDIDATES=[]"></script>
 <script src="experience_assignments.js" onerror="window.EXPERIENCE_ASSIGNMENTS={}"></script>
 <script src="channel_country.js" onerror="window.CHANNEL_COUNTRY={}"></script>
 <script src="benchmark.js" onerror="window.BENCHMARK=[]"></script>
-<script src="taiwan_exp.js?v=20261209" onerror="window.TAIWAN_EXP=[]"></script>
+<script src="taiwan_exp.js?v=20261209c" onerror="window.TAIWAN_EXP=[]"></script>
 <script src="alerts.js" onerror="window.ALERTS=[]"></script>
 <script src="reference.js" onerror="window.REFERENCE=[]"></script>
-<script src="curation.js" onerror="window.CURATION={promote:[],demote:{},exclude:[]}"></script>
+<script src="curation.js?v=20261209c" onerror="window.CURATION={promote:[],demote:{},exclude:[]}"></script>
 <script src="scorer.js?v=20261209" onerror="window.GukScore=null"></script>
-<script src="scores.js?v=20261209" onerror="window.SCORES={items:[]}"></script>
+<script src="scores.js?v=20261209c" onerror="window.SCORES={items:[]}"></script>
 <script src="auto_scores.js?v=20261209" onerror="window.AUTO_SCORES={items:[]}"></script>
 <script src="cc_videos.js?v=cc65n1101" onerror="window.CC_VIDEOS=[]"></script>
 <script src="video_licenses.js?v=cc65n1101" onerror="window.VIDEO_LICENSES={schema:1,items:{}}"></script>
@@ -835,7 +835,7 @@ const scGradeOK = (v, k) => v._sc && (k === "scored" ? !v._sc.held : k === "A" ?
 if (SCI.length) {
   document.getElementById("scgrp").hidden = false;
   mkMulti(document.getElementById("scg"), [["scored", "🎯 채점됨", V.filter(v => scGradeOK(v, "scored")).length], ["A", "A 이상 (68점~)", V.filter(v => scGradeOK(v, "A")).length], ["B", "B (54~67)", V.filter(v => scGradeOK(v, "B")).length], ["C", "C (53 이하)", V.filter(v => scGradeOK(v, "C")).length], ["H", "보류", V.filter(v => scGradeOK(v, "H")).length]], scGSel, V.length, () => render());
-  mkMulti(document.getElementById("scv"), [["kr", "🇰🇷 한국판", V.filter(v => v._sc && v._sc.ver === "kr").length], ["jp", "🇯🇵 일본판", V.filter(v => v._sc && v._sc.ver === "jp").length]], scVSel, V.length, () => render());
+  mkMulti(document.getElementById("scv"), [["kr", "🇰🇷 한국판", V.filter(v => v._sc && v._sc.ver === "kr").length], ["jp", "🇯🇵 일본판", V.filter(v => v._sc && v._sc.ver === "jp").length], ["tw", "🇹🇼 대만판", V.filter(v => v._sc && v._sc.ver === "tw").length]], scVSel, V.length, () => render());
   document.querySelectorAll("#scg .chip").forEach(b => { const t = {scored: "스크립트를 읽고 직접 채점한 영상만 (제목·조회수 기준 🏆 등급과 별개)", A: "68점 이상 (S 82+, A 68~81)", B: "54~67점", C: "53점 이하 — 단독으로는 약하고 장면만 컷으로 쓰기 좋은 영상", H: "대사가 거의 없어 점수를 내지 않은 영상"}[b.dataset.k]; if (t) b.title = t; });
 }
 [["rxkr", "kr_ex", "🚫 서울·부산·제주 제외", "한국 소재 영상 중 제목에 다른 지역 이름(경주·강원·전라·경남 등)이 있고, 서울·부산·제주(제주도 전역)와 다른 나라 지명은 없는 영상. 지역 근거가 없으면 지방으로 보지 않아요. 데이터는 지우지 않고 화면에서만 걸러요."],
