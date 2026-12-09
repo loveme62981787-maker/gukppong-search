@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -11889,7 +11889,75 @@
    "lf_country": "KR",
    "lf_basis": "foreign_title",
    "lf_query": "foreigner first time Korea travel vlog"
+  },
+  "tGgpYkkloZs": {
+   "id": "tGgpYkkloZs",
+   "title": "일본 2박3일 17끼 여행ㅋㅋ",
+   "channel": "가오니의 메뉴판GAONI",
+   "channel_id": "UCJ66AvaHJ2pHD_-AyUailuQ",
+   "subs": null,
+   "views": 973806,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2202,
+   "published": "2025-11-28",
+   "first_seen": "2026-12-09",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "Td0PVx-PvtA": {
+   "id": "Td0PVx-PvtA",
+   "title": "대만 2박3일 vlog | 엄친아와 단둘이 떠나는 ☠️ | 7월 대만 악명 높은 이유가 있어요 ^^; | 타이베이 맛집 공유 | 버블티 • 망고빙수 • 우유훠궈 • 딤섬 • 우육면",
+   "channel": "츄르희",
+   "channel_id": "UCnzkFzJ-j0BsBBQNgVjf8lw",
+   "subs": null,
+   "views": 42313,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1526,
+   "published": "2026-07-17",
+   "first_seen": "2026-12-09",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "타이베이 대만 여행 브이로그"
+  },
+  "afPLG-FXd24": {
+   "id": "afPLG-FXd24",
+   "title": "🇹🇼 나 혼자 4박5일 대만 여행 vlog 2 🧋최고의 망고 빙수를 찾아서🍧, 현지인 맛집, 카페 추천 • 단수이 당일치기, 여행초보는 이대로만!🌟",
+   "channel": "이나리 LEENARI",
+   "channel_id": "UCijddB5L1kCtfyEXpMRqDWg",
+   "subs": null,
+   "views": 19868,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2115,
+   "published": "2026-08-25",
+   "first_seen": "2026-12-09",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "타이베이 대만 여행 브이로그"
+  },
+  "Z4jkl2z6XTA": {
+   "id": "Z4jkl2z6XTA",
+   "title": "나혼자 대만 여행 vlog ① 🇹🇼 혼여행 쌉고수가 싹 아르켜줄게✨ 중산카페거리·융캉제·우유훠궈·망고빙수·누가크래커·소품샵·시티즌M호텔 (구글맵공유) with.추성훈 아조씨",
+   "channel": "이번주여니 thisweekofyeoni",
+   "channel_id": "UCW7_G3d5QC-3xlJ72YiDkUA",
+   "subs": null,
+   "views": 37110,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1730,
+   "published": "2026-09-27",
+   "first_seen": "2026-12-09",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "타이베이 대만 여행 브이로그"
   }
  },
- "collected_at": "2026-12-08T03:10:26Z"
+ "collected_at": "2026-12-09T00:18:21Z"
 }
