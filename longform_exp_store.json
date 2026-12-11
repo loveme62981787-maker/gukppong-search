@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -11957,7 +11957,41 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "타이베이 대만 여행 브이로그"
+  },
+  "w6WyGvnf8oY": {
+   "id": "w6WyGvnf8oY",
+   "title": "Tip to foreigners who wants to visit Korea pt. 2",
+   "channel": "grotesqueinblack",
+   "channel_id": "UCKSKTfD7IX0Y6lTf10YCsvA",
+   "subs": null,
+   "views": 3817,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1599,
+   "published": "2012-02-02",
+   "first_seen": "2026-12-11",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners Korea trip experience"
+  },
+  "2kjpkq8XvD8": {
+   "id": "2kjpkq8XvD8",
+   "title": "🇹🇼 First Time at Raohe Night Market | Taipei Street Food | Daphne Barcelona",
+   "channel": "Daphne Barcelona",
+   "channel_id": "UC0cUAnNawZugng09x6SVDKw",
+   "subs": null,
+   "views": 11925,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1228,
+   "published": "2026-01-03",
+   "first_seen": "2026-12-11",
+   "lf_country": "TW",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Taiwan night market experience"
   }
  },
- "collected_at": "2026-12-09T13:34:49Z"
+ "collected_at": "2026-12-11T06:48:11Z"
 }
