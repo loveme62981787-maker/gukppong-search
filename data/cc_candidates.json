@@ -536,6 +536,23 @@
    "title": "First Japan Trip | Day 7 Arashiyama | Togetsu-kyo, Kimonocha Cafe, Sanshu-in, Sagano Bamboo Forest",
    "views": 407
   },
+  "3cTcVcMMd_k": {
+   "attempted_at": "2026-12-11T10:16:21Z",
+   "channel": "HeyyTosh - Telugu",
+   "channel_id": "UCsF0P4iDzRmVgAEUVFviRcA",
+   "country": "대만",
+   "duration_sec": 1477,
+   "error": null,
+   "fail_count": 0,
+   "first_seen": "2026-12-11",
+   "id": "3cTcVcMMd_k",
+   "length": "24:37",
+   "published": "2026-11-25",
+   "query": "Taiwan travel vlog",
+   "status": "verified",
+   "title": "Taiwan Travel Vlog | తైవాన్‌లో సిటీ దాటి వెళ్తే ఇలా ఉంటుందా? 🤯 Taipei to Xincheng 🇹🇼",
+   "views": 2313
+  },
   "3yAVEDDa5QQ": {
    "attempted_at": "2026-11-14T14:05:55Z",
    "channel": "Eat See Wander",
@@ -2660,16 +2677,19 @@
    "views": 308
   },
   "IUdUnUg_MZQ": {
+   "attempted_at": "2026-12-11T10:16:20Z",
    "channel": "TDOT GlobeTrotter",
    "channel_id": "UCBw0kTuZ6cQAvwxyU0VKB-A",
    "country": "일본",
    "duration_sec": 586,
+   "error": null,
    "fail_count": 0,
    "first_seen": "2026-12-08",
    "id": "IUdUnUg_MZQ",
    "length": "9:46",
+   "published": "2026-03-11",
    "query": "Osaka food tour",
-   "status": "pending",
+   "status": "verified",
    "title": "I Tried Japan's BEST Foods 🇯🇵",
    "views": 344
   },
@@ -5647,16 +5667,19 @@
    "views": 1634
   },
   "b5HANAC8BhI": {
+   "attempted_at": "2026-12-11T10:16:20Z",
    "channel": "Rice Squad",
    "channel_id": "UCvpAuunAEsJSaJRnq7iX4jA",
    "country": "한국",
    "duration_sec": 725,
+   "error": null,
    "fail_count": 0,
    "first_seen": "2026-12-08",
    "id": "b5HANAC8BhI",
    "length": "12:05",
+   "published": "2024-12-11",
    "query": "first time in Korea",
-   "status": "pending",
+   "status": "verified",
    "title": "Korean Pop Singer tries Filipino Sinigang for the First Time (ft. Shin Jiyoon)",
    "views": 204004
   },
@@ -9749,7 +9772,7 @@
    "found": 25
   },
   "대만|Taiwan travel vlog": {
-   "at": "2026-12-01T22:40:37Z",
+   "at": "2026-12-11T10:16:18Z",
    "found": 25
   },
   "대만|Taiwan trip": {
@@ -9781,7 +9804,7 @@
    "found": 25
   },
   "일본|Kyoto trip": {
-   "at": "2026-12-04T23:16:02Z",
+   "at": "2026-12-11T10:16:16Z",
    "found": 25
   },
   "일본|Osaka food tour": {
@@ -9801,7 +9824,7 @@
    "found": 25
   },
   "한국|Busan trip": {
-   "at": "2026-12-06T01:41:38Z",
+   "at": "2026-12-11T10:16:13Z",
    "found": 25
   },
   "한국|Jeju island travel": {
@@ -9833,5 +9856,5 @@
    "found": 25
   }
  },
- "updated": "2026-12-10T19:43:19Z"
+ "updated": "2026-12-11T10:16:22Z"
 }
