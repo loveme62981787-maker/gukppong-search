@@ -1,42 +1,60 @@
 {
-  "updated": "2026-12-11 20:24",
+  "updated": "2026-12-12 11:23",
   "items": [
     {
-      "id": "gn_5396859868",
+      "id": "gn_4105460624",
       "category": "economy",
-      "title": "\"60만원 알바비에 국민연금 9만원 나와\" SNS 글 논란에 입 연 정부 [지금이뉴스]",
-      "summary": "YTN 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tbEVwaVRfQ21rME02VEExdWFOX0c5emhDZTFqT1Zub0xwSWVqdW00eS1wQjlPakduRm90RDRDY0d4MFB3QjRGVlJGUW12YVZyWTUwSnc0TWtVQ1Jyb0VmVEY1ZmlDRFMxVkZWbTNZamNtSk5LVmc?oc=5",
+      "title": "새해 국민연금 보험료율 10%로 인상…자영업자·청년 지원책 확대",
+      "summary": "이코노미스트 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5od2pRTXJRenR6bzFWdDM3c1BWRFFvUVNMaW45T2FUQ19KV3ViVENJLUJDaHBVWGRtUkprM3lzZkdYT1RsVHZyMUw2S3otc2pQVE50bTZUdHRnYXFDUkdiT2NB?oc=5",
       "thumb": "",
-      "source": "YTN",
+      "source": "이코노미스트",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-12",
+      "badges": [
+        "10%"
+      ],
+      "score": 99,
+      "hook": "새해 국민연금 보험료율 10%로 인상…자영업자· [10%]"
+    },
+    {
+      "id": "gn_4180512003",
+      "category": "economy",
+      "title": "새해 국민연금 인상...월 300만원 벌면 직장인 7500원·자영업자 1.5만원↑",
+      "summary": "조세일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tOUE5YnMxY2JOeU5lRlVSck9NUk82LWVmOTB4bFczM3pGRXNXaW5IMXNxSXRNRnlZeUowVmJ5OGtISkFkTjRqOHo2cWNQck4wbFREdXJvdzVXM2RpUlJTVUJpeUQ5M3BfYm5OY1R1VQ?oc=5",
+      "thumb": "",
+      "source": "조세일보",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-12",
+      "badges": [
+        "월 300만원",
+        "7500원",
+        "1.5만원"
+      ],
+      "score": 99,
+      "hook": "새해 국민연금 인상...월 300만원 벌면 직장 [월 300만원]"
+    },
+    {
+      "id": "gn_3274491771",
+      "category": "economy",
+      "title": "“손떨려” 알바로 60만원 버는데 국민연금 9만원 논란…정은경 “5만7000원”",
+      "summary": "문화일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51cXFpMHNoQWdNZmdWUlYwNXNGY3BxRjBUa1BlVG5Na2I2WlZkbjNMT3NDaVFiZ1BBbWQ0T1ZKX3hiZUhFT3R4d3hRMzdtb3At?oc=5",
+      "thumb": "",
+      "source": "문화일보",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
       "published": "2026-12-11",
       "badges": [
         "60만원",
-        "9만원"
+        "9만원",
+        "7000원"
       ],
       "score": 99,
-      "hook": "\"60만원 알바비에 국민연금 9만원 나와\" SN [60만원]"
+      "hook": "“손떨려” 알바로 60만원 버는데 국민연금 9만 [60만원]"
     },
     {
-      "id": "gn_3502466097",
-      "category": "economy",
-      "title": "월 60만 원 버는 대학생, 국민연금 얼마 낼까…사업장 가입 땐 2만8500원",
-      "summary": "이투데이 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaME9nczVOalZGaGpBZlNKcjRxMHdFQ1dERHo2SzY0bVA2aUdjSWdpYWkzVEFQYktKdmNUODF4bmxKUEQ3TEh4RjY5M1dabTlvNENpdTBQalVCZw?oc=5",
-      "thumb": "",
-      "source": "이투데이",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-11",
-      "badges": [
-        "월 60만 원",
-        "8500원"
-      ],
-      "score": 98,
-      "hook": "월 60만 원 버는 대학생, 국민연금 얼마 낼까 [월 60만 원]"
-    },
-    {
-      "id": "gn_4002739891",
+      "id": "gn_7768665220",
       "category": "economy",
       "title": "산재급여 ‘가능성’에 국민연금 감액? 해결 초점 국민연금법 개정안 발의",
       "summary": "약사공론 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -48,6 +66,37 @@
       "badges": [],
       "score": 90,
       "hook": "산재급여 ‘가능성’에 국민연금 감액? 해결 초점"
+    },
+    {
+      "id": "gn_2454360586",
+      "category": "economy",
+      "title": "애플 로고만으론 부족해…아이폰 듀오가 갤럭시 폴드에 배워야 할 교훈",
+      "summary": "디지털투데이 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIQU5FU3haYzJ2cXpubmZ0Sk9UOER6cFVJVld5YXFYQW9KYngtRVgtc3I4LW5pOHNsMFBUSUowclhka2d1UFMwWDdqbU9tbHFLS092M0Vmd3ZlZms0a0JmQTBlN0JWNG52dlB4Sk5UdFphQWM?oc=5",
+      "thumb": "",
+      "source": "디지털투데이",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-10",
+      "badges": [],
+      "score": 88,
+      "hook": "애플 로고만으론 부족해…아이폰 듀오가 갤럭시 폴"
+    },
+    {
+      "id": "gn_5719901962",
+      "category": "economy",
+      "title": "애플 주가, 2026년 하반기 얼마까지 오를까? 2027·2030년 전망까지 총정리",
+      "summary": "Mitrade 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVQwQjVENkZHUjFVS2xkLTBRZHc1cTNrdkdjRkJLTzlSanhvM0NyLTFRZC14M1lQUkVjLXNvRVlSZ2ZQNG1kTGYwZnBRQUU2MDhtOERtbnYtMHZJck1NZ2JlNXYxc1FCeHl4cVhHU19DdC00N2VQVmVUekFBcXhYMW1JME4?oc=5",
+      "thumb": "",
+      "source": "Mitrade",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-10",
+      "badges": [
+        "2026년",
+        "2030년"
+      ],
+      "score": 84,
+      "hook": "애플 주가, 2026년 하반기 얼마까지 오를까? [2026년]"
     },
     {
       "id": "kogl_148977826",
@@ -88,23 +137,7 @@
       "hook": "디지털 온누리상품권 10% 특별 할인…이달 10 [10%]"
     },
     {
-      "id": "gn_3440785655",
-      "category": "economy",
-      "title": "소비자 선택은 갤럭시 Z 폴드8…329만원 아이폰 듀오, 가격·무게·품질 ‘삼중 부담’",
-      "summary": "라이센스뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NcDJ6b21ueUhBLWJfdWZUQnBSb2pKN0Q0YnliSTM5NGQwSUVJakpDR2hBU2pfX0pySl9kaHdLUExmS2l5TVRyUHo2bmMyTmRJaXRXbU1zZ1Awbl9SMDRjRVlmbGNmY3piNEpR?oc=5",
-      "thumb": "",
-      "source": "라이센스뉴스",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-10",
-      "badges": [
-        "329만원"
-      ],
-      "score": 81,
-      "hook": "소비자 선택은 갤럭시 Z 폴드8…329만원 아이 [329만원]"
-    },
-    {
-      "id": "gn_1039186796",
+      "id": "gn_6810611590",
       "category": "economy",
       "title": "[게시판] 국민연금, 몽골 사회보험청과 수급권 확인 협약",
       "summary": "연합뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -118,46 +151,32 @@
       "hook": "국민연금, 몽골 사회보험청과 수급권 확인 협약"
     },
     {
-      "id": "gn_2415057571",
+      "id": "gn_2470574860",
       "category": "economy",
-      "title": "美 코인株 투자한 국민연금, 주가 급락에 수천억원 평가손실",
-      "summary": "Chosunbiz 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnRuXzB4VGJDTW83SERYakdJS2lhOUdhOHhsdFNNaXpPVDdqYWJFQ19hd1RYZ1ZWZjVHb3V1YzdvdkI1WGlseVNSaWV4SWIwUzNUekZNbFE4cExsU3MwTmRCc29nOUV0RTlOYWdxdVRVbW0xY0kyZ3BRUzItdmlLR9IBlAFBVV95cUxPLW4xZ2NnRTZidVBjUkRNYXZwdGFnYTdmYVNPYnFEUzUyTkJLTE1WUWl1SjhhQWN2NmV4cG5rLURBeTlIeXVLZENoVVk0aGlFdE42U2g2OUM5cTZkdzJ0NFpfWjZyQ1JZYWM1c2pLVzBVaGs2aHNETV9UcmloWUJkMVU2U3Jzc3B5MkFkQkpkZVBzUmRS?oc=5",
+      "title": "국민연금, 몽골과 수급권 확인 협약… 해외 연금 부정수급 예방",
+      "summary": "천지일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mT3VsYzlJSnJNSE9FajZ1dHpkc0E3RHFYNm1RckhwdjNDOTZUaUZpaGxoVGdQMUstNDB3UlFtTXpSLVlmM09GN1pIc0pjWHJJaEJMOE9CdlB4RW5WS00tcVdxMXVBOUNhemc?oc=5",
       "thumb": "",
-      "source": "Chosunbiz",
+      "source": "천지일보",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
       "published": "2026-12-11",
       "badges": [],
       "score": 80,
-      "hook": "美 코인株 투자한 국민연금, 주가 급락에 수천억"
+      "hook": "국민연금, 몽골과 수급권 확인 협약… 해외 연금"
     },
     {
-      "id": "gn_3555900213",
+      "id": "gn_7498453110",
       "category": "economy",
-      "title": "국민연금, 몽골인 수급권 확인 간소화…증빙서류 제출 부담↓",
-      "summary": "뉴스1 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01ZnllbkZuTGN2a1owQmJRVmJRQnNUSWZtMmpsTWVUYmtBQ1BibVVHbktfcWVmWU9XdmFsSWp4MGtZNFJmZlpEbUYtNzBNUzFybUJQMA?oc=5",
+      "title": "(최인식 AI경영이야기) 국민연금은 청년을 위한 제도인가, 청년에게 부담을 떠넘기는 행정인가",
+      "summary": "한국소통저널 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwQ2YzeGREbnlPeXhpQWtTcXQxelBmVUxfVkthZkhHU2Rma3ZSdGd0cm1WdzNUVTRtNW9JMnRlOXRVUGUtREJMY3JUV2gyZU00Z3dTazdtRUo0dWoxLXhJcW4xUm5WVjlU?oc=5",
       "thumb": "",
-      "source": "뉴스1",
+      "source": "한국소통저널",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
       "published": "2026-12-11",
       "badges": [],
       "score": 80,
-      "hook": "국민연금, 몽골인 수급권 확인 간소화…증빙서류 "
-    },
-    {
-      "id": "gn_7568359186",
-      "category": "economy",
-      "title": "국민연금공단, 몽골과 수급권 확인 협력…해외 연금 지급 관리 강화",
-      "summary": "서울뉴스통신 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qS3RkdkZFaGdWa25jdDZOMGlkdnh6NGhNQnJvQ1VaSERCQjlMd3JQSFlPY3MyNHRwZ1ZOamZrSXo5RlJUOHNlWXVLaUV6eDNxekpaYkFvRFJkbFRyT2EzT2RRTGFQeEtxMHdF?oc=5",
-      "thumb": "",
-      "source": "서울뉴스통신",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-11",
-      "badges": [],
-      "score": 80,
-      "hook": "국민연금공단, 몽골과 수급권 확인 협력…해외 연"
+      "hook": "국민연금은 청년을 위한 제도인가, 청년에게 부담"
     },
     {
       "id": "kogl_148977783",
@@ -177,7 +196,7 @@
       "hook": "정부·현대차, 8조 5000억 원 규모 '미래차 [5000억 원]"
     },
     {
-      "id": "gn_3649184826",
+      "id": "gn_6519470706",
       "category": "economy",
       "title": "삼성전자 21만원·SK하이닉스 169만원…반등에도 웃지 못하는 개미들, 외국인은 언제 돌아올까",
       "summary": "데일리25 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -194,35 +213,20 @@
       "hook": "삼성전자 21만원·SK하이닉스 169만원…반등에 [21만원]"
     },
     {
-      "id": "gn_5717098786",
+      "id": "gn_6517072937",
       "category": "economy",
-      "title": "TSMC 점유율 74% 기록…삼성 파운드리, HBM4 효과에도 5.4%",
-      "summary": "아이뉴스24 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1UThmNElHRzZZTjBBZlNTZmdueXlLc2R6dW5kUlYzYmNDNzFHbWNrWlJiX2FiRUQ5c2ZFUElGNDVRSndMOC1jd2tpOA?oc=5",
+      "title": "전남광주 통합지원금 20조원 활용 모색…\"투자사업 발굴\"",
+      "summary": "뉴시스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnWFpYREJEYWo4akZ4OXVrOFNSNS1IZW1VclFOUDh2TkZNelM1MlMwX0lkb0o4clFSVU1SdlRrX2dmZjM2bnIzOFNTeXhVOUJScVlwWGdHN2Uxa3JoajlqcNIBeEFVX3lxTE5jeUEzZGEyeVhjT0JSdldHZ2tpdDh3WDhTcDlsYnV5NXhGMzNCWl94bDEzOHVWQzVyeElDRDdUbDhQeFNBNmZGcGt3aWVDUlp2UkVsZ1ZYdkRCcFcybE1pZkNWaEJtNHVCNnNncVNaUkJuRHJpQ081Yg?oc=5",
       "thumb": "",
-      "source": "아이뉴스24",
+      "source": "뉴시스",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-10",
+      "published": "2026-12-12",
       "badges": [
-        "74%",
-        "5.4%"
+        "20조원"
       ],
-      "score": 74,
-      "hook": "TSMC 점유율 74% 기록…삼성 파운드리, H [74%]"
-    },
-    {
-      "id": "gn_9411534275",
-      "category": "economy",
-      "title": "베트남에서 아이폰 18 프로 맥스 가격이 수백만 VND 인하되었습니다.",
-      "summary": "Vietnam.vn 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU53LUpzV0dkT0txM1BZYjVhd3J3S21pcm1uMjhDR0ItY1p0RC14OGVsU3h2ZzFrczlqWGM5NHg4aGdzWWRvN1JHVXd5dWRjUlp1eks4TFQ2TERvNTRlODlGLTdrYlRZejAxc2xmUUhMQk1QUVBWUzdibWcyLXdhSDZB?oc=5",
-      "thumb": "",
-      "source": "Vietnam.vn",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-11",
-      "badges": [],
-      "score": 70,
-      "hook": "베트남에서 아이폰 18 프로 맥스 가격이 수백만"
+      "score": 69,
+      "hook": "전남광주 통합지원금 20조원 활용 모색…\"투자사 [20조원]"
     },
     {
       "id": "kogl_148977801",
@@ -281,6 +285,39 @@
       "hook": "법인택시 운전 경력 6개월 이상 '개인택시 양수 [6개월]"
     },
     {
+      "id": "gn_7093903109",
+      "category": "economy",
+      "title": "2027년 수익성 방어 사활…삼성전자, '트라이폴드2' 힘 빼고 실리 노선",
+      "summary": "파이낸셜포스트 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EdkJyaWJZc0s2cVU3dkNzeURkQlFFVTFPV2hFb2hPa1RHd0p0SWoyYTY1WU1VczdBeVFxVk1VSFhDMXBZem1NeExFU0hsR09NQ2MwUDA2enVTN01CdXYza3FFOFBZMlhwejRWYmR5R0hra0Jh?oc=5",
+      "thumb": "",
+      "source": "파이낸셜포스트",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-11",
+      "badges": [
+        "2027년"
+      ],
+      "score": 65,
+      "hook": "2027년 수익성 방어 사활…삼성전자, '트라이 [2027년]"
+    },
+    {
+      "id": "kogl_156793460",
+      "category": "kogl1",
+      "title": "산업통상부 정례브리핑",
+      "summary": "2026년 12월 7일 산업부 대변인 정례브리핑하도록 하겠습니다. 이번 주 보도계획은 총 24건 있습니다. 장차관 일정 위주로 상세한 내용 말씀드리도록 하겠습니다. 우선 김",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=156793460",
+      "thumb": "https://www.korea.kr/images/event/korea_logo_2024.jpg",
+      "source": "대한민국 정책브리핑",
+      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
+      "published": "2026-12-12",
+      "badges": [
+        "2026년",
+        "24건"
+      ],
+      "score": 63,
+      "hook": "산업통상부 정례브리핑 [2026년]"
+    },
+    {
       "id": "kogl_148977806",
       "category": "kogl1",
       "title": "'전국민 AI 페스티벌' 개막…500만 명 'AI 경진대회' 결실",
@@ -315,7 +352,7 @@
       "hook": "'문화선도산단' 내년 4곳 추가 선정…2030년 [2030년]"
     },
     {
-      "id": "gn_6399786940",
+      "id": "gn_3346292652",
       "category": "celeb",
       "title": "방탄소년단, 비욘세 넘고 새 역사 썼다..韓 가수 최초 美 빌보드 '톱 투어' 1위[공식]",
       "summary": "조선일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -329,6 +366,22 @@
       ],
       "score": 61,
       "hook": "방탄소년단, 비욘세 넘고 새 역사 썼다..韓 가 [1위]"
+    },
+    {
+      "id": "gn_2937808745",
+      "category": "celeb",
+      "title": "BTS, 韓 가수 최초 美 빌보드 연말 결산 투어 매출 1위",
+      "summary": "뉴스핌 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12aVp1NEUzUXJyZ2NtVVRvZ3EtYm9VYVExSzNnczNsMDRXZTBjOTlCRlktbGNrWndRRGtRWHdQSWxmaWdrUndmdGRCYURVWTU4ckxCMG9UX0oxMzVs?oc=5",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg/960px-17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "뉴스핌",
+      "license": "✅ Wikimedia CC BY 3.0 de (사진 출처: Ralf Roletschek)",
+      "published": "2026-12-09",
+      "badges": [
+        "1위"
+      ],
+      "score": 61,
+      "hook": "BTS, 韓 가수 최초 美 빌보드 연말 결산 투 [1위]"
     },
     {
       "id": "kogl_148977392",
@@ -359,21 +412,7 @@
       "hook": "연말정산, 12월이 지나기 전에 확인하세요!"
     },
     {
-      "id": "gn_1849012030",
-      "category": "economy",
-      "title": "연금공단, 몽골 수급권 확인 협약…연금 누수 막는다",
-      "summary": "뉴시스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTnBKR09acGVqTXFvbmp1RENkTWtvUkExM3ZCdklCT1VfVklxaEFIQ2NlenQweGM3YzA5MmVLTjBraHc0NWNFSUhmbkUzZmJ0OEx1aTBZeUNFNkwzeEZTRFY3ZXFKcC1fdDllLU93RFdCZE8xNVVjNtIBeEFVX3lxTFBCTnBKR09acGVqTXFvbmp1RENkTWtvUkExM3ZCdklCT1VfVklxaEFIQ2NlenQweGM3YzA5MmVLTjBraHc0NWNFSUhmbkUzZmJ0OEx1aTBZeUNFNkwzeEZTRFY3ZXFKcC1fdDllLU93RFdCZE8xNVVjNg?oc=5",
-      "thumb": "",
-      "source": "뉴시스",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-11",
-      "badges": [],
-      "score": 58,
-      "hook": "연금공단, 몽골 수급권 확인 협약…연금 누수 막"
-    },
-    {
-      "id": "gn_7993999346",
+      "id": "gn_7966739981",
       "category": "celeb",
       "title": "BTS 빌보드 연간 투어 매출 1위, 7761억 원으로 역대 최대 기록 🏆",
       "summary": "뉴닉 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -390,41 +429,7 @@
       "hook": "BTS 빌보드 연간 투어 매출 1위, 7761억 [1위]"
     },
     {
-      "id": "gn_6833874236",
-      "category": "celeb",
-      "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
-      "summary": "연합뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcmdlSEt0SF9Fei1oVUczZzd1Y0twNWx2bTRDZzFWYXVCeExvRkdFQ1ZROXBTaVZoSGg4Q1ZOaVNNVkdwSDJZejM5OHNIZnF1M0tQdFFVcnBzTzTSAWBBVV95cUxPQUNjNm9Yam1fbmUyR2dsTWxlTnA0R1NpNk9qQkUxcUNsY2lCcEM5RnNSWEZrdHh1NUFVaE81LVV1ZWdTeFJhWFNOS3BMMlVLanZBdzhPNXY4UzQ3OVIzQmo?oc=5",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg/960px-17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "source": "연합뉴스",
-      "license": "✅ Wikimedia CC BY 3.0 de (사진 출처: Ralf Roletschek)",
-      "published": "2026-12-09",
-      "badges": [
-        "761억원",
-        "1위"
-      ],
-      "score": 58,
-      "hook": "BTS, 연간 투어 매출 7천761억원 세계 1 [761억원]"
-    },
-    {
-      "id": "gn_1862735107",
-      "category": "celeb",
-      "title": "BTS, 연간 투어 매출 7761억원 세계 1위…빌보드 역대 최대",
-      "summary": "전남일보|진일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kbWFESzlwY2FneDZLdHlScm1NUlYtZGc3eVNHRDJNQU5UeTB2TmNWNFlqcVFpb2M2Z2hzY2NNTmtGYUpnbzZYMzVGOHhaTG9OR19vYm1CbGVpNHVPd25maFZxSW1vOHBSSzQ4UUowOA?oc=5",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg/960px-17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "source": "전남일보|진일보",
-      "license": "✅ Wikimedia CC BY 3.0 de (사진 출처: Ralf Roletschek)",
-      "published": "2026-12-09",
-      "badges": [
-        "7761억원",
-        "1위"
-      ],
-      "score": 58,
-      "hook": "BTS, 연간 투어 매출 7761억원 세계 1위 [7761억원]"
-    },
-    {
-      "id": "gn_8560873156",
+      "id": "gn_1471795558",
       "category": "celeb",
       "title": "BTS, 2026 연간 투어 매출 7761억 원 세계 1위...‘역대 최대’",
       "summary": "한국증권신문 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -441,7 +446,7 @@
       "hook": "BTS, 2026 연간 투어 매출 7761억 원 [7761억 원]"
     },
     {
-      "id": "gn_7932308411",
+      "id": "gn_2902938770",
       "category": "economy",
       "title": "애플답지 않아…소프트웨어·내구성·판매량 '도마 위'",
       "summary": "디지털투데이 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -455,7 +460,7 @@
       "hook": "애플답지 않아…소프트웨어·내구성·판매량 '도마 "
     },
     {
-      "id": "gn_2698184846",
+      "id": "gn_8226560638",
       "category": "economy",
       "title": "애플, iPhone Air 3 출시하지 않을 수도",
       "summary": "mobidevices.com 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -469,7 +474,21 @@
       "hook": "애플, iPhone Air 3 출시하지 않을 수"
     },
     {
-      "id": "gn_4997442618",
+      "id": "gn_5218556454",
+      "category": "economy",
+      "title": "EU 이사회, 전기요금 미래 대비 제안에 대한 입장 채택 - 뉴스 및 통계",
+      "summary": "IndexBox 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ3J2dzByMnRrWHcwXzdaTkgxNjk5Q1h2bW9FcExBcVBDRUZNbjQ3NkpRbnYtbjF1SDNINm5ra1hvblJqa2lfd2tTUVRMZTVDZThlT3B5M25NeTE5N0JsbUc0NW1wWGYzSVdzMHZhNHBxaXZOLVZ1SHlPdTFsZ0MxQ1g1VjlIa2E5Y0lrVU0zbDN6dE10SlhIdEJPZ0hEc0RXbmNhY2ZBQlF0b0FwRGJxaUpR?oc=5",
+      "thumb": "",
+      "source": "IndexBox",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-11",
+      "badges": [],
+      "score": 56,
+      "hook": "EU 이사회, 전기요금 미래 대비 제안에 대한 "
+    },
+    {
+      "id": "gn_6219341542",
       "category": "economy",
       "title": "삼성전자 DX부문, 비용 부담 경감책에 손 뻗는 '중국산 반도체'",
       "summary": "FETV 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -483,7 +502,7 @@
       "hook": "삼성전자 DX부문, 비용 부담 경감책에 손 뻗는"
     },
     {
-      "id": "gn_3540233560",
+      "id": "gn_1556726643",
       "category": "economy",
       "title": "전기요금, 이제 전력회사가 먼저 챙긴다",
       "summary": "위클리코리아 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -527,21 +546,7 @@
       "hook": "'대한민국 정책기자단' 올해 활동 마무리…내년  [2026년]"
     },
     {
-      "id": "gn_4289681642",
-      "category": "economy",
-      "title": "코카콜라, 가격 인상 아닌 판매량 증가로 성장",
-      "summary": "Martin Cid Magazine 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPWUtVTWFYcXFjWmlhd2pjSlRyaGJUem9HWFBucEc2YkNiZVA0UWx3Ty1DaXhmRy1uMzNLUEZudERJeURQcHdKOUljajdKenNRcjdZUGNweDIyOC1VTEtHVDlzQlY0aUx4S01QcXppUVFMMm5uTDI1bHhmRFpMcDNfVVpYYnJHZDBPaUR4NlFORUo4d2VoSlA0Wjdxbk95ZjBxb2lEbUFJNFNmbXhFZVRkbi1ENXdQdHJ5MnhSNXV4MFR3QVRiMVBGc2w4XzkzRm1tMDN6YzhHVGRndmdrRHdxNEFKdm9GUmMxMjBGQl9tZkJ6bGhvM0ZwVExkbkFOc0ljSm9yTFhiUmVLQnJBOEI2N0VoS3ppcm1UekQ3YTdJWGJXSGpCNHFwdGduUWRKVnM?oc=5",
-      "thumb": "",
-      "source": "Martin Cid Magazine",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-10",
-      "badges": [],
-      "score": 54,
-      "hook": "코카콜라, 가격 인상 아닌 판매량 증가로 성장"
-    },
-    {
-      "id": "gn_5441345590",
+      "id": "gn_3852183714",
       "category": "economy",
       "title": "장관이 부통령이 되고, Kabakom이 내각 개편 가능성을 열다",
       "summary": "VOI.ID 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -571,7 +576,23 @@
       "hook": "AI·첨단장비 활용 국가시험 부정행위, 최대 1 [10년]"
     },
     {
-      "id": "gn_5709866444",
+      "id": "gn_2553218353",
+      "category": "celeb",
+      "title": "[연예리포트] 송혜교·공유 신작 공개, BTS 세계 1위, 진선규 국제상 수상",
+      "summary": "강릉뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZNF9ZUzRCekpBNU9mY3RGVE9SYjZwWFV3bjRwNURSR0hjano1Sk5yNUQ1MF9HT3NmV3ZoZElXT01UNVJFSmtFeXl3czRCa09nU1VnaFRMVXBnQ1lKV3NXTzBVVmtSUk9nd3U3M1haRQ?oc=5",
+      "thumb": "",
+      "source": "강릉뉴스",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-11",
+      "badges": [
+        "1위"
+      ],
+      "score": 49,
+      "hook": "송혜교·공유 신작 공개, BTS 세계 1위, 진 [1위]"
+    },
+    {
+      "id": "gn_6810602208",
       "category": "celeb",
       "title": "BTS 8200억 1위·빅뱅은 그룹도 솔로도 톱 10…K팝 투어 ‘역대급 성적표’",
       "summary": "서울경제 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -587,7 +608,7 @@
       "hook": "BTS 8200억 1위·빅뱅은 그룹도 솔로도 톱 [1위]"
     },
     {
-      "id": "gn_7633777490",
+      "id": "gn_7206658053",
       "category": "economy",
       "title": "[분석] 2027년 히트펌프 · 친환경 냉매 예산 어떻게 쓰이나",
       "summary": "투데이에너지 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -603,7 +624,7 @@
       "hook": "2027년 히트펌프 · 친환경 냉매 예산 어떻게 [2027년]"
     },
     {
-      "id": "gn_4343177255",
+      "id": "gn_3137041857",
       "category": "celeb",
       "title": "방탄소년단, 비욘세 기록 넘었다…빌보드 연간 투어 매출 1위",
       "summary": "연합뉴스TV 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -619,7 +640,7 @@
       "hook": "방탄소년단, 비욘세 기록 넘었다…빌보드 연간 투 [1위]"
     },
     {
-      "id": "gn_4673430725",
+      "id": "gn_5024524559",
       "category": "celeb",
       "title": "BTS, 올해 투어 매출 전 세계 1위",
       "summary": "경향신문 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -635,7 +656,7 @@
       "hook": "BTS, 올해 투어 매출 전 세계 1위 [1위]"
     },
     {
-      "id": "gn_8807336733",
+      "id": "gn_7955443139",
       "category": "celeb",
       "title": "BTS, 연간 투어 매출 세계 1위⋯ 비욘세 기록 경신",
       "summary": "국민일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -649,6 +670,22 @@
       ],
       "score": 49,
       "hook": "BTS, 연간 투어 매출 세계 1위⋯ 비욘세 기 [1위]"
+    },
+    {
+      "id": "gn_4775022015",
+      "category": "celeb",
+      "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+      "summary": "연합뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SXpvLTNIcWNBRlM2SmtXMVlIUzFCUUt4M3pZU0w1N1JPNkxyblpMdU5Mb1piMVExVVFPSWpDOG9YeWN2dG5MeTBpUWdjS3FrNlpjalFkZHFjYmvSAWBBVV95cUxQdkx2TERQTVNBMXJpR2VVMEJaYzRQY08xZXNkTXAxSUJ3eFhxdE56WEplbmE0QVJTRklFWU0xNnF6STVqVlllX0V2X0hSaVFXRXJrOGRGaUo4UlExSzJmUlo?oc=5",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg/960px-17-05-30-M_R_%C5%A0tef%C3%A1nik_Airport-DSC_1822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "연합뉴스",
+      "license": "✅ Wikimedia CC BY 3.0 de (사진 출처: Ralf Roletschek)",
+      "published": "2026-12-09",
+      "badges": [
+        "1조원"
+      ],
+      "score": 49,
+      "hook": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 [1조원]"
     },
     {
       "id": "kogl_148977793",
@@ -679,32 +716,18 @@
       "hook": "대한민국 정부 SNS 디지털 소통 온라인 조사"
     },
     {
-      "id": "kogl_156793442",
-      "category": "kogl1",
-      "title": "난민 보호를 위한  우리 인도적 지원에 내실을 더하다",
-      "summary": "외교부는12.11.(금)서울 외교부 청사에서 제5차 한-유엔난민기구(UN High Commissioner for Refugees, UNHCR)정책협의회를 개최하였다.이번 협의회",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=156793442",
-      "thumb": "https://www.korea.kr/images/event/korea_logo_2024.jpg",
-      "source": "대한민국 정책브리핑",
-      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-11",
-      "badges": [],
-      "score": 45,
-      "hook": "난민 보호를 위한  우리 인도적 지원에 내실을 "
-    },
-    {
-      "id": "gn_1041932898",
-      "category": "celeb",
-      "title": "빌보드, K팝 투어 매출 톱10 발표…BTS>트와>세븐틴>빅뱅",
-      "summary": "디스패치 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EVENEM04tamJ3dXY4eWd0RVhYdmVMQTVtWFRKb2ZXV2FJX1Q1R1JBc2NNUmt4MFBTVnRSdFVoX1NiMm1yeGhJRDhB?oc=5",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Billboard02_10thAnniv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "디스패치",
-      "license": "✅ Wikimedia Public domain (사진 출처: Billboard Magazine)",
+      "id": "gn_6877721210",
+      "category": "economy",
+      "title": "Apple’s New Phone Could Be “One of the Better New Products in the History of Apple,” per Bloomberg Intelligence",
+      "summary": "TIKR.com 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYkpJcWcwdU9ZdlJGelVyR0VqU25vVkNzWVdTdGlrSVMtR0Y2b3MwcjRMUXFFdU9YNEFRZUE5WFFDbmJHRVNMcWN5V0R0LWZYY24wR0RJWXNYVDB5SndHWmxGSklORGx2WG1HMlZBQjVEeFBmXzNqbjZSZXV1c3RKbUFyVHo1M1JiOW1oX1BjSzRENlJBQkNtcWplS0x6WjFHeVloYnhVcks1V3JxcGJucnJXMkR2WV9UT3ZnTnpUb1lfdDdsQnJtOUx2eTlkZDdERmc?oc=5",
+      "thumb": "",
+      "source": "TIKR.com",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
       "published": "2026-12-11",
       "badges": [],
       "score": 40,
-      "hook": "빌보드, K팝 투어 매출 톱10 발표…BTS>트"
+      "hook": "Apple’s New Phone Could Be"
     }
   ]
 }
