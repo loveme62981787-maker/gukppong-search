@@ -3764,6 +3764,23 @@
    "title": "Travel to Mokpo, Korea / Life in Korea",
    "views": 1550
   },
+  "OdThjzeRIvc": {
+   "attempted_at": "2026-12-13T00:09:22Z",
+   "channel": "Kat In Japan",
+   "channel_id": "UCho7jdnmqizFwHH56_tRd8w",
+   "country": "일본",
+   "duration_sec": 1636,
+   "error": null,
+   "fail_count": 0,
+   "first_seen": "2026-12-13",
+   "id": "OdThjzeRIvc",
+   "length": "27:16",
+   "published": "2025-01-18",
+   "query": "living in Japan foreigner",
+   "status": "verified",
+   "title": "Life In A Japanese Elementary School--Living In Japan--From A Student's View",
+   "views": 12014
+  },
   "OlqH5LOmbE0": {
    "attempted_at": "2026-11-15T06:34:10Z",
    "channel": "푸드타임즈 FoodTimes",
@@ -9777,7 +9794,7 @@
  "schema": 1,
  "searches": {
   "대만|Taipei night market": {
-   "at": "2026-12-05T17:14:23Z",
+   "at": "2026-12-13T00:09:20Z",
    "found": 25
   },
   "대만|Taiwan convenience store food": {
@@ -9837,7 +9854,7 @@
    "found": 25
   },
   "일본|living in Japan foreigner": {
-   "at": "2026-12-06T01:41:41Z",
+   "at": "2026-12-13T00:09:18Z",
    "found": 25
   },
   "한국|Busan trip": {
@@ -9869,9 +9886,9 @@
    "found": 25
   },
   "한국|living in Korea foreigner": {
-   "at": "2026-12-06T22:47:46Z",
+   "at": "2026-12-13T00:09:15Z",
    "found": 25
   }
  },
- "updated": "2026-12-12T05:53:16Z"
+ "updated": "2026-12-13T00:09:23Z"
 }
