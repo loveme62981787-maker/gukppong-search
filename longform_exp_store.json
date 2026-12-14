@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -12382,7 +12382,41 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "대만 현지 체험 일상 한달살기"
+  },
+  "ovMBdPtM48I": {
+   "id": "ovMBdPtM48I",
+   "title": "🇹🇼 First Time at Shilin Night Market | Taipei’s Biggest Night Market! | Daphne Barcelona",
+   "channel": "Daphne Barcelona",
+   "channel_id": "UC0cUAnNawZugng09x6SVDKw",
+   "subs": null,
+   "views": 13502,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1407,
+   "published": "2026-01-28",
+   "first_seen": "2026-12-14",
+   "lf_country": "TW",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Taiwan night market experience"
+  },
+  "emytkyRp7p0": {
+   "id": "emytkyRp7p0",
+   "title": "First Time in Taiwan🇹🇼 Ximending, Raohe Night Market & North Coast Tour | Taiwan Vlog Part 1",
+   "channel": "Kristel & Ru",
+   "channel_id": "UCQ_R01QDloTVJ7hP6Z-6wxQ",
+   "subs": null,
+   "views": 10216,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1693,
+   "published": "2026-03-18",
+   "first_seen": "2026-12-14",
+   "lf_country": "TW",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Taiwan night market experience"
   }
  },
- "collected_at": "2026-12-13T05:22:47Z"
+ "collected_at": "2026-12-14T04:35:08Z"
 }
