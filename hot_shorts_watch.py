@@ -513,11 +513,12 @@ def export(store, path=OUT, exclusions=None, seeds=None):
     channels = sorted(store.get("channels", {}).values(), key=lambda c: (c.get("country", ""), -(c.get("subs") or 0)))
     out_ch, out_v = [], []
     for c in channels:
-        if c["id"] in exclusions.get("channels", {}) or seed_by.get(c["id"], {}).get("exclude"):
+        allow = exclusions.get("channel_allowlist", {}).get(c["id"])   # 채널 차단 중에도 검증된 영상 ID만 예외 공개
+        if seed_by.get(c["id"], {}).get("exclude") or (c["id"] in exclusions.get("channels", {}) and not allow):
             continue
         ch = {k: v for k, v in c.items() if k not in ("videos", "flags", "membership_cache", "backfill", "collected_at")}
         # 저장분에 이미 들어 있는 영상도 제목 근거가 없으면 공개하지 않는다 (export-only 로도 같은 규칙)
-        ok_v = [v for v in c.get("videos", []) if v["id"] not in exclusions.get("videos", {})]
+        ok_v = [v for v in c.get("videos", []) if v["id"] not in exclusions.get("videos", {}) and (allow is None or v["id"] in allow)]
         visible = [v for v in ok_v if topic_visible(seed_by.get(c["id"]), c.get("country", ""), v.get("title"))]
         ch["topic_held"] = len(ok_v) - len(visible)
         ch["hot_n"] = len(visible)

@@ -299,8 +299,9 @@ class SiteDataTests(unittest.TestCase):
     def test_store_and_export_agree(self):
         ex = json.loads((ROOT / "hot_shorts_exclusions.json").read_text(encoding="utf-8"))
         seeds = {x["id"]: x for x in json.loads((ROOT / "hot_shorts_seeds.json").read_text(encoding="utf-8"))}
-        chs = [c for c in self.store["channels"].values() if c["id"] not in ex["channels"] and not seeds.get(c["id"], {}).get("exclude")]
-        expected = {v["id"] for c in chs for v in c["videos"] if v["id"] not in ex["videos"] and hs.topic_visible(seeds.get(c["id"]), c.get("country", ""), v.get("title"))}
+        al = ex.get("channel_allowlist", {})
+        chs = [c for c in self.store["channels"].values() if (c["id"] not in ex["channels"] or c["id"] in al) and not seeds.get(c["id"], {}).get("exclude")]
+        expected = {v["id"] for c in chs for v in c["videos"] if v["id"] not in ex["videos"] and (c["id"] not in al or v["id"] in al[c["id"]]) and hs.topic_visible(seeds.get(c["id"]), c.get("country", ""), v.get("title"))}
         self.assertEqual(len(chs), len(self.d["channels"]))
         self.assertEqual(expected, {v["id"] for v in self.d["videos"]})
 
@@ -345,6 +346,24 @@ class TopicFilterTests(unittest.TestCase):
         self.assertFalse(hs.topic_ok("台灣 新聞 快訊", "TW"))            # 대상국만 있음 (일반 뉴스)
         self.assertFalse(hs.topic_ok("外國人 日本 旅行", "TW"))          # 다른 나라 이야기
         self.assertFalse(hs.topic_ok("韓國人 在台灣", "KR"))              # 대상국 사람은 외국인 신호가 아님 + 대상국어 없음
+
+    def test_channel_allowlist_exposes_only_listed_videos_of_blocked_channel(self):
+        import tempfile
+        import os
+        vs = twenty()
+        for v in vs:
+            v["title"] = "외국인 台灣 夜市 反應"
+        rec = hs.build_channel(seed(topic_filter=None), info(), vs, [{"id": v["id"]} for v in vs], None, "d")
+        store = {"updated": "d", "channels": {rec["id"]: rec}}
+        sd = [seed(topic_filter=None)]
+        keep = rec["videos"][0]["id"]
+        with tempfile.TemporaryDirectory() as d:
+            blocked = hs.export(store, os.path.join(d, "a.js"), exclusions={"channels": {rec["id"]: "임시"}}, seeds=sd)
+            allowed = hs.export(store, os.path.join(d, "b.js"), exclusions={"channels": {rec["id"]: "임시"}, "channel_allowlist": {rec["id"]: {keep: "검증"}}}, seeds=sd)
+            hidden = hs.export(store, os.path.join(d, "c.js"), exclusions={"channels": {rec["id"]: "임시"}, "channel_allowlist": {rec["id"]: {keep: "검증"}}}, seeds=[seed(topic_filter=None, exclude=True)])
+        self.assertEqual(blocked, (0, 0))   # 허용 목록이 없으면 전체 차단 유지
+        self.assertEqual(allowed, (1, 1))   # 허용 ID만 공개
+        self.assertEqual(hidden, (0, 0))    # 시드 exclude 는 허용 목록으로 풀리지 않는다
 
     def test_mixed_channel_publishes_only_title_matched_videos(self):
         vs = twenty()
