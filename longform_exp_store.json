@@ -2,9 +2,9 @@
  "schema": 1,
  "updated": "2026-12-17",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -12875,7 +12875,24 @@
    "lf_country": "TW",
    "lf_basis": "foreign_title",
    "lf_query": "外國人 台灣 體驗 第一次"
+  },
+  "MJ2fuwQmJm8": {
+   "id": "MJ2fuwQmJm8",
+   "title": "대만 타이베이 여행🥟 구글맵 공유✨ 샤오롱바오 인생맛집 | 융캉제. 예류 스펀 지우펀 예스지투어💭",
+   "channel": "홍로미 hongromi",
+   "channel_id": "UCdFzuj1DygMSteQX_9LKScA",
+   "subs": null,
+   "views": 12042,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2148,
+   "published": "2026-07-05",
+   "first_seen": "2026-12-17",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "타이베이 대만 여행 브이로그"
   }
  },
- "collected_at": "2026-12-16T21:54:27Z"
+ "collected_at": "2026-12-17T07:44:59Z"
 }
