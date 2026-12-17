@@ -979,6 +979,16 @@
    "miss_count": 0,
    "unknown_reason": "never_verified"
   },
+  "-AfmzDXxx7U": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "-ArB4_4neCo": {
    "attempted_at": "2026-12-16T15:24:42Z",
    "checked_at": "2026-12-16",
@@ -2555,6 +2565,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "-R1-2Lsk5XQ": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "-R3CqMWoqQw": {
    "attempted_at": "2026-11-27T04:35:48Z",
    "checked_at": "2026-11-27",
@@ -2625,6 +2645,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "-SF_OmLewfU": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "-SIxSbTSBTc": {
    "attempted_at": "2026-12-16T10:37:38Z",
    "checked_at": "2026-12-16",
@@ -2681,6 +2711,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "-SknfeIjR1U": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -2996,11 +3036,11 @@
    "miss_count": 0
   },
   "-VymrhdU7bM": {
-   "attempted_at": "2026-11-15T21:03:40Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -3291,6 +3331,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "-YlrMCX7V0c": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -3640,6 +3690,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "-aVqu58AYas": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -8962,6 +9022,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "0V3jqL8tkIQ": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "0V6FGOvjjjs": {
    "attempted_at": "2026-12-04T18:12:43Z",
    "checked_at": "2026-12-04",
@@ -10191,11 +10261,11 @@
    "miss_count": 0
   },
   "0fx_TerQBLg": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -10236,6 +10306,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-07",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "0g_RunQBG6Q": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -10729,6 +10809,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "0lwXlG9k73Y": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "0lzaghAYV84": {
    "attempted_at": "2026-11-29T17:51:13Z",
    "checked_at": "2026-11-29",
@@ -10939,6 +11029,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "0oI4iLjPbAw": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "0oINbvw3RGM": {
    "attempted_at": "2026-12-09T07:45:14Z",
    "checked_at": "2026-12-09",
@@ -11090,11 +11190,11 @@
    "miss_count": 0
   },
   "0pXotxxYFlk": {
-   "attempted_at": "2026-11-15T16:35:05Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -11453,6 +11553,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-28",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "0tIvQUmIOLg": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -13783,6 +13893,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "1HpzISstSWA": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "1I0NjKqKWjg": {
    "attempted_at": "2026-11-26T00:21:52Z",
    "checked_at": "2026-11-26",
@@ -13843,6 +13963,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "1ImrUbv5eZA": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "1IsPabReHuY": {
    "attempted_at": "2026-12-08T23:34:26Z",
    "checked_at": "2026-12-08",
@@ -13889,6 +14019,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-28",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "1JdcQJvT3Fg": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -14189,6 +14329,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "1NMZJMgUv1A": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -14678,6 +14828,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-21",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "1S4kDvkO-vQ": {
+   "attempted_at": "2026-12-17T03:01:03Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -15791,6 +15951,16 @@
    "miss_count": 0,
    "unknown_reason": "never_verified"
   },
+  "1fY8cJ2kiNM": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "1fbPmS7BP-8": {
    "attempted_at": "2026-12-01T02:06:02Z",
    "checked_at": "2026-12-01",
@@ -15916,6 +16086,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "1gjt6EUrpFg": {
+   "attempted_at": "2026-12-17T03:01:03Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -16226,6 +16406,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "1jh1YSyA9rE": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -17601,11 +17791,11 @@
    "miss_count": 0
   },
   "1zi3xU6w8Lg": {
-   "attempted_at": "2026-11-15T16:35:12Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -18576,6 +18766,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "2Ai5xzXq09s": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -20510,6 +20710,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "2XdsHmXOsTo": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "2XkWniCzkkU": {
    "attempted_at": "2026-11-17T02:56:28Z",
    "checked_at": "2026-11-17",
@@ -21046,6 +21256,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "2cUl7WzCdeY": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -21631,11 +21851,11 @@
    "miss_count": 0
   },
   "2jSWtmlvL5M": {
-   "attempted_at": "2026-11-15T21:03:40Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -22196,6 +22416,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-08",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "2pxtPal2AOI": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -26319,11 +26549,11 @@
    "miss_count": 0
   },
   "3UtjGMYW1v8": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -26334,6 +26564,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-27",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "3V0O7anV9Ls": {
+   "attempted_at": "2026-12-17T03:01:05Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -27364,6 +27604,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "3hARwmXXZQk": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -28826,6 +29076,16 @@
    "license": "cc_by",
    "miss_count": 0
   },
+  "3yEyuNrkzAk": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "3yM6lC0WuQ4": {
    "attempted_at": "2026-11-17T18:40:19Z",
    "checked_at": "2026-11-17",
@@ -29556,6 +29816,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "45UrON3rEYY": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "45_fdpnXYLA": {
    "attempted_at": "2026-11-22T03:14:17Z",
    "checked_at": "2026-11-22",
@@ -29826,6 +30096,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "47d0wagA27Y": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "47f3cLhknhc": {
    "attempted_at": "2026-11-22T17:20:11Z",
    "checked_at": "2026-11-22",
@@ -29867,11 +30147,11 @@
    "miss_count": 0
   },
   "47kc3Dopv0c": {
-   "attempted_at": "2026-11-15T21:03:40Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -30111,6 +30391,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-14",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "4A-FGrmuDQs": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -31341,6 +31631,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-29",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "4P8MFeIOtnY": {
+   "attempted_at": "2026-12-17T03:01:07Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -32990,6 +33290,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-29",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "4fqbJoaCaUo": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -35722,6 +36032,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "59lRV2qpl-4": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "59wVG3g-sis": {
    "attempted_at": "2026-12-04T13:53:32Z",
    "checked_at": "2026-12-04",
@@ -36329,6 +36649,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-27",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "5GZWnR5uBFc": {
+   "attempted_at": "2026-12-17T03:01:09Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -37049,6 +37379,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "5ODic3-nwwY": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -40151,6 +40491,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "5ubX94gW4kQ": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "5ue8j62Cj60": {
    "attempted_at": "2026-12-13T01:19:48Z",
    "checked_at": "2026-12-13",
@@ -40512,11 +40862,11 @@
    "miss_count": 0
   },
   "5y9kgzEzLcc": {
-   "attempted_at": "2026-11-15T02:49:49Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -40607,6 +40957,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-28",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "5zZDqvIptQg": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -42511,6 +42871,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "6Jmagn_XUn0": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "6KJh3OMmh-U": {
    "attempted_at": "2026-11-17T13:28:29Z",
    "checked_at": "2026-11-17",
@@ -43722,6 +44092,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "6YCxs3Z-c2Y": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "6YT9W5GuXXg": {
    "attempted_at": "2026-12-11T02:47:04Z",
    "checked_at": "2026-12-11",
@@ -43818,6 +44198,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-04",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "6Z4vMCtAZkU": {
+   "attempted_at": "2026-12-17T03:01:04Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -44188,6 +44578,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "6bxxMcuE_p0": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -44662,11 +45062,11 @@
    "miss_count": 0
   },
   "6iMqBqEqYcw": {
-   "attempted_at": "2026-11-15T21:03:44Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:38Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -44859,6 +45259,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "6k1kaKDwwjc": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -45950,6 +46360,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "6wcj0f8XplE": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "6wjoTvclxAM": {
    "attempted_at": "2026-12-16T10:37:33Z",
    "checked_at": "2026-12-16",
@@ -46299,6 +46719,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "70rijjnK5GQ": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "70rxg7gyaag": {
    "attempted_at": "2026-11-22T03:14:30Z",
    "checked_at": "2026-11-22",
@@ -46515,6 +46945,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "74DCBdi5tdI": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -48952,6 +49392,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "7UKg2UyLRZk": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "7UWCW9GQgwQ": {
    "attempted_at": "2026-11-22T16:17:33Z",
    "checked_at": "2026-11-22",
@@ -50421,6 +50871,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "7iVP8JmAcN4": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "7iXOX6G0aI8": {
    "attempted_at": "2026-11-18T07:30:25Z",
    "checked_at": "2026-11-18",
@@ -50522,11 +50982,11 @@
    "miss_count": 0
   },
   "7j10BwK9_gI": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -53219,6 +53679,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "8BLRB3T6-OM": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "8BU668i_VJ8": {
    "attempted_at": "2026-11-24T06:42:27Z",
    "checked_at": "2026-11-24",
@@ -54229,6 +54699,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "8KzKC0H7eWE": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "8L0CqKpjlyg": {
    "attempted_at": "2026-11-17T18:39:56Z",
    "checked_at": "2026-11-17",
@@ -54485,6 +54965,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "8On_aP4smQo": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -55154,6 +55644,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-20",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "8Vfrotbb6_k": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -56428,11 +56928,11 @@
    "miss_count": 0
   },
   "8jbKNVCaTjw": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -56527,6 +57027,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "8kxxpOmWwKE": {
+   "attempted_at": "2026-12-17T03:01:06Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "8kylmE5AH7o": {
    "attempted_at": "2026-12-08T23:34:25Z",
    "checked_at": "2026-12-08",
@@ -56573,6 +57083,26 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-08",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "8l9R7MpxX24": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "8lEgwddJGso": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -59735,6 +60265,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "9L9s_bMe0wo": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "9LBQ7Jvzi8g": {
    "attempted_at": "2026-11-19T04:12:55Z",
    "checked_at": "2026-11-19",
@@ -59966,11 +60506,11 @@
    "miss_count": 0
   },
   "9NhfXCevJKM": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -61735,6 +62275,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "9eJHNTya2pQ": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "9eRc4CPy69E": {
    "attempted_at": "2026-12-01T11:03:17Z",
    "checked_at": "2026-12-01",
@@ -61781,6 +62331,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "9fEkMJp0SZg": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -62901,6 +63461,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-04",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "9sv1XZTKB_M": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -64865,6 +65435,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "ABKNH5hBu_0": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "ABLvtAmsjRQ": {
    "attempted_at": "2026-11-30T04:27:48Z",
    "checked_at": "2026-11-30",
@@ -65671,6 +66251,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-18",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "AKSlDFghZi0": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -72034,11 +72624,11 @@
    "miss_count": 0
   },
   "BPcvz6wFjHY": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -73224,6 +73814,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Bbvxg-CnmkQ": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "BbxVtpPFNBU": {
    "attempted_at": "2026-12-04T23:16:17Z",
    "checked_at": "2026-12-04",
@@ -73404,6 +74004,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Bdl9mBJOuoI": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Bdp-sT9oaGI": {
    "attempted_at": "2026-11-26T19:11:42Z",
    "checked_at": "2026-11-26",
@@ -73460,6 +74070,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-21",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "BeLscrO4ZoA": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -74333,6 +74953,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "BnzfUdd4dAw": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Bo-5o7cQtHA": {
    "attempted_at": "2026-11-18T18:11:42Z",
    "checked_at": "2026-11-18",
@@ -74954,11 +75584,11 @@
    "miss_count": 0
   },
   "Bvb1ujkQnp0": {
-   "attempted_at": "2026-11-14T23:55:50Z",
-   "checked_at": "2026-11-14",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-14",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -77373,6 +78003,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "CLI_LKprLqc": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "CLJHByvxlbE": {
    "attempted_at": "2026-11-16T19:45:29Z",
    "checked_at": "2026-11-16",
@@ -78543,6 +79183,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "CXkjkDQJJG4": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "CXm78EkSAFg": {
    "attempted_at": "2026-11-24T02:54:46Z",
    "checked_at": "2026-11-24",
@@ -79104,11 +79754,11 @@
    "miss_count": 0
   },
   "Cc_bBQbJ7VE": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -80069,6 +80719,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "CnaWYf1kEW0": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -83182,11 +83842,11 @@
    "miss_count": 0
   },
   "DNnkmK0ZUIk": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -83612,11 +84272,11 @@
    "miss_count": 0
   },
   "DT1YW2FuKsY": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -84367,6 +85027,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "DaJzS05__UQ": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -85471,6 +86141,16 @@
    "license": "cc_by",
    "miss_count": 0
   },
+  "DmdZXnA5YVY": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "DmkykfOPK6c": {
    "attempted_at": "2026-11-14T15:48:14Z",
    "checked_at": "2026-11-14",
@@ -85501,6 +86181,16 @@
    "license": "unknown",
    "miss_count": 0,
    "unknown_reason": "no_marker"
+  },
+  "Dmoqh3gTpbk": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
   },
   "DmwaBABMd8o": {
    "attempted_at": "2026-11-30T22:38:41Z",
@@ -85732,6 +86422,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Dpa9jLSbmTk": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Dq-u8pKEUVM": {
    "attempted_at": "2026-12-05T04:19:28Z",
    "checked_at": "2026-12-05",
@@ -85798,6 +86498,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-15",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "DqoVF3M0E5k": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -88350,6 +89060,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "EGtJWY9oAo8": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "EGygA0LJbps": {
    "attempted_at": "2026-11-15T02:49:59Z",
    "checked_at": "2026-11-15",
@@ -88625,6 +89345,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "EKEyx9eCntw": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -89689,6 +90419,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "EWoOn6RzhEI": {
+   "attempted_at": "2026-12-17T03:01:04Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "EWp1lp7pl78": {
    "attempted_at": "2026-12-10T00:19:21Z",
    "checked_at": "2026-12-10",
@@ -90290,6 +91030,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "EbUHp00McHE": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "EbVDa-akc5g": {
    "attempted_at": "2026-11-25T19:25:51Z",
    "checked_at": "2026-11-25",
@@ -90500,6 +91250,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "EeDq_w2x3Gs": {
+   "attempted_at": "2026-12-17T03:01:05Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "EeQ0SmAhW8M": {
    "attempted_at": "2026-12-08T21:30:03Z",
    "checked_at": "2026-12-08",
@@ -90626,6 +91386,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-20",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Efmz5vM2HHs": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -91501,11 +92271,11 @@
    "miss_count": 0
   },
   "EocrQ-eClgo": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -96389,6 +97159,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "F_Ff1jthStU": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "F_IlNgJoQ2c": {
    "attempted_at": "2026-11-25T19:26:09Z",
    "checked_at": "2026-11-25",
@@ -96916,6 +97696,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-29",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "FeFlOOTD3mM": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -97899,6 +98689,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Fo9QPsArCL0": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "FoJZ5_Fkh_4": {
    "attempted_at": "2026-11-22T17:20:00Z",
    "checked_at": "2026-11-22",
@@ -98371,11 +99171,11 @@
    "miss_count": 0
   },
   "Fuzc7PjsnT0": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -99990,6 +100790,26 @@
    "license": "standard",
    "miss_count": 0
   },
+  "GAK_D-ffiDc": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "GALtq0ROO84": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "GAOPfkbfkI8": {
    "attempted_at": "2026-11-18T07:30:21Z",
    "checked_at": "2026-11-18",
@@ -100388,6 +101208,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "GF-nF29IklY": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "GF0poOubdMA": {
    "attempted_at": "2026-12-09T07:44:52Z",
    "checked_at": "2026-12-09",
@@ -100569,11 +101399,11 @@
    "miss_count": 0
   },
   "GGnc4xg17oI": {
-   "attempted_at": "2026-11-15T15:40:27Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -101481,11 +102311,11 @@
    "miss_count": 0
   },
   "GRNlpwpjQhY": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -101596,6 +102426,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-04",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "GTXbWqLVLPs": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -102700,6 +103540,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "GeYqH6BpcZI": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "GebdBM1U9Dg": {
    "attempted_at": "2026-12-06T03:56:18Z",
    "checked_at": "2026-12-06",
@@ -103266,6 +104116,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-09",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Gjc2oifuKOY": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -104281,11 +105141,11 @@
    "miss_count": 0
   },
   "GuNfdTVBtfg": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -104879,6 +105739,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "H0jjB3wZ5KA": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "H0xKYgUX3zI": {
    "attempted_at": "2026-11-28T00:03:58Z",
    "checked_at": "2026-11-28",
@@ -105279,6 +106149,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "H5MovdgKh4U": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "H5XKULumiOM": {
    "attempted_at": "2026-12-14T01:02:10Z",
    "checked_at": "2026-12-14",
@@ -105345,6 +106225,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "H6Py0bSiL5A": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -107188,6 +108078,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "HVP2J3mTukA": {
+   "attempted_at": "2026-12-17T03:01:09Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -110464,6 +111364,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "I5AjO3zSbRE": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "I5FRRprBVBA": {
    "attempted_at": "2026-12-04T12:13:56Z",
    "checked_at": "2026-12-04",
@@ -113433,11 +114343,11 @@
    "miss_count": 0
   },
   "IazgfzMA2a0": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -113958,6 +114868,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-15",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "IgnnNZ-GX1A": {
+   "attempted_at": "2026-12-17T03:01:05Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -114678,6 +115598,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-23",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "IoKhjZwS7o0": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -115692,6 +116622,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "J03T520CkNo": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "J0HHbSpJ1ng": {
    "attempted_at": "2026-12-15T16:50:55Z",
    "checked_at": "2026-12-15",
@@ -116153,11 +117093,11 @@
    "miss_count": 0
   },
   "J5bP8ThOOZQ": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -117974,6 +118914,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "JQj8ZYOVmZA": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "JQrD40G-fOs": {
    "attempted_at": "2026-11-20T16:58:39Z",
    "checked_at": "2026-11-20",
@@ -118484,6 +119434,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "JWCeos6eHvQ": {
+   "attempted_at": "2026-12-17T03:01:03Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "JWO8sOk6LFg": {
    "attempted_at": "2026-12-03T11:32:09Z",
    "checked_at": "2026-12-03",
@@ -118550,6 +119510,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "JWtYx_NhmGA": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -118964,6 +119934,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Ja-ASb8Oe0s": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Ja5wnCe3_1o": {
    "attempted_at": "2026-12-15T16:50:52Z",
    "checked_at": "2026-12-15",
@@ -119020,6 +120000,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-15",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "JampsLQX-vE": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -122122,6 +123112,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "K7oQTMYX_yU": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "K7qMsC0N_f0": {
    "attempted_at": "2026-11-27T19:02:40Z",
    "checked_at": "2026-11-27",
@@ -122138,6 +123138,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "K7zsIpgH-Yo": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -123105,11 +124115,11 @@
    "miss_count": 0
   },
   "KKWNnKhGjWA": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -125004,12 +126014,32 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Ke4KE_f-hP4": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "KeANK7KjZ3U": {
    "attempted_at": "2026-11-15T21:03:49Z",
    "checked_at": "2026-11-15",
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-15",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "KeDQFrde2mE": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -125110,6 +126140,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-10",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Kex0B5KbwcE": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -125535,6 +126575,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "KidAbrdllYE": {
+   "attempted_at": "2026-12-17T03:01:03Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "KieNIgjJAb0": {
    "attempted_at": "2026-11-24T06:42:17Z",
    "checked_at": "2026-11-24",
@@ -125704,6 +126754,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "KkXlehKBMxA": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "KkZK4CP5TY0": {
    "attempted_at": "2026-12-16T10:37:30Z",
    "checked_at": "2026-12-16",
@@ -125790,6 +126850,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-10",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "KlnTLwAFf0Y": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -126640,6 +127710,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "KwBfwCD0DZM": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -129584,6 +130664,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "LPyX9rpdZTg": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "LPzlN8iR-u4": {
    "attempted_at": "2026-11-28T05:01:37Z",
    "checked_at": "2026-11-28",
@@ -130015,11 +131105,11 @@
    "miss_count": 0
   },
   "LTJVA79LTqQ": {
-   "attempted_at": "2026-11-15T02:49:47Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -130420,6 +131510,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "LZ0kV6r1m1c": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -130890,6 +131990,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "LdRs4jrFy0Q": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -134305,11 +135415,11 @@
    "miss_count": 0
   },
   "MCPe5tCsNfI": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -136974,6 +138084,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Mgs52-utZkQ": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "MgtoZv0CCak": {
    "attempted_at": "2026-12-05T04:19:28Z",
    "checked_at": "2026-12-05",
@@ -138805,6 +139925,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "MzRjX-1OGVo": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "MzTCkuPbImU": {
    "attempted_at": "2026-11-18T07:30:20Z",
    "checked_at": "2026-11-18",
@@ -138863,6 +139993,16 @@
    "license": "unknown",
    "miss_count": 0,
    "unknown_reason": "never_verified"
+  },
+  "Mzjdm5JhFJQ": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
   },
   "Mzz9YeB-L7g": {
    "attempted_at": "2026-11-19T23:03:51Z",
@@ -139163,6 +140303,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "N1oSmkQf1uo": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "N2--cS8IWn8": {
    "attempted_at": "2026-12-06T03:56:17Z",
    "checked_at": "2026-12-06",
@@ -139424,11 +140574,11 @@
    "miss_count": 0
   },
   "N4YDW6icvJM": {
-   "attempted_at": "2026-11-15T02:50:06Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -140714,6 +141864,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "NHyQ3QYCW8c": {
+   "attempted_at": "2026-12-17T03:01:09Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "NIAW6LI4L2E": {
    "attempted_at": "2026-11-30T04:27:41Z",
    "checked_at": "2026-11-30",
@@ -141040,6 +142200,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-28",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "NLolfpN9zkc": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -142529,6 +143699,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "NaltYmBlYxQ": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -144305,6 +145485,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "NtFfyyKuLgU": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "NtHv4aaWf4k": {
    "attempted_at": "2026-11-30T22:38:44Z",
    "checked_at": "2026-11-30",
@@ -144460,6 +145650,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "NvAt9yQR_Xw": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -145675,11 +146875,11 @@
    "miss_count": 0
   },
   "O9FK_4w-COE": {
-   "attempted_at": "2026-11-15T21:03:44Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:38Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -146403,6 +147603,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "OHl7PEXxmY4": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "OHlqqX9s5Qw": {
    "attempted_at": "2026-12-13T00:09:27Z",
    "checked_at": "2026-12-13",
@@ -146754,11 +147964,11 @@
    "miss_count": 0
   },
   "OL2yr_qAp1Y": {
-   "attempted_at": "2026-11-14T18:03:47Z",
-   "checked_at": "2026-11-14",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-14",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -148842,6 +150052,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "OiV6KffPIoo": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "OiVJ3DmZn6U": {
    "attempted_at": "2026-11-17T02:56:33Z",
    "checked_at": "2026-11-17",
@@ -149313,11 +150533,11 @@
    "miss_count": 0
   },
   "On4MBbVjlV0": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -150233,11 +151453,11 @@
    "miss_count": 0
   },
   "OwzuUEzjWyQ": {
-   "attempted_at": "2026-11-15T21:03:44Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:38Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -151613,6 +152833,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "PCe2HND4Cvk": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "PCgIXgNKgKM": {
    "attempted_at": "2026-12-03T22:34:38Z",
    "checked_at": "2026-12-03",
@@ -152113,6 +153343,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "PGo8j_sPckY": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "PGoBrHy-qnI": {
    "attempted_at": "2026-12-06T03:56:28Z",
    "checked_at": "2026-12-06",
@@ -152299,6 +153539,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "PJJfoVQO_m4": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -156431,6 +157681,16 @@
    "miss_count": 0,
    "unknown_reason": "no_marker"
   },
+  "Q-I4uHroPk8": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Q-Ij7n2XIfI": {
    "attempted_at": "2026-11-23T21:26:21Z",
    "checked_at": "2026-11-23",
@@ -157750,6 +159010,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "QDRfFZREgAc": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "QDSeQcOa8PM": {
    "attempted_at": "2026-12-03T11:31:47Z",
    "checked_at": "2026-12-03",
@@ -158461,6 +159731,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "QKcW-vazaO0": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "QKeT-6Jlj4Q": {
    "attempted_at": "2026-12-11T12:42:50Z",
    "checked_at": "2026-12-11",
@@ -159082,11 +160362,11 @@
    "miss_count": 0
   },
   "QROYXlGNrmo": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -159197,6 +160477,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-10",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "QSX55ebX6NE": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -161000,6 +162290,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "QnnEIWjXQMM": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "cc_by",
+   "miss_count": 0
+  },
   "Qnok_kerMa0": {
    "attempted_at": "2026-11-27T19:02:16Z",
    "checked_at": "2026-11-27",
@@ -161016,6 +162316,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "QnxD4abvj7I": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -163228,6 +164538,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "RAVQ4AwBtzg": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "RA_SrN21cdA": {
    "attempted_at": "2026-12-06T03:56:33Z",
    "checked_at": "2026-12-06",
@@ -163459,11 +164779,11 @@
    "miss_count": 0
   },
   "RDHKqCTiV-s": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -164110,6 +165430,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "RJycIj5NlvM": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "RK0w1cN9WA4": {
    "attempted_at": "2026-12-13T10:25:37Z",
    "checked_at": "2026-12-13",
@@ -164751,6 +166081,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "RQPmyKmSmxs": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "RQQ7UnF2S7g": {
    "attempted_at": "2026-12-10T03:03:42Z",
    "checked_at": "2026-12-10",
@@ -165037,6 +166377,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-04",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "RTcBbxgwCsc": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -170457,6 +171807,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "SQJBRfvYfjw": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "SQWp7uY7hy8": {
    "attempted_at": "2026-11-24T06:42:15Z",
    "checked_at": "2026-11-24",
@@ -170723,6 +172083,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-03",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ST2PlNL4tr8": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -172003,6 +173373,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-21",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Sg7QwkQYi-A": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -176092,6 +177472,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "TOZH-GlvGLY": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "TOafIAcGVac": {
    "attempted_at": "2026-11-14T23:56:01Z",
    "checked_at": "2026-11-14",
@@ -176128,6 +177518,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-15",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "TOzZL9YBSAI": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -176859,6 +178259,16 @@
    "free_checked_at": "2026-11-29",
    "free_use": 0,
    "license": "cc_by",
+   "miss_count": 0
+  },
+  "TVEhfVLcspc": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
    "miss_count": 0
   },
   "TVNi961QxHI": {
@@ -179769,6 +181179,16 @@
    "license": "cc_by",
    "miss_count": 0
   },
+  "U0-dgiJpNJ0": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "U01Nc1kr2Ds": {
    "attempted_at": "2026-12-15T05:10:17Z",
    "checked_at": "2026-12-15",
@@ -180035,6 +181455,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-20",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "U3UngdKr0r8": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -180404,6 +181834,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-14",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "U7_yn3kK21c": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -180778,6 +182218,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "UCEWoE1qEMM": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "UCMat57zGJI": {
    "attempted_at": "2026-12-15T06:42:30Z",
    "checked_at": "2026-12-15",
@@ -180984,6 +182434,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-02",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "UF06q0q7LyY": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -182108,6 +183568,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "USalmv4QSuM": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "UShAI6t08U8": {
    "attempted_at": "2026-12-14T10:55:56Z",
    "checked_at": "2026-12-14",
@@ -182124,6 +183594,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-18",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "USkYLSquubQ": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -183639,6 +185119,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "UfzcqWvY8fQ": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Ug4CQKsPR8w": {
    "attempted_at": "2026-11-27T19:02:16Z",
    "checked_at": "2026-11-27",
@@ -183989,6 +185479,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Ujl70XMTX2A": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Uk7IEPpz5Ow": {
    "attempted_at": "2026-12-13T01:19:44Z",
    "checked_at": "2026-12-13",
@@ -184155,6 +185655,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-28",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Um6gjWuvgRs": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -186384,6 +187894,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "V9f3oTG_jrw": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "V9fzsIWlN3E": {
    "attempted_at": "2026-12-09T11:25:03Z",
    "checked_at": "2026-12-09",
@@ -186720,6 +188240,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-30",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "VDyFkIamGGA": {
+   "attempted_at": "2026-12-17T03:01:06Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -187851,6 +189381,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "VTI9bnHm30o": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "VTINXc61xSU": {
    "attempted_at": "2026-11-28T17:42:56Z",
    "checked_at": "2026-11-28",
@@ -188749,6 +190289,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "VaYGugTb5n0": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Vag0YC3hpp4": {
    "attempted_at": "2026-12-05T18:09:38Z",
    "checked_at": "2026-12-05",
@@ -189526,6 +191076,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-26",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "VioegwSjypk": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -190511,11 +192071,11 @@
    "miss_count": 0
   },
   "VtU-KxlGxiY": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -190820,6 +192380,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "VxFVtDzMIyo": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "VxFq57-D2jk": {
    "attempted_at": "2026-12-11T02:47:11Z",
    "checked_at": "2026-12-11",
@@ -191016,6 +192586,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-10",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "VzGLdepMQ64": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -191710,6 +193290,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "W7DuNIF_kXU": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "W7Iem0vRMmE": {
    "attempted_at": "2026-11-30T08:25:00Z",
    "checked_at": "2026-11-30",
@@ -191936,6 +193526,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-07",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "W9gsKrhCRQE": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -194367,6 +195967,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "W_E1yOvRgS0": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "W_KOKcK4SgI": {
    "attempted_at": "2026-12-16T10:37:32Z",
    "checked_at": "2026-12-16",
@@ -194443,6 +196053,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Wa3TYxVr0Zc": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -194968,6 +196588,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "WfcAZPIjW2c": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Wfmk6ygjvp8": {
    "attempted_at": "2026-12-11T02:46:58Z",
    "checked_at": "2026-12-11",
@@ -195348,11 +196978,11 @@
    "miss_count": 0
   },
   "WjUy3GdNkxU": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -195866,11 +197496,11 @@
    "miss_count": 0
   },
   "Wp2Wj8pxdaM": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -196584,6 +198214,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "WvtWlggqFXA": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "WvuMEUYbxgo": {
    "attempted_at": "2026-12-02T07:05:49Z",
    "checked_at": "2026-12-02",
@@ -196640,6 +198280,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-13",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Ww_zZGqKkT0": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -197894,6 +199544,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "X9JvlzDGtOg": {
+   "attempted_at": "2026-12-17T03:01:08Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "X9UaAXnpmFc": {
    "attempted_at": "2026-11-26T19:11:59Z",
    "checked_at": "2026-11-26",
@@ -198110,6 +199770,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "XC2xv49RRcE": {
+   "attempted_at": "2026-12-17T03:01:04Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -198364,6 +200034,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "XErtnWbu0_w": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "XExsJttPIjU": {
    "attempted_at": "2026-11-17T18:40:04Z",
    "checked_at": "2026-11-17",
@@ -198584,6 +200264,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "XGrrzGKGqY0": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "XGsnLw91tv4": {
    "attempted_at": "2026-12-08T23:34:23Z",
    "checked_at": "2026-12-08",
@@ -198675,11 +200365,11 @@
    "miss_count": 0
   },
   "XHkkhr5JJ1Q": {
-   "attempted_at": "2026-11-15T21:03:40Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -198865,11 +200555,11 @@
    "miss_count": 0
   },
   "XJKkHqMXvBE": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -199179,6 +200869,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-26",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "XN4-yn03Ipw": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -199564,11 +201264,11 @@
    "miss_count": 0
   },
   "XRGlSo63228": {
-   "attempted_at": "2026-11-15T16:35:12Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -201502,6 +203202,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "XlrVJylC49M": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "XlwFYLNZ3Zk": {
    "attempted_at": "2026-11-29T13:25:50Z",
    "checked_at": "2026-11-29",
@@ -201618,6 +203328,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-21",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Xng0OX5M_AM": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -202476,6 +204196,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-02",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Xw1-Bm-NALs": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -204309,12 +206039,32 @@
    "license": "standard",
    "miss_count": 0
   },
+  "YENa5KzwSeY": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "YES2Aiy6fyI": {
    "attempted_at": "2026-12-07T08:14:57Z",
    "checked_at": "2026-12-07",
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-07",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "YEUCyytCazQ": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -204744,6 +206494,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-08",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "YJfbOcsFlVc": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -205528,6 +207288,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "YSC74hHUYN0": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "YSCsO1sc16Q": {
    "attempted_at": "2026-12-16T10:37:23Z",
    "checked_at": "2026-12-16",
@@ -205973,6 +207743,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "YX48iwxUQgQ": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -206457,11 +208237,11 @@
    "miss_count": 0
   },
   "Ybo5unUBtnw": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -206707,11 +208487,11 @@
    "miss_count": 0
   },
   "Ye9MOdEJUP4": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -207326,6 +209106,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "YmPWM7J2aFo": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "YmV3aRWlyY4": {
    "attempted_at": "2026-12-16T19:43:36Z",
    "checked_at": "2026-12-16",
@@ -207411,6 +209201,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-14",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Yn2cF3VxzfM": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -208965,6 +210765,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Z2v630KPKDs": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Z35KlO5eVl8": {
    "attempted_at": "2026-11-25T05:44:03Z",
    "checked_at": "2026-11-25",
@@ -208981,6 +210791,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-30",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "Z38bHmI_IvU": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -209405,6 +211225,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Z78Gj-kT5yA": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Z7ALqOts_4Y": {
    "attempted_at": "2026-11-29T17:51:00Z",
    "checked_at": "2026-11-29",
@@ -209635,6 +211465,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "Z9haL_qNSkA": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "Z9vf-0ErBLk": {
    "attempted_at": "2026-12-06T18:06:04Z",
    "checked_at": "2026-12-06",
@@ -209746,11 +211586,11 @@
    "miss_count": 0
   },
   "ZAUyDgOeeSg": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -210514,6 +212354,26 @@
    "license": "standard",
    "miss_count": 0
   },
+  "ZJldHuNhw7s": {
+   "attempted_at": "2026-12-17T03:01:08Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ZJsSwQnAuKI": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "ZJsgt7aD9yw": {
    "attempted_at": "2026-11-18T04:14:20Z",
    "checked_at": "2026-11-18",
@@ -211253,6 +213113,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "ZRboFkwOY24": {
+   "attempted_at": "2026-12-17T03:01:07Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "ZRfiTJmuePk": {
    "attempted_at": "2026-11-29T01:17:04Z",
    "checked_at": "2026-11-29",
@@ -211503,6 +213373,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "ZU272Uot6aE": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "ZU7GEIyRFgc": {
    "attempted_at": "2026-11-20T16:58:40Z",
    "checked_at": "2026-11-20",
@@ -211619,6 +213499,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-15",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ZV_FgbIHRMI": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -215684,6 +217574,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "_DJQ2hbPKN4": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "_DRYUbMiRR4": {
    "attempted_at": "2026-11-21T12:40:45Z",
    "checked_at": "2026-11-21",
@@ -216882,6 +218782,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-10",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "_PAnBmziGi0": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -218207,11 +220117,11 @@
    "miss_count": 0
   },
   "_cEPt6dnlV4": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -222518,6 +224428,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "aL5ZnfrdPUU": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "aL6d_R883S4": {
    "attempted_at": "2026-11-22T06:50:38Z",
    "checked_at": "2026-11-22",
@@ -222653,6 +224573,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-01",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "aMVdnsBt0qg": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -223063,6 +224993,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "aSRWqYmrIG8": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -223506,11 +225446,11 @@
    "miss_count": 0
   },
   "aXXg5XrdSNs": {
-   "attempted_at": "2026-11-14T18:03:47Z",
-   "checked_at": "2026-11-14",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-14",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -224307,11 +226247,11 @@
    "miss_count": 0
   },
   "adxKdivxgok": {
-   "attempted_at": "2026-11-15T21:03:42Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -224362,6 +226302,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "aeHOVz480vY": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -227194,6 +229144,16 @@
    "license": "cc_by",
    "miss_count": 0
   },
+  "b5N0rJNAr7A": {
+   "attempted_at": "2026-12-17T03:01:06Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "b5SPq137bCU": {
    "attempted_at": "2026-11-17T23:31:14Z",
    "checked_at": "2026-11-17",
@@ -229202,6 +231162,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "bR1SzElAIso": {
+   "attempted_at": "2026-12-17T03:01:03Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "bR88k1Ktj8s": {
    "attempted_at": "2026-11-27T19:02:20Z",
    "checked_at": "2026-11-27",
@@ -230599,6 +232569,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "beVQzxBf_9M": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -233773,6 +235753,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "cCXorCbx2oc": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "cCYBBjRH38U": {
    "attempted_at": "2026-12-13T13:29:49Z",
    "checked_at": "2026-12-13",
@@ -234983,6 +236973,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "cP7obMPY1Ek": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "cPAiuqDC-zE": {
    "attempted_at": "2026-11-30T22:38:47Z",
    "checked_at": "2026-11-30",
@@ -235379,6 +237379,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-14",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "cTRRbFtPViI": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -236273,6 +238283,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "cdwqRcd4rCw": {
+   "attempted_at": "2026-12-17T03:01:21Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "ce1ozHwaeL4": {
    "attempted_at": "2026-12-11T02:47:02Z",
    "checked_at": "2026-12-11",
@@ -236419,6 +238439,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "cfpx3qCyoB8": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -238818,6 +240848,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "d9xoHmiHl5g": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "dA5fwy18XLo": {
    "attempted_at": "2026-12-09T07:44:53Z",
    "checked_at": "2026-12-09",
@@ -239678,6 +241718,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "dInIfenkmKc": {
+   "attempted_at": "2026-12-17T03:01:08Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "dJIfGKybt-E": {
    "attempted_at": "2026-11-25T19:25:59Z",
    "checked_at": "2026-11-25",
@@ -239858,11 +241908,11 @@
    "miss_count": 0
   },
   "dL7NboIC538": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -241275,6 +243325,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "dbOycAo5Hq8": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "dbQ28HWjkoo": {
    "attempted_at": "2026-11-27T04:35:46Z",
    "checked_at": "2026-11-27",
@@ -241556,11 +243616,11 @@
    "miss_count": 0
   },
   "dfl8P-j9USk": {
-   "attempted_at": "2026-11-15T15:40:26Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -241941,6 +244001,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-20",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "djMQ-ik2-0g": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -243690,6 +245760,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-14",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "e0R6syRw42E": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -246446,6 +248526,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "eTkHJfxw_wY": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "eTlBYV54_2A": {
    "attempted_at": "2026-11-29T17:51:11Z",
    "checked_at": "2026-11-29",
@@ -247342,6 +249432,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ebK3x8hbnfs": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -249106,11 +251206,11 @@
    "miss_count": 0
   },
   "evTUSPBnuw4": {
-   "attempted_at": "2026-11-15T21:03:44Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -249151,6 +251251,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-28",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "evmU0epazBM": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -249585,6 +251695,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "f-Oz0RnEESY": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "f-Tsq963ClQ": {
    "attempted_at": "2026-11-19T18:24:26Z",
    "checked_at": "2026-11-19",
@@ -249865,6 +251985,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "f1qmCEZqTK0": {
+   "attempted_at": "2026-12-17T03:01:06Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "f1wefVDCZVo": {
    "attempted_at": "2026-11-30T08:25:02Z",
    "checked_at": "2026-11-30",
@@ -250020,6 +252150,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-05",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "f41nXbzZczo": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -253732,6 +255872,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "fhLN1UU-6mo": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "fhOCa4uuQj0": {
    "attempted_at": "2026-11-29T01:16:58Z",
    "checked_at": "2026-11-29",
@@ -256692,6 +258842,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "gCOQdiMLCXM": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "gCSnWVTmerg": {
    "attempted_at": "2026-12-01T11:03:18Z",
    "checked_at": "2026-12-01",
@@ -258858,6 +261018,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "gZa3hcaWFdc": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "gZdi9oUcuxw": {
    "attempted_at": "2026-12-07T08:14:53Z",
    "checked_at": "2026-12-07",
@@ -259154,6 +261324,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-10",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "gbFfhkObqCg": {
+   "attempted_at": "2026-12-17T03:01:05Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -260277,6 +262457,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "goGhQJ_DWjg": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "goPfLWqjOeg": {
    "attempted_at": "2026-11-20T07:18:10Z",
    "checked_at": "2026-11-20",
@@ -260998,6 +263188,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "gwMEf2Wu7sY": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "gwMlnJgnrMs": {
    "attempted_at": "2026-12-11T02:47:15Z",
    "error": "unavailable",
@@ -261148,11 +263348,11 @@
    "miss_count": 0
   },
   "gxUwib3Du14": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -261233,6 +263433,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "gyUS_KrLVnk": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -262399,6 +264609,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-02",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "h9cx1TemgzE": {
+   "attempted_at": "2026-12-17T03:01:04Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -263674,6 +265894,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "hN4fbP7YsKE": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "hNHTn9I-Jc0": {
    "attempted_at": "2026-11-22T06:50:33Z",
    "checked_at": "2026-11-22",
@@ -264374,6 +266604,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "hTyEjANjV80": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "hUDVhZq27mk": {
    "attempted_at": "2026-11-21T12:40:49Z",
    "checked_at": "2026-11-21",
@@ -264893,6 +267133,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "hZmQdGMXjCE": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "h_2ktLCVruw": {
    "attempted_at": "2026-12-15T06:42:16Z",
    "checked_at": "2026-12-15",
@@ -265113,11 +267363,11 @@
    "miss_count": 0
   },
   "hbT0ICz8oK0": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -265601,6 +267851,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "hfkseUucZx8": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "hfn59xeDDCs": {
    "attempted_at": "2026-12-07T22:58:36Z",
    "checked_at": "2026-12-07",
@@ -265947,6 +268207,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-03",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "hja1ZwzYIiw": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -266317,6 +268587,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-20",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "hoAVpHnLj2Q": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -268131,6 +270411,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "i6sl1J1X2hQ": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "i6ywL8aIae8": {
    "attempted_at": "2026-11-17T18:40:06Z",
    "checked_at": "2026-11-17",
@@ -269021,6 +271311,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "iHHVKyuApuM": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "iHS3-wrayNY": {
    "attempted_at": "2026-12-03T22:34:23Z",
    "checked_at": "2026-12-03",
@@ -269067,6 +271367,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "iHpyv1lP3ew": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -269261,6 +271571,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "iKNrjAFgI2c": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "iKO7rTkC61k": {
    "attempted_at": "2026-11-23T21:26:14Z",
    "checked_at": "2026-11-23",
@@ -269361,6 +271681,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "iLC3NuHV0Yk": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "iLI8Y-eylK8": {
    "attempted_at": "2026-11-24T02:54:45Z",
    "checked_at": "2026-11-24",
@@ -269419,6 +271749,16 @@
    "free_checked_at": "2026-12-07",
    "free_use": 0,
    "license": "cc_by",
+   "miss_count": 0
+  },
+  "iLkhnYMKIaI": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
    "miss_count": 0
   },
   "iLqeLVfM-gY": {
@@ -269597,6 +271937,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-18",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "iO71HfK4RQY": {
+   "attempted_at": "2026-12-17T03:01:10Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -270310,11 +272660,11 @@
    "miss_count": 0
   },
   "iWWsaix4OCE": {
-   "attempted_at": "2026-11-15T21:03:40Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -270789,6 +273139,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "iaezCp5W1aI": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "iakjzbN2ffA": {
    "attempted_at": "2026-11-26T19:11:42Z",
    "checked_at": "2026-11-26",
@@ -270935,6 +273295,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "icC51warYYk": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -273148,6 +275518,16 @@
    "license": "cc_by",
    "miss_count": 0
   },
+  "iy0E1jK_LPI": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "iy6dHJ_Wf0E": {
    "attempted_at": "2026-11-22T03:14:28Z",
    "checked_at": "2026-11-22",
@@ -273424,6 +275804,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-04",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "j0Xemu30lAs": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -273858,6 +276248,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "j4lrs-_NdNc": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "j4qolJZUzps": {
    "attempted_at": "2026-12-06T03:56:27Z",
    "checked_at": "2026-12-06",
@@ -274214,6 +276614,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "j7zEEII2XZY": {
+   "attempted_at": "2026-12-17T03:01:09Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -275700,6 +278110,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "jO5uO6SPBic": {
+   "attempted_at": "2026-12-17T03:01:04Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "jOOtiXyRUGE": {
    "attempted_at": "2026-12-13T10:25:34Z",
    "checked_at": "2026-12-13",
@@ -275861,11 +278281,11 @@
    "miss_count": 0
   },
   "jQ4Ybi1F1lw": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -276459,6 +278879,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "jVQDAEZkQm4": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "jVZudbHCMmY": {
    "attempted_at": "2026-11-21T17:02:17Z",
    "checked_at": "2026-11-21",
@@ -276875,6 +279305,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "j_aM-puepWU": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -278580,11 +281020,11 @@
    "miss_count": 0
   },
   "jtYZ1tdDW_U": {
-   "attempted_at": "2026-11-15T21:03:40Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -281417,6 +283857,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "kOjoIUILyFY": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "kOkfQS0vp8s": {
    "attempted_at": "2026-12-10T03:03:36Z",
    "checked_at": "2026-12-10",
@@ -282079,11 +284529,11 @@
    "miss_count": 0
   },
   "kWlfz4zHOZQ": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -283008,11 +285458,11 @@
    "miss_count": 0
   },
   "kfvxnOpbWW4": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -283488,11 +285938,11 @@
    "miss_count": 0
   },
   "kl5hruxAal4": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -284038,11 +286488,11 @@
    "miss_count": 0
   },
   "kqXqqNxPy54": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -285208,6 +287658,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "l0aPpypPPwM": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "l0lxta2lfE0": {
    "attempted_at": "2026-11-22T17:20:04Z",
    "checked_at": "2026-11-22",
@@ -285294,6 +287754,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-28",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "l1NUjPOvWDo": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -287476,6 +289946,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "lO6saW2tMaU": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "lO9K2phYKbc": {
    "attempted_at": "2026-12-04T23:16:16Z",
    "checked_at": "2026-12-04",
@@ -288172,6 +290652,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-05",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "lVRAkZ0FCJU": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -289392,6 +291882,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "lfzOkuhn3WU": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -291576,6 +294076,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "m0lfkJlCxQQ": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "m0v66av_Oc4": {
    "attempted_at": "2026-11-14T15:48:15Z",
    "checked_at": "2026-11-14",
@@ -292083,6 +294593,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "m72yCTfVSho": {
+   "attempted_at": "2026-12-17T03:01:08Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -292797,11 +295317,11 @@
    "miss_count": 0
   },
   "mEws11vkq5I": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -293146,6 +295666,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "mIbPvF5WURM": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "mIo9hBuG9es": {
    "attempted_at": "2026-11-16T19:45:18Z",
    "checked_at": "2026-11-16",
@@ -293297,11 +295827,11 @@
    "miss_count": 0
   },
   "mLSAXt2U0EI": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -294205,11 +296735,11 @@
    "miss_count": 0
   },
   "mUlTJAr6wxM": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:36Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -296263,6 +298793,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "mpzcXPudLeE": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "mq2i_8L6zGY": {
    "attempted_at": "2026-12-03T11:31:54Z",
    "checked_at": "2026-12-03",
@@ -297402,6 +299942,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "n2MJ6p79pms": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "n2MfI8M-_h4": {
    "attempted_at": "2026-11-22T17:20:13Z",
    "checked_at": "2026-11-22",
@@ -298058,6 +300608,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "nCFPp9vbCVA": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -299341,11 +301901,11 @@
    "miss_count": 0
   },
   "nPzXlNF1NdU": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -299960,11 +302520,11 @@
    "miss_count": 0
   },
   "nWv-edBTR84": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -299995,6 +302555,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-07",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "nXTJCOhf2M4": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -300546,6 +303116,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-21",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "nd4FCR6L9Bs": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -301950,6 +304530,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "nt5iyJ-KTmg": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "ntQ7Q4DBit4": {
    "attempted_at": "2026-12-09T07:44:58Z",
    "checked_at": "2026-12-09",
@@ -302900,6 +305490,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "o2KaYK0hKRo": {
+   "attempted_at": "2026-12-17T03:01:04Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "o2MKgCu1pcI": {
    "attempted_at": "2026-12-08T23:34:23Z",
    "checked_at": "2026-12-08",
@@ -302931,11 +305531,11 @@
    "miss_count": 0
   },
   "o2dgOXIDU58": {
-   "attempted_at": "2026-11-15T21:03:40Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -303090,6 +305690,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "o3eu7HZW5xQ": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "o3fabq6arv0": {
    "attempted_at": "2026-12-03T11:31:49Z",
    "checked_at": "2026-12-03",
@@ -303196,6 +305806,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "o5JzYLaE2x4": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -303506,6 +306126,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "o8PEYDmADXo": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -304156,6 +306786,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "oFcokkhNuyI": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -305806,6 +308446,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "oWMNAPB6jc4": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "oWQg97Fc75w": {
    "attempted_at": "2026-11-16T02:57:41Z",
    "checked_at": "2026-11-16",
@@ -306392,6 +309042,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-14",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "oevi2vk0HUw": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -308426,6 +311086,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "owqRtEC3bI0": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "owqpTdaYM3g": {
    "attempted_at": "2026-11-26T19:11:59Z",
    "checked_at": "2026-11-26",
@@ -309694,6 +312364,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "pAWF4aOgpoM": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "pAb9K48jp_c": {
    "attempted_at": "2026-11-18T07:30:19Z",
    "checked_at": "2026-11-18",
@@ -310863,6 +313543,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "pMczY73DqZ0": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "pMji3H6TNiE": {
    "attempted_at": "2026-11-27T00:36:19Z",
    "checked_at": "2026-11-27",
@@ -311189,6 +313879,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-26",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "pQPwWEindbE": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -311609,6 +314309,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-06",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "pVAzOAHpYkU": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -312322,6 +315032,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "pbwIXeAhJjY": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "pbyXO49YwIc": {
    "attempted_at": "2026-11-29T17:51:05Z",
    "checked_at": "2026-11-29",
@@ -312879,6 +315599,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "phdgg0y7yk0": {
+   "attempted_at": "2026-12-17T03:01:07Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -314192,6 +316922,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "puzgZ7_26nM": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "pv8UXCEtWgQ": {
    "attempted_at": "2026-11-19T18:24:25Z",
    "checked_at": "2026-11-19",
@@ -314208,6 +316948,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "pvKZjnpLjwU": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -314865,6 +317615,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "q3lZnHZr_GQ": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -316899,11 +319659,11 @@
    "miss_count": 0
   },
   "qQjhGKvnhDo": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -317839,11 +320599,11 @@
    "miss_count": 0
   },
   "qakZZL6aqDI": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -318508,11 +321268,11 @@
    "miss_count": 0
   },
   "qiS8r08_W-4": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -318928,11 +321688,11 @@
    "miss_count": 0
   },
   "qoOQtf7WyvE": {
-   "attempted_at": "2026-11-15T16:35:04Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -319153,6 +321913,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-29",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "qrYRcNgzsLo": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -320319,12 +323089,42 @@
    "license": "standard",
    "miss_count": 0
   },
+  "r31f0_IjHik": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "r31fg9c435U": {
    "attempted_at": "2026-11-21T17:02:20Z",
    "checked_at": "2026-11-21",
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-21",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "r35j1PHbtX8": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "r39FRXWUF7s": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -323785,6 +326585,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "rdig01HdOmA": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "rdtDrysO574": {
    "attempted_at": "2026-11-26T19:11:53Z",
    "checked_at": "2026-11-26",
@@ -324161,6 +326971,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ri20I2B2xnE": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -325070,6 +327890,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-11",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ru3J6vCmeNg": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -326220,6 +329050,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-12",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "s71OZV6sHmk": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -328582,6 +331422,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "sYO42g6hlDg": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "sYPfV6X4-Po": {
    "attempted_at": "2026-12-11T02:47:01Z",
    "checked_at": "2026-12-11",
@@ -329538,6 +332388,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-14",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "sgOF80icOb4": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -331233,11 +334093,11 @@
    "miss_count": 0
   },
   "t-AtGts31qc": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -334080,6 +336940,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "tVSFdbaccSs": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "tVkI55T2ZaQ": {
    "attempted_at": "2026-11-19T18:24:27Z",
    "checked_at": "2026-11-19",
@@ -334535,6 +337405,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-20",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "t_JCsYm8lN8": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -335025,6 +337905,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-23",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "tdfiiqp4jKg": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -336119,6 +339009,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "tqfTlYtF10o": {
+   "attempted_at": "2026-12-17T03:01:31Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "tqlGivnFCBo": {
    "attempted_at": "2026-11-16T06:31:40Z",
    "checked_at": "2026-11-16",
@@ -336468,6 +339368,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "tub92M4Tgu0": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "tubjjZiAvr0": {
    "attempted_at": "2026-11-20T17:57:40Z",
    "checked_at": "2026-11-20",
@@ -336764,6 +339674,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-22",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ty1-PGxObwo": {
+   "attempted_at": "2026-12-17T03:01:26Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -337968,12 +340888,32 @@
    "license": "standard",
    "miss_count": 0
   },
+  "uAAyjzQ75Pg": {
+   "attempted_at": "2026-12-17T03:01:19Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "uAGzekK_Djc": {
    "attempted_at": "2026-12-01T22:40:41Z",
    "checked_at": "2026-12-01",
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-01",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "uAKBFvcGUAI": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -338139,14 +341079,14 @@
    "miss_count": 0
   },
   "uCKKlisAKZM": {
-   "attempted_at": "2026-10-31T14:42:57Z",
-   "checked_at": "2026-10-31",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
-   "license": "unknown",
-   "miss_count": 0,
-   "unknown_reason": "no_marker"
+   "license": "standard",
+   "miss_count": 0
   },
   "uC_MWo2Xg9s": {
    "attempted_at": "2026-11-29T17:50:58Z",
@@ -338518,6 +341458,16 @@
    "license": "unknown",
    "miss_count": 0,
    "unknown_reason": "no_marker"
+  },
+  "uFiiNfrSA4Y": {
+   "attempted_at": "2026-12-17T03:01:29Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
   },
   "uG387W0o4bg": {
    "attempted_at": "2026-11-30T04:27:51Z",
@@ -339460,11 +342410,11 @@
    "miss_count": 0
   },
   "uP1T5h7mHKc": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -339485,6 +342435,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-20",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "uPVfpjnqESQ": {
+   "attempted_at": "2026-12-17T03:01:17Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -340408,6 +343368,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "uajYfF5eC84": {
+   "attempted_at": "2026-12-17T03:01:25Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "uakBYAa9bNA": {
    "attempted_at": "2026-12-06T03:56:32Z",
    "checked_at": "2026-12-06",
@@ -341276,6 +344246,16 @@
    "license": "cc_by",
    "miss_count": 0
   },
+  "ukC-Icbwv6Y": {
+   "attempted_at": "2026-12-17T03:01:20Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "ukGsDvdLXLY": {
    "attempted_at": "2026-11-23T21:26:18Z",
    "checked_at": "2026-11-23",
@@ -341672,6 +344652,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "uojMD6_Cmgk": {
+   "attempted_at": "2026-12-17T03:01:11Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -342574,6 +345564,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "uzJ11BIPHWk": {
+   "attempted_at": "2026-12-17T03:01:04Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -345846,11 +348846,11 @@
    "miss_count": 0
   },
   "vZIXSQlzJKA": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -346035,6 +349035,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "va4yXfxhtA4": {
+   "attempted_at": "2026-12-17T03:01:12Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "vaAtkWbh9so": {
    "attempted_at": "2026-12-10T11:06:34Z",
    "checked_at": "2026-12-10",
@@ -346101,6 +349111,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-24",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "vaZnLYla2IY": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -348057,6 +351077,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-01",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "vvwCttjz6jA": {
+   "attempted_at": "2026-12-17T03:01:23Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -350140,11 +353170,11 @@
    "miss_count": 0
   },
   "wG5M9rM-OeA": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -350850,6 +353880,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "wMGEAVKFjy0": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "wMLiWa1lrYo": {
    "attempted_at": "2026-12-11T10:16:28Z",
    "checked_at": "2026-12-11",
@@ -351216,6 +354256,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-13",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "wPkA72Xzb88": {
+   "attempted_at": "2026-12-17T03:01:06Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -353871,11 +356921,11 @@
    "miss_count": 0
   },
   "wtMqSsCyl6M": {
-   "attempted_at": "2026-11-15T16:35:28Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:33Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -354449,11 +357499,11 @@
    "miss_count": 0
   },
   "x-1jN0saUYI": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -354933,6 +357983,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "x5ra_CRnghU": {
+   "attempted_at": "2026-12-17T03:01:28Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -355418,6 +358478,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "xB1mEktZfiA": {
+   "attempted_at": "2026-12-17T03:01:16Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "xB4EfLVdnH8": {
    "attempted_at": "2026-11-23T21:26:36Z",
    "checked_at": "2026-11-23",
@@ -355714,6 +358784,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "xENQ9diRnOE": {
+   "attempted_at": "2026-12-17T03:01:24Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -356298,6 +359378,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "xLMQZLcQJOY": {
+   "attempted_at": "2026-12-17T03:01:14Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "xLMuNrfJ6PM": {
    "attempted_at": "2026-12-05T04:19:45Z",
    "checked_at": "2026-12-05",
@@ -356359,11 +359449,11 @@
    "miss_count": 0
   },
   "xMBqv4ACKRw": {
-   "attempted_at": "2026-11-15T02:49:44Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -357818,11 +360908,11 @@
    "miss_count": 0
   },
   "xaZrzVtRIEA": {
-   "attempted_at": "2026-11-15T21:03:41Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:35Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -357863,6 +360953,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-19",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "xas6bdQTpP4": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -358155,6 +361255,16 @@
    "free_checked_at": "2026-12-16",
    "free_use": 0,
    "license": "cc_by",
+   "miss_count": 0
+  },
+  "xdqQs1_9uhc": {
+   "attempted_at": "2026-12-17T03:01:30Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
    "miss_count": 0
   },
   "xdvfmA7qLGg": {
@@ -358793,6 +361903,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "ximR_u1d0TQ": {
+   "attempted_at": "2026-12-17T03:01:18Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -359786,11 +362906,11 @@
    "miss_count": 0
   },
   "xtHKbL4Sd7A": {
-   "attempted_at": "2026-11-15T16:35:29Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:34Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -359901,6 +363021,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "xu9kLF9KOe0": {
+   "attempted_at": "2026-12-17T03:01:15Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -360561,6 +363691,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-12-16",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "y-e9NR_S-P8": {
+   "attempted_at": "2026-12-17T03:01:07Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -361585,6 +364725,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "yAfvvN6fhRM": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "yAja9EuoLRk": {
    "attempted_at": "2026-12-11T10:16:24Z",
    "checked_at": "2026-12-11",
@@ -361926,11 +365076,11 @@
    "miss_count": 0
   },
   "yE2ThvejFI4": {
-   "attempted_at": "2026-11-15T02:49:52Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:32Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -362516,11 +365666,11 @@
    "miss_count": 0
   },
   "yMU7Vn0mQkY": {
-   "attempted_at": "2026-11-15T21:03:43Z",
-   "checked_at": "2026-11-15",
+   "attempted_at": "2026-12-17T03:01:37Z",
+   "checked_at": "2026-12-17",
    "error": null,
    "fail_count": 0,
-   "free_checked_at": "2026-11-15",
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -363450,6 +366600,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-18",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "yXYeTppTy58": {
+   "attempted_at": "2026-12-17T03:01:27Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -364995,6 +368155,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "yoLcGNucE9M": {
+   "attempted_at": "2026-12-17T03:01:08Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "yoO20jMSZm0": {
    "attempted_at": "2026-11-30T08:25:01Z",
    "checked_at": "2026-11-30",
@@ -365805,6 +368975,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "yxRFURwkueQ": {
+   "attempted_at": "2026-12-17T03:01:13Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "yxfybXlTuOA": {
    "attempted_at": "2026-11-19T04:12:39Z",
    "checked_at": "2026-11-19",
@@ -366081,6 +369261,16 @@
    "error": null,
    "fail_count": 0,
    "free_checked_at": "2026-11-29",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
+  "z-CGYcEI42Y": {
+   "attempted_at": "2026-12-17T03:01:22Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
    "free_use": 0,
    "license": "standard",
    "miss_count": 0
@@ -371433,6 +374623,16 @@
    "license": "standard",
    "miss_count": 0
   },
+  "zyWek-Ys_bw": {
+   "attempted_at": "2026-12-17T03:01:02Z",
+   "checked_at": "2026-12-17",
+   "error": null,
+   "fail_count": 0,
+   "free_checked_at": "2026-12-17",
+   "free_use": 0,
+   "license": "standard",
+   "miss_count": 0
+  },
   "zydyROL0f-k": {
    "attempted_at": "2026-12-05T04:19:39Z",
    "checked_at": "2026-12-05",
@@ -371585,5 +374785,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-16T23:04:08Z"
+ "updated": "2026-12-17T03:01:38Z"
 }
