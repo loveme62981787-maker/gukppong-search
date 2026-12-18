@@ -7,22 +7,23 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 
-// index.html 의 일반 목록 길이 정책(10분 이하 롱폼 제외)을 실제 코드 그대로 꺼내 실행한다
+// index.html 의 일반 목록 길이 정책(13분 미만 롱폼 제외)을 실제 코드 그대로 꺼내 실행한다
 const html = fs.readFileSync(new URL('../web/index.html', import.meta.url), 'utf8').replace(/\r\n/g, '\n');
-const m = /const GENERAL_LONG_MIN_SEC = 601;\n(for \(let i = V\.length[^\n]*\n)/.exec(html);
+const m = /const GENERAL_LONG_MIN_SEC = 780;\n(for \(let i = V\.length[^\n]*\n)/.exec(html);
 
-test('일반 목록은 181~600초만 빼고 숏폼·길이 미확인·601초+ 는 유지한다', () => {
+test('일반 목록은 181~779초만 빼고 숏폼·길이 미확인·780초+(13분 이상)는 유지한다', () => {
   assert.ok(m, '정책 코드를 찾지 못함');
   const ctx = vm.createContext({});
-  vm.runInContext(`const LONG_MIN_SEC = 181; const GENERAL_LONG_MIN_SEC = 601;
-    const V = [180, 181, 600, 601, null, 59].map((s, i) => ({id: 'v' + i, duration_sec: s}));
+  vm.runInContext(`const LONG_MIN_SEC = 181; const GENERAL_LONG_MIN_SEC = 780;
+    const V = [180, 181, 779, 780, null, 59].map((s, i) => ({id: 'v' + i, duration_sec: s}));
     ${m[1]}
     this.ids = V.map(v => v.id).join();`, ctx);
-  assert.equal(ctx.ids, 'v0,v3,v4,v5');   // 180, 601, 미확인, 59
+  assert.equal(ctx.ids, 'v0,v3,v4,v5');   // 180, 780, 미확인, 59
 });
 
-test('길이 필터 문구가 10분 초과 정책을 말한다', () => {
-  assert.match(html, /롱폼만 \(10분 초과\)/);
+test('길이 필터 문구가 13분 이상 정책을 말한다', () => {
+  assert.match(html, /롱폼만 \(13분 이상\)/);
+  assert.doesNotMatch(html, /롱폼만 \(10분 초과\)/);
   assert.doesNotMatch(html, /롱폼만 \(181초\+\)/);
   assert.match(html, /const LONG_MIN_SEC = 181;/);   // 숏폼 분류 기준은 그대로
 });

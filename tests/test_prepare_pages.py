@@ -35,20 +35,20 @@ class PreparePagesTests(unittest.TestCase):
         return [r["id"] for r in json.loads(t[t.index("=") + 1:t.rindex(";")])]
 
     def test_exact_boundary_sets(self):
-        items = [rec("s180", 180), rec("m181", 181), rec("m600", 600), rec("l601", 601), rec("unk"),
-                 rec("str_mid", length="5:30"), rec("str_edge", length="10:00"), rec("str_long", length="10:01"),
+        items = [rec("s180", 180), rec("m181", 181), rec("m779", 779), rec("l780", 780), rec("unk"),
+                 rec("str_mid", length="5:30"), rec("str_edge", length="12:59"), rec("str_long", length="13:00"),
                  rec("bad", length="쓰레기"), rec("float", 180.9)]
         (self.src / "videos.js").write_text(js("VIDEOS", items), "utf-8")
         r = self.run_prepare()
-        self.assertEqual(self.out_ids("videos.js", "VIDEOS"), ["s180", "l601", "unk", "str_long", "bad", "float"])
-        self.assertEqual(sorted(r["removed_ids"]), ["m181", "m600", "str_edge", "str_mid"])
+        self.assertEqual(self.out_ids("videos.js", "VIDEOS"), ["s180", "l780", "unk", "str_long", "bad", "float"])
+        self.assertEqual(sorted(r["removed_ids"]), ["m181", "m779", "str_edge", "str_mid"])
         self.assertLess(r["bytes_after"], r["bytes_before"])
 
     def test_shorts_file_and_originals_preserved(self):
         hot = "window.HOT_SHORTS=" + json.dumps({"videos": [rec("h1", 300), rec("h2", 59)]}) + ";\n"
         hot_list = js("HOT_SHORTS_LIST", [rec("h3", 300)])
         (self.src / "hot_shorts.js").write_text(hot + hot_list, "utf-8")
-        orig = js("VIDEOS", [rec("m1", 300), rec("k", 700)])
+        orig = js("VIDEOS", [rec("m1", 300), rec("k", 800)])
         (self.src / "videos.js").write_text(orig, "utf-8")
         self.run_prepare()
         self.assertEqual((self.out / "hot_shorts.js").read_text("utf-8"), hot + hot_list)
@@ -72,7 +72,7 @@ class PreparePagesTests(unittest.TestCase):
         return {n: self.out_ids(n, v) for n, (v, _) in files.items()}, r
 
     def test_unknown_copy_does_not_revive_excluded_id(self):
-        got, r = self.ids_after({"a.js": ("VIDEOS", [rec("x", 300), rec("ok", 700)]), "b.js": ("VIRAL", [rec("x")]),
+        got, r = self.ids_after({"a.js": ("VIDEOS", [rec("x", 300), rec("ok", 800)]), "b.js": ("VIRAL", [rec("x")]),
                                  "c.js": ("EXPERIENCE", [rec("x", length="쓰레기")])})
         self.assertEqual(got, {"a.js": ["ok"], "b.js": [], "c.js": []})
         self.assertEqual(r["removed_ids"], ["x"])

@@ -1,7 +1,7 @@
-"""Pages 배포용 디렉터리 만들기: web 을 복사하고, 일반 목록의 10분 이하 롱폼(181~600초) 영상을 ID 단위로 뺀다.
+"""Pages 배포용 디렉터리 만들기: web 을 복사하고, 일반 목록의 13분 미만 롱폼(181~779초) 영상을 ID 단위로 뺀다.
 
 - 저장소의 web/ 원본은 건드리지 않는다. 배포 artifact 만 가볍게 만든다 (표준 라이브러리만 사용).
-- 제외 기준: index.html 의 absorb 순서로 합친 뒤 최종 유효 길이가 180초 초과 ~ 600초 이하(600초 포함)인 영상. 숏폼(180초 이하)·길이 미확인·10분 초과는 그대로 둔다.
+- 제외 기준: index.html 의 absorb 순서로 합친 뒤 최종 유효 길이가 180초 초과 ~ 779초 이하(13분 미만)인 영상. 숏폼(180초 이하)·길이 미확인·13분 이상(780초+)은 그대로 둔다.
 - ID 전역 제거: 제외가 확정된 ID 는 모든 일반 배열에서 사본(길이 누락·미확인 포함)까지 지워 사이트에서 되살아나지 않게 한다.
   같은 ID 의 최종 항목 중 범위 밖/미확인이 하나라도 있으면(UI 에 남는 경우) 아무 사본도 건드리지 않아 UI 와 같게 보존한다.
 - 대상: `window.NAME=[...];` 형태의 순수 JSON 배열 할당 안의 영상 레코드(id + 길이). hot_shorts.js(쇼츠 전용)는 건너뛴다.
@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 MID_MIN_EXCL = 180   # 180초 초과부터
-MID_MAX_INCL = 600   # 600초 이하까지 제외 (정확히 600 포함)
+MID_MAX_INCL = 779   # 779초 이하까지 제외 (13분 미만 제외, 780초=13:00부터 유지)
 # index.html 의 absorb 호출 순서(앞이 먼저 합쳐짐). VIDEOS 는 V 의 시작 목록
 ABSORB_ORDER = ["VIDEOS", "VIRAL", "EXPERIENCE", "JP_TOPIC_ITEMS", "GLOBAL_ITEMS", "GLOBAL_ITEMS_JP", "TOPIC_CANDIDATES", "REFERENCE",
                 "BENCHMARK", "ALERTS", "TAIWAN_EXP", "KR_REGIONAL", "LONGFORM_EXP", "CC_VIDEOS"]

@@ -54,21 +54,21 @@ class RunTests(unittest.TestCase):
         for i in ids:
             cc = {"K": "Korea", "J": "Japan", "T": "Taiwan"}[i[-1]]
             kind = i[0]
-            out[i] = {"A": vid(i, f"Foreigner first time {cc} travel vlog", 1500), "B": vid(i, f"Foreigner first time {cc} travel vlog", 700),   # 700초: 12분 미만
+            out[i] = {"A": vid(i, f"Foreigner first time {cc} travel vlog", 1500), "B": vid(i, f"Foreigner first time {cc} travel vlog", 779),   # 779초: 13분 미만
                       "C": vid(i, f"Foreigner first time {cc} travel vlog", 50), "D": vid(i, f"Foreigner {cc} trip live", 1500, live="live")}[kind]
         return out
 
     def test_filters_length_shorts_live_and_site_duplicates(self):
         site = {"AAAAAAAAAAK"}   # 이미 사이트에 있는 한국 영상
         store, rep = lw.run({}, site, "2026-11-16", api_fn=self.api, detail_fn=self.detail)
-        self.assertEqual(set(store["items"]), {"AAAAAAAAAAJ", "AAAAAAAAAAT"})   # 12분 미만·쇼츠·라이브·사이트 중복 제외
+        self.assertEqual(set(store["items"]), {"AAAAAAAAAAJ", "AAAAAAAAAAT"})   # 13분 미만·쇼츠·라이브·사이트 중복 제외
         self.assertEqual(rep["KR"]["on_site_already"], 1)
         self.assertEqual(rep["KR"]["added"], [])
         self.assertEqual(len(rep["JP"]["added"]), 1)
         it = store["items"]["AAAAAAAAAAJ"]
         self.assertEqual((it["country"], it["lf_basis"], it["section"]), ("일본", "foreign_title", "longform_exp"))
         self.assertNotIn("description", it)
-        self.assertGreaterEqual(it["duration_sec"], 720)
+        self.assertGreaterEqual(it["duration_sec"], 780)
 
     def test_known_store_ids_are_not_new(self):
         first, _ = lw.run({}, set(), "d1", api_fn=self.api, detail_fn=self.detail)

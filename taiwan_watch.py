@@ -5,7 +5,7 @@
     python taiwan_watch.py --dry      저장 없이 요약만 출력
 
 방식: 영어·한국어·일본어·스페인어·프랑스어·태국어·베트남어·인도네시아어 검색어로 대만 지명이 제목에 있는 영상을 모은다 (관련도순·이번 달·조회수순).
-제목에 대만 지명이 있고, 181초 이상이며, 지정학·뉴스·칩 산업 영상이 아닌 것만 남긴다. 외국인인지는 사이트(web/index.html)가 제목·채널 위치로 추정한다.
+제목에 대만 지명이 있고, 780초(13분) 이상이며, 지정학·뉴스·칩 산업 영상이 아닌 것만 남긴다. 외국인인지는 사이트(web/index.html)가 제목·채널 위치로 추정한다.
 experience_watch.py 의 검색·파싱 함수를 재사용한다. (API 키 불필요, 표준 라이브러리만 사용)
 """
 import json
@@ -21,7 +21,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "web", "taiwan_exp.js")
 STORE = os.path.join(BASE, "taiwan_exp_store.json")
 KST = timezone(timedelta(hours=9))
-MIN_SEC = 181
+MIN_SEC = 780
 MAX_ITEMS = 4000
 SORTS = ["EgIQAQ%3D%3D", "CAISBAgEEAE%3D", "CAMSAhAB"]   # 관련도순 / 이번 달 최신순 / 조회수순
 # 사이트(index.html)의 TW_RE·NONTW_RE 와 같은 기준

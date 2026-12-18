@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""12분 이상 롱폼 여행·체험·외국인 반응 영상 수집 (한국·일본·대만) → longform_exp_store.json, web/longform_exp.js
+"""13분 이상 롱폼 여행·체험·외국인 반응 영상 수집 (한국·일본·대만) → longform_exp_store.json, web/longform_exp.js
 
     python longform_watch.py                   공식 API 검색(실행당 쿼리 최대 12개) → 저장 + 화면 파일
     python longform_watch.py --dry             저장 없이 결과만 출력
     python longform_watch.py --export-only     저장분으로 화면 파일만 다시 만든다 (네트워크 없음)
     python longform_watch.py --report-dir DIR  국가별 이전/새 ID 개수 보고서(JSON)를 DIR 에 쓴다 (비공개 폴더용)
 
-기존 전체 수집(수 시간)과 따로 도는 작은 경로다. 기준: 길이 720초 이상, 조회수 하한 없음, Shorts 제외.
+기존 전체 수집(수 시간)과 따로 도는 작은 경로다. 기준: 길이 780초(13분) 이상, 조회수 하한 없음, Shorts 제외.
 - 나라·주제는 제목으로만 판정한다. 제목에서 보이는 근거(외국인 단어, 한국어 지역명)는 '추정'으로만 저장한다 (lf_basis).
   채널 정보나 검색 결과만으로 외국인·제작자 국적을 확정하지 않는다. 설명글 원문은 저장·공개하지 않는다.
 - 이미 사이트(web/*.js 목록 파일)에 있는 영상 ID 는 새 영상으로 세지 않고 저장하지 않는다 (index.html 이 같은 ID 는 합친다).
@@ -30,7 +30,7 @@ STORE = os.path.join(BASE, "longform_exp_store.json")
 OUT = os.path.join(BASE, "web", "longform_exp.js")
 KST = timezone(timedelta(hours=9))
 SCHEMA = 1
-MIN_SEC = 720            # 12분
+MIN_SEC = 780            # 13분
 MAX_QUERIES = 12         # 실행당 search.list 호출 상한
 PER_COUNTRY = 4          # 국가별 하루 쿼리 수 (3국 × 4 = 12)
 COUNTRY_KO = {"KR": "한국", "JP": "일본", "TW": "대만"}
