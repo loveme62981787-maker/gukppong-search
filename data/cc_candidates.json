@@ -6550,6 +6550,23 @@
    "title": "Taipei Travel Vlog - Exploring Taipei | Maokong | Jiu Fen",
    "views": 50773
   },
+  "f6VWMPHTw-U": {
+   "attempted_at": "2026-12-19T14:12:28Z",
+   "channel": "Food Cravings",
+   "channel_id": "UCqwd1i5x88BCeC5R-Zp8Eww",
+   "country": "대만",
+   "duration_sec": 214,
+   "error": null,
+   "fail_count": 0,
+   "first_seen": "2026-12-19",
+   "id": "f6VWMPHTw-U",
+   "length": "3:34",
+   "published": "2021-04-13",
+   "query": "Taiwan street food",
+   "status": "verified",
+   "title": "10 Famous Street Foods to Eat in Taiwan",
+   "views": 31
+  },
   "fF3p3j3V-_E": {
    "attempted_at": "2026-11-22T06:50:22Z",
    "channel": "World's Best",
@@ -7875,16 +7892,19 @@
    "views": 273677
   },
   "llQpM3MLHNQ": {
+   "attempted_at": "2026-12-19T14:12:27Z",
    "channel": "Logan Ly",
    "channel_id": "UCeY0v1bR2DEDEIODOrBTTpA",
    "country": "일본",
    "duration_sec": 1829,
+   "error": null,
    "fail_count": 0,
    "first_seen": "2026-12-18",
    "id": "llQpM3MLHNQ",
    "length": "30:29",
+   "published": "2026-12-16",
    "query": "Japan travel vlog",
-   "status": "pending",
+   "status": "verified",
    "title": "Where to get EPIC Mount Fuji and Chureito Pagoda views - Japan Travel Vlog - GAY TRAVELS",
    "views": 60
   },
@@ -8280,13 +8300,13 @@
    "views": 571
   },
   "oNNeQv9ufao": {
-   "attempted_at": "2026-12-12T05:53:15Z",
+   "attempted_at": "2026-12-19T14:12:27Z",
    "channel": "SlimSync",
    "channel_id": "UCNNxICfDrR9a85nco2flRdg",
    "country": "일본",
    "duration_sec": 723,
    "error": "unavailable",
-   "fail_count": 7,
+   "fail_count": 8,
    "first_seen": "2026-11-04",
    "id": "oNNeQv9ufao",
    "length": "12:03",
@@ -10003,7 +10023,7 @@
    "found": 25
   },
   "대만|Taiwan street food": {
-   "at": "2026-12-13T13:29:41Z",
+   "at": "2026-12-19T14:12:25Z",
    "found": 25
   },
   "대만|Taiwan travel vlog": {
@@ -10047,8 +10067,8 @@
    "found": 25
   },
   "일본|Tokyo street food": {
-   "at": "2026-12-16T15:24:35Z",
-   "found": 25
+   "at": "2026-12-19T14:12:23Z",
+   "found": 24
   },
   "일본|first time in Japan": {
    "at": "2026-12-18T20:32:07Z",
@@ -10083,7 +10103,7 @@
    "found": 25
   },
   "한국|first time in Korea": {
-   "at": "2026-12-16T15:24:32Z",
+   "at": "2026-12-19T14:12:20Z",
    "found": 25
   },
   "한국|living in Korea foreigner": {
@@ -10091,5 +10111,5 @@
    "found": 25
   }
  },
- "updated": "2026-12-19T05:14:29Z"
+ "updated": "2026-12-19T14:12:29Z"
 }
