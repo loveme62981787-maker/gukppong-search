@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "cursor": {
-  "KR": 8,
-  "JP": 8,
-  "TW": 8
+  "KR": 0,
+  "JP": 0,
+  "TW": 0
  },
  "items": {
   "dymrsnOOCps": {
@@ -13164,7 +13164,24 @@
    "lf_country": "TW",
    "lf_basis": "foreign_title",
    "lf_query": "外國人 台灣 體驗 第一次"
+  },
+  "t7-iTjFZYQ4": {
+   "id": "t7-iTjFZYQ4",
+   "title": "후쿠오카로 떠나야하는 이유ㅣ후쿠오카 100번 가보고도 몰랐던 이색 여행지(+맛집,숙소)",
+   "channel": "여행톡톡",
+   "channel_id": "UCFPAMjiTXBEiIwR5oFldlRw",
+   "subs": null,
+   "views": 9476,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1085,
+   "published": "2026-02-13",
+   "first_seen": "2026-12-20",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "일본 소도시 현지 체험 일상"
   }
  },
- "collected_at": "2026-12-19T06:55:22Z"
+ "collected_at": "2026-12-19T17:50:40Z"
 }
