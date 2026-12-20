@@ -2,9 +2,9 @@
  "schema": 1,
  "updated": "2026-12-20",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -13181,7 +13181,92 @@
    "lf_country": "JP",
    "lf_basis": "ko_region",
    "lf_query": "일본 소도시 현지 체험 일상"
+  },
+  "EmPqJDTGHlg": {
+   "id": "EmPqJDTGHlg",
+   "title": "한국인들은 모르는 외국인들의 한국 여행코스 체험 해보기",
+   "channel": "김희원 KIM HEEWON",
+   "channel_id": "UC48YFRNhZVnOca91BsckNuA",
+   "subs": null,
+   "views": 18,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1683,
+   "published": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners Korea trip experience"
+  },
+  "fgYUPw_VSS4": {
+   "id": "fgYUPw_VSS4",
+   "title": "Realistic week living alone in Japan as a foreigner 🇯🇵 Adulting here is Tough😮‍💨",
+   "channel": "Sundai Love",
+   "channel_id": "UCOmHP6iwKup0Sf2Ag0p76NQ",
+   "subs": null,
+   "views": 73144,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1042,
+   "published": "2026-05-10",
+   "first_seen": "2026-12-20",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigner first time Japan travel vlog"
+  },
+  "rOj-6LK4G2A": {
+   "id": "rOj-6LK4G2A",
+   "title": "How to Travel Like a Local in Japan | Naruto | Where Tourists Aren’t",
+   "channel": "Kimono Mom",
+   "channel_id": "UCLLC4hipTYA1e-Rv-l31Z_w",
+   "subs": null,
+   "views": 1051285,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1238,
+   "published": "2022-09-03",
+   "first_seen": "2026-12-20",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Japan local experience"
+  },
+  "FtnVZEL2e5M": {
+   "id": "FtnVZEL2e5M",
+   "title": "Beyond OZ: We Travel to Japan for the First Time!",
+   "channel": "OZ  Expeditions",
+   "channel_id": "UCjgPu79z6bWGlDbYAmHKyEQ",
+   "subs": null,
+   "views": 9305,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2104,
+   "published": "2024-11-29",
+   "first_seen": "2026-12-20",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Japan local experience"
+  },
+  "0DWb61nqAug": {
+   "id": "0DWb61nqAug",
+   "title": "SOLO TRAVEL VLOG: JAPAN 🇯🇵 Exploring Tokyo, Kyoto, Nara for the first time!!",
+   "channel": "Mons Monday",
+   "channel_id": "UCtWojl_NjNyfpGJO78gRozA",
+   "subs": null,
+   "views": 12657,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 4499,
+   "published": "2026-01-27",
+   "first_seen": "2026-12-20",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Japan local experience"
   }
  },
- "collected_at": "2026-12-19T17:50:40Z"
+ "collected_at": "2026-12-20T07:01:34Z"
 }
