@@ -1,11 +1,10 @@
 {
  "schema": 1,
  "updated": "2026-12-21",
- "collected_at": "2026-12-20T23:39:39Z",
  "cursor": {
-  "KR": 8,
-  "JP": 8,
-  "TW": 8
+  "KR": 0,
+  "JP": 0,
+  "TW": 0
  },
  "items": {
   "dymrsnOOCps": {
@@ -79142,6 +79141,75 @@
    "lf_country": "KR",
    "lf_basis": "foreign_title",
    "lf_query": "Taiwanese couple driving road trip Jeju South Korea vlog"
+  },
+  "lei10Jo0j_8": {
+   "id": "lei10Jo0j_8",
+   "title": "【海外の反応】日本人には当たり前のスーパーで外国人が大興奮！まさかこんなものにまで感動するとは…",
+   "channel": "KIMONO NESAN",
+   "channel_id": "UCC69h49dIjhxvoP2Yy3XQQQ",
+   "subs": null,
+   "views": 9808,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 846,
+   "published": "2026-12-19",
+   "first_seen": "2026-12-21",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "dZPL6BGlrqY": {
+   "id": "dZPL6BGlrqY",
+   "title": "パリ旅行だと思っていた子どもたち。空港で日本行きを知った英国一家の初来日【海外の反応】",
+   "channel": "ニッポンに夢中",
+   "channel_id": "UC7DIF3iVplXQXOgbr9dj32A",
+   "subs": null,
+   "views": 1013285,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 932,
+   "published": "2026-10-14",
+   "first_seen": "2026-12-21",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "mD2lPsRam0g": {
+   "id": "mD2lPsRam0g",
+   "title": "「西洋は失った...日本はどうか変わらないでほしい...」世界中を旅した夫婦が感じる日本に感動❗️❗️【海外の反応】【外国人インタビュー】🇯🇵🌎",
+   "channel": "グローバル・トークショー【外国人インタビュー】",
+   "channel_id": "UCMiyeRy5l6pwQHFQ8mZImYQ",
+   "subs": null,
+   "views": 904101,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1066,
+   "published": "2026-10-18",
+   "first_seen": "2026-12-21",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "oH2xWTBIPoY": {
+   "id": "oH2xWTBIPoY",
+   "title": "부모님과 함께한 삿포로 근교 온천여행ㅣ홋카이도 EP.1",
+   "channel": "처피 Chirpy",
+   "channel_id": "UCYjur_XsT5rXUg8evRY5QIA",
+   "subs": null,
+   "views": 11326,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1012,
+   "published": "2026-02-08",
+   "first_seen": "2026-12-21",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "일본 소도시 현지 체험 일상"
   }
- }
+ },
+ "collected_at": "2026-12-21T07:48:40Z"
 }
