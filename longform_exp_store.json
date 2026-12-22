@@ -1,11 +1,10 @@
 {
  "schema": 1,
  "updated": "2026-12-22",
- "collected_at": "2026-12-22T00:12:40Z",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -494061,6 +494060,92 @@
    "lf_country": "KR",
    "lf_basis": "foreign_title",
    "lf_query": "第一次去韓國 感動 vlog"
+  },
+  "Zeec1CuINYw": {
+   "id": "Zeec1CuINYw",
+   "title": "일본 오사카 여행 3박4일 여행코스 일정 완벽정리+(꿀팁 대방출) | 주유패스, 당일치기 교토",
+   "channel": "살란다",
+   "channel_id": "UC-H3iPQ3p3Ja03Nl89DVY-Q",
+   "subs": null,
+   "views": 532410,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 854,
+   "published": "2023-09-23",
+   "first_seen": "2026-12-22",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "오사카 교토 여행 브이로그"
+  },
+  "HDi66uv6Hzk": {
+   "id": "HDi66uv6Hzk",
+   "title": "오사카 교토 3박 4일 여행 브이로그｜4월 벚꽃 일본 여행｜오사카성｜아라시야마｜해유관",
+   "channel": "심희 simhee",
+   "channel_id": "UCwZ4wY749leOsd1E3V_DACg",
+   "subs": null,
+   "views": 84,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1131,
+   "published": "2026-12-15",
+   "first_seen": "2026-12-22",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "오사카 교토 여행 브이로그"
+  },
+  "_RJc6FzMKRw": {
+   "id": "_RJc6FzMKRw",
+   "title": "혼자 떠난 여름 교토🎐실패 없는 여행 코스 | 귀여운 거 옆에 또 귀여운 거.. (맛집, 카페, 쇼핑 추천)",
+   "channel": "유잉끄",
+   "channel_id": "UCR9r0Ueq8MqVnEAGn0-KaRQ",
+   "subs": null,
+   "views": 4807,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 904,
+   "published": "2026-07-15",
+   "first_seen": "2026-12-22",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "오사카 교토 여행 브이로그"
+  },
+  "33m3fOiukK0": {
+   "id": "33m3fOiukK0",
+   "title": "🇯🇵 일본여행 | 오사카 교토여행 | 맛집 도장깨고 다니기 | 피크민의 뿌리를 찾아서",
+   "channel": "유one",
+   "channel_id": "UCA_c2JIP8AJ_PVNSqbYQ0hw",
+   "subs": null,
+   "views": 452,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1121,
+   "published": "2026-10-04",
+   "first_seen": "2026-12-22",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "오사카 교토 여행 브이로그"
+  },
+  "WLwvVHyvr9w": {
+   "id": "WLwvVHyvr9w",
+   "title": "[대만여행ep2] 3박4일대만여행브이로그  단수이/홍마오청/타이베이101/행복당/후자오빙/대만과일/대만과자",
+   "channel": "유혜리미",
+   "channel_id": "UCDYePOEEqETgHf2-iPjs7pA",
+   "subs": null,
+   "views": 1249,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 979,
+   "published": "2019-09-19",
+   "first_seen": "2026-12-22",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "단수이 지우펀 대만 여행 브이로그"
   }
- }
+ },
+ "collected_at": "2026-12-22T07:56:03Z"
 }
