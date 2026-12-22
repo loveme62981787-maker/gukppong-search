@@ -1639,6 +1639,23 @@
    "title": "Japan Travel Day! Haneda Airport, Hotel Gracery Shinjuku & 7-Eleven Egg Sandwich | DAY1 JUNE25",
    "views": 7066
   },
+  "BHNUotovt5A": {
+   "attempted_at": "2026-12-22T11:38:58Z",
+   "channel": "ROCKYSHORE-English",
+   "channel_id": "UCo9j_FN_-cPG495kJEqsN6g",
+   "country": "한국",
+   "duration_sec": 559,
+   "error": null,
+   "fail_count": 0,
+   "first_seen": "2026-12-22",
+   "id": "BHNUotovt5A",
+   "length": "9:19",
+   "published": "2019-12-12",
+   "query": "Busan trip",
+   "status": "verified",
+   "title": "[ROCKYSHORE] Fishing trip - #05 Shore jigging for Yellowtail Amberjack in Busan, South Korea",
+   "views": 8228
+  },
   "BIs14mSBq-s": {
    "attempted_at": "2026-11-14T15:51:03Z",
    "channel": "Retirement Slow Travel, What’s Next?",
@@ -6397,6 +6414,23 @@
    "title": "Illegal Food Shop in Seoul, South Korea",
    "views": 452
   },
+  "dtE3tIk3iQA": {
+   "attempted_at": "2026-12-22T11:38:57Z",
+   "channel": "智將情侶 Cherry 李星熲 ♥ Kyle 王啟豪",
+   "channel_id": "UCqo3EyCVYdDSutP9qlxiXpg",
+   "country": "한국",
+   "duration_sec": 2195,
+   "error": null,
+   "fail_count": 0,
+   "first_seen": "2026-12-22",
+   "id": "dtE3tIk3iQA",
+   "length": "36:35",
+   "published": "2026-06-30",
+   "query": "Busan trip",
+   "status": "verified",
+   "title": "✧ 🇰🇷 韓國慶尚道 ✧ 男人．韓國 終極挑戰‼️ 老婆計劃行程🙆🏻‍♀️ 老公評分竟然係🙅🏻‍♂️  釜山、大邱、蒲項攻略✈️【 韓國Vlog EP1 】",
+   "views": 114908
+  },
   "dvDcBM-4Qz8": {
    "attempted_at": "2026-11-21T21:40:03Z",
    "channel": "AlwaysOnTheMo",
@@ -8789,6 +8823,23 @@
    "title": "🥶 WINTER in JEJU ISLAND - Travel VLOG - Hallasan - Delicious food - Trail hiking",
    "views": 34054
   },
+  "qodjB0zTWhI": {
+   "attempted_at": "2026-12-22T11:38:58Z",
+   "channel": "Seek Sustainable Japan | JJWalsh",
+   "channel_id": "UCbjRdeieOLGes008y_I9y5Q",
+   "country": "일본",
+   "duration_sec": 3941,
+   "error": null,
+   "fail_count": 0,
+   "first_seen": "2026-12-22",
+   "id": "qodjB0zTWhI",
+   "length": "65:41",
+   "published": "2026-12-22",
+   "query": "Kyoto trip",
+   "status": "verified",
+   "title": "Japanese Artisan Highlights Tour in Kyoto - insights from Felicity Tillack guide",
+   "views": 107
+  },
   "qpb-R2T7Y0A": {
    "attempted_at": "2026-11-25T14:24:19Z",
    "channel": "jenny",
@@ -9893,16 +9944,19 @@
    "views": 8
   },
   "ymEAXobAXKM": {
+   "attempted_at": "2026-12-22T11:38:57Z",
    "channel": "SI MONDE LIBOTERO",
    "channel_id": "UCcc4-DaGwD39cQs20IebyaA",
    "country": "한국",
    "duration_sec": 1812,
+   "error": null,
    "fail_count": 0,
    "first_seen": "2026-12-22",
    "id": "ymEAXobAXKM",
    "length": "30:12",
+   "published": "2026-12-21",
    "query": "Seoul street food",
-   "status": "pending",
+   "status": "verified",
    "title": "SOUTH KOREA 2026 🇰🇷 EP 6 - LET’S EAT AUTHENTIC KOREAN FOOD AT GWANGJANG MARKET!",
    "views": 48
   },
@@ -10198,7 +10252,7 @@
    "found": 25
   },
   "대만|Taiwan trip": {
-   "at": "2026-12-19T19:50:33Z",
+   "at": "2026-12-22T11:38:55Z",
    "found": 25
   },
   "대만|Taiwanese culture experience": {
@@ -10226,7 +10280,7 @@
    "found": 25
   },
   "일본|Kyoto trip": {
-   "at": "2026-12-19T23:03:06Z",
+   "at": "2026-12-22T11:38:53Z",
    "found": 25
   },
   "일본|Osaka food tour": {
@@ -10246,7 +10300,7 @@
    "found": 25
   },
   "한국|Busan trip": {
-   "at": "2026-12-19T23:03:03Z",
+   "at": "2026-12-22T11:38:50Z",
    "found": 25
   },
   "한국|Jeju island travel": {
@@ -10278,5 +10332,5 @@
    "found": 25
   }
  },
- "updated": "2026-12-22T02:09:45Z"
+ "updated": "2026-12-22T11:38:59Z"
 }
