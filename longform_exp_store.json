@@ -1,11 +1,10 @@
 {
  "schema": 1,
  "updated": "2026-12-24",
- "collected_at": "2026-12-23T15:47:43Z",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -496407,6 +496406,109 @@
    "lf_country": "KR",
    "lf_basis": "foreign_title",
    "lf_query": "韓国旅行 2026 vlog 明洞"
+  },
+  "E1W529X-Vpo": {
+   "id": "E1W529X-Vpo",
+   "title": "I Went to Korea's WORST Tourist Trap.",
+   "channel": "Jimmy Kim",
+   "channel_id": "UCOU2PEQuXiz4JsfEtW3frhA",
+   "subs": null,
+   "views": 124503,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 891,
+   "published": "2026-04-06",
+   "first_seen": "2026-12-24",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Korea local food experience"
+  },
+  "NL5Yo1Z2YjE": {
+   "id": "NL5Yo1Z2YjE",
+   "title": "MY FIRST TIME in South Korea 🇰🇷 Seoul is AMAZING!",
+   "channel": "JoeyP",
+   "channel_id": "UCX6BWS8NNZ9TKbLvF52MYYA",
+   "subs": null,
+   "views": 163722,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1433,
+   "published": "2025-09-10",
+   "first_seen": "2026-12-24",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "American visits Korea first time"
+  },
+  "X5xwlnuHNUk": {
+   "id": "X5xwlnuHNUk",
+   "title": "하루 1,000,000원 쓴 일본 당일치기 - 온천+맛집+쇼핑+관광을 하루에!",
+   "channel": "연국의 내일 Plan B Yeonguk",
+   "channel_id": "UCzhiEBaGQLmL4zC7xgG0eQw",
+   "subs": null,
+   "views": 223156,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2190,
+   "published": "2025-10-29",
+   "first_seen": "2026-12-24",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "HZnhyxkjZ6w": {
+   "id": "HZnhyxkjZ6w",
+   "title": "osaka vlog #1  오사카는 처음이라. . .",
+   "channel": "예람YERAMIU",
+   "channel_id": "UCeTeEyVgzo4WE4JphVrDYVA",
+   "subs": null,
+   "views": 83698,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1100,
+   "published": "2025-01-18",
+   "first_seen": "2026-12-24",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "오사카 교토 여행 브이로그"
+  },
+  "2FT0F_PqXDM": {
+   "id": "2FT0F_PqXDM",
+   "title": "대만 여행 브이로그 ep.2🍵TAIPEI . 스펀 풍등 • 지브리 감성 지우펀 • 이치란라멘 • 진천미식당 • 행복당 밀크티",
+   "channel": "뀨우",
+   "channel_id": "UCOHDZh9KGoFxmqq6tg-Cykg",
+   "subs": null,
+   "views": 24696,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1159,
+   "published": "2026-04-05",
+   "first_seen": "2026-12-24",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "단수이 지우펀 대만 여행 브이로그"
+  },
+  "bUI52VOp_Sc": {
+   "id": "bUI52VOp_Sc",
+   "title": "Foreigner Try Korean Snacks for the First Time | K-Snacks | Reaction Video",
+   "channel": "양스부부 Yang's Bubu",
+   "channel_id": "UCKEKNEzGV5M-44pjk8QqSAg",
+   "subs": null,
+   "views": 358,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 823,
+   "published": "2019-08-20",
+   "first_seen": "2026-12-24",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners love Taiwan reaction"
   }
- }
+ },
+ "collected_at": "2026-12-23T19:41:31Z"
 }
