@@ -17,12 +17,31 @@ function breakoutKeys(v, isHot = isBreakout) {
 // 같은 채널(channel_id)에서 사이트가 수집한 같은 형식(숏폼/롱폼) 영상의 조회수 중앙값 대비 배수.
 // 자기 자신은 빼고, 같은 영상 ID는 한 번만 세며, 유효한 조회수만 쓴다. 표본이 minN개 미만이면 null(표시 생략).
 // 채널 전체의 실제 중앙값이 아니라 '수집된 표본' 기준이다.
+const _poolChIdx = new WeakMap();
+function _channelList(pool, cid) {
+  if (!Array.isArray(pool) || !pool.length) return [];
+  let ent = _poolChIdx.get(pool);
+  if (!ent || ent.len !== pool.length) {
+    const byCh = new Map();
+    for (let i = 0; i < pool.length; i++) {
+      const x = pool[i];
+      if (!x || !x.channel_id) continue;
+      let arr = byCh.get(x.channel_id);
+      if (!arr) { arr = []; byCh.set(x.channel_id, arr); }
+      arr.push(x);
+    }
+    ent = {len: pool.length, byCh};
+    _poolChIdx.set(pool, ent);
+  }
+  return ent.byCh.get(cid) || [];
+}
+
 function channelMedianRatio(v, pool, minN = 4) {
   if (!v.channel_id || !v._form || v._form === 'unk' || !Number.isFinite(v.views)) return null;
   const seen = new Set();
   const views = [];
-  for (const x of pool) {
-    if (x.id === v.id || seen.has(x.id) || x.channel_id !== v.channel_id || x._form !== v._form) continue;
+  for (const x of _channelList(pool, v.channel_id)) {
+    if (x.id === v.id || seen.has(x.id) || x._form !== v._form) continue;
     seen.add(x.id);
     if (Number.isFinite(x.views) && x.views >= 0) views.push(x.views);
   }

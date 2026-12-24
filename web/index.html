@@ -301,7 +301,7 @@ textarea{width:100%;min-height:64px;resize:vertical;font-size:13px}
 <script src="bundles_mode_a.js" defer></script>
 <script src="longform_exp.js?v=lf1116" onerror="window.LONGFORM_EXP=[]"></script>
 <script src="nk_travel.js?v=nk1224" onerror="window.NK_TRAVEL=[]"></script>
-<script src="hot_shorts.js?v=hs1116" onerror="window.HOT_SHORTS={channels:[],videos:[],criteria:null,countries:{KR:'한국',JP:'일본',TW:'대만'}}"></script>
+<script src="hot_shorts.js?v=hs1116" defer onerror="window.HOT_SHORTS={channels:[],videos:[],criteria:null,countries:{KR:'한국',JP:'일본',TW:'대만'}}"></script>
 <script>
 // 일반 수집 영상 + 화제·체험·일본 주제·글로벌 영상. 겹치는 영상은 표시와 길이만 합친다
 const V = (window.VIDEOS || []).slice();
@@ -323,9 +323,9 @@ function normLen(x) {
 const SRC_NAMES = new Set(["discovery", "notion", "viral", "experience", "japan", "global", "global_jp", "topic_search", "reference", "benchmark", "alert", "taiwan_exp", "kr_regional", "longform_exp", "nk_travel", "cc_discovery"]);
 const addSrc = (o, s) => { if (!Array.isArray(o.sources)) o.sources = []; if (s && !o.sources.includes(s)) o.sources.push(s); };
 function absorb(x, mark, src) {   // 같은 영상이면 표시와 길이만 합치고(유효한 기존 길이를 null 로 덮지 않음), 새 영상이면 추가한다 (Map O(1) 조회로 초기 병합 300배 가속)
-  const o = _vById.get(x.id), n = normLen(x);
+  const o = typeof _vById !== "undefined" ? _vById.get(x.id) : V.find(y => y.id === x.id), n = normLen(x);
   if (o) { if (mark) Object.assign(o, mark); if (n.sec != null) { o.duration_sec = n.sec; o.length = n.text; } if (src === "cc_discovery" && x.published) { o.published = x.published; o.pub_actual = true; } else if (!o.published && x.published) o.published = x.published; addSrc(o, src); }   // 실제 업로드일(KST)은 화제 영상의 추정 날짜보다 우선
-  else { x.duration_sec = n.sec; x.length = n.text; if (src === "cc_discovery" && x.published) x.pub_actual = true; addSrc(x, src); V.push(x); if (x.id) _vById.set(x.id, x); }
+  else { x.duration_sec = n.sec; x.length = n.text; if (src === "cc_discovery" && x.published) x.pub_actual = true; addSrc(x, src); V.push(x); if (x.id && typeof _vById !== "undefined") _vById.set(x.id, x); }
 }
 (window.VIRAL || []).forEach(x => absorb(x, {viral: true, buzz: x.buzz, age_text: x.age_text}, "viral"));   // 화제 영상(오래된 영상 포함)
 (window.EXPERIENCE || []).forEach(x => absorb(x, {exp: true}, "experience"));                              // 체험 영상(야구장·한복·찜질방 ...)
@@ -361,7 +361,18 @@ const GENERAL_LONG_MIN_SEC = 780;
 for (let i = V.length - 1; i >= 0; i--) if (!V[i].nk_travel && V[i].duration_sec != null && V[i].duration_sec >= LONG_MIN_SEC && V[i].duration_sec < GENERAL_LONG_MIN_SEC) V.splice(i, 1);
 // 체험 종류는 수집기(experience_watch.py)의 TOPICS 기준으로, 기존 영상까지 제목·채널명으로 같이 판별한다
 const EXPT = window.EXP_TOPICS || {};
-V.forEach(v => { const t = (v.title + " " + v.channel).toLowerCase(); v._topics = Object.keys(EXPT).filter(n => EXPT[n].some(w => t.includes(w))); });
+const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const _EXPT_LIST = Object.entries(EXPT).filter(([, ws]) => ws && ws.length).map(([n, ws]) => [n, new RegExp(ws.map(_escRe).join("|"), "i")]);
+const _EXPT_ANY = _EXPT_LIST.length ? new RegExp(_EXPT_LIST.map(([, r]) => r.source).join("|"), "i") : null;
+V.forEach(v => {
+  const raw = (v.title || "") + " " + (v.channel || "");
+  v._tl = (v.title || "").toLowerCase();
+  v._hay = raw.toLowerCase();
+  if (!_EXPT_ANY || !_EXPT_ANY.test(raw)) { v._topics = []; return; }
+  const out = [];
+  for (let i = 0; i < _EXPT_LIST.length; i++) if (_EXPT_LIST[i][1].test(raw)) out.push(_EXPT_LIST[i][0]);
+  v._topics = out;
+});
 // 분류 기준: build_site.py 가 window.SETTINGS 를 주면 그 값을 쓰고, 없으면 discover.ini 기본값을 쓴다
 const S = Object.assign({subs_low:1000, subs_high:10000, high_views:3000, ratio_min:3, ratio_min_views:500}, window.SETTINGS || {});
 const fmt = n => n == null ? "?" : n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e3 ? (n/1e3).toFixed(1)+"K" : n;
@@ -390,9 +401,11 @@ const hangulRatio = s => { const t = s.replace(/[^\p{L}]/gu, ""); return t ? (t.
 // (한국 영상이 '일본 반응' 검색에 걸려 일본으로 표시되던 문제 해결) 둘 다 나오면 한일 비교·반응, 아무것도 없으면 검색한 나라를 쓴다.
 const KR_W = ["korea", "seoul", "busan", "jeju", "incheon", "hongdae", "k-pop", "kpop", "한국", "대한민국", "서울", "부산", "제주", "홍대", "한류", "한복", "韓国", "韓國", "bts", "방탄", "blackpink", "블랙핑크", "newjeans", "뉴진스", "aespa", "에스파", "stray kids", "riize"];
 const JP_W = ["japan", "tokyo", "osaka", "kyoto", "hokkaido", "fukuoka", "okinawa", "nippon", "일본", "도쿄", "오사카", "교토", "홋카이도", "후쿠오카", "오키나와", "日本", "東京", "大阪", "京都", "北海道", "福岡", "沖縄"];
+const _KR_W_RE = new RegExp(KR_W.map(_escRe).join("|"), "i"), _JP_W_RE = new RegExp(JP_W.map(_escRe).join("|"), "i");
 const hit = (t, ws) => ws.some(w => t.includes(w));
-V.forEach(v => { if (v.nk_travel) { v._subj = "북한"; return; } const t = v.title.toLowerCase(), kr = hit(t, KR_W), jp = hit(t, JP_W); v._subj = kr && jp ? "both" : kr ? "한국" : jp ? "일본" : v.country; });
+V.forEach(v => { if (v.nk_travel) { v._subj = "북한"; return; } const t = v.title || "", kr = _KR_W_RE.test(t), jp = _JP_W_RE.test(t); v._subj = kr && jp ? "both" : kr ? "한국" : jp ? "일본" : v.country; });
 const TRAVEL_W = ["travel", "trip", "vlog", "tour", "itinerary", "visit", "first time", "days in", "day trip", "vacation", "holiday", "guide", "backpack", "solo", "journey", "여행", "旅行"];
+const _TRAVEL_W_RE = new RegExp(TRAVEL_W.map(_escRe).join("|"), "i");
 const hasKana = s => /[぀-ヿ]/.test(s);
 // ---- 소재 검토 우선순위 등급 (S/A/B) ----
 // 이 등급은 '조회수·화제성으로 본 소재 검토 우선순위'이며 클릭률 예측이 아니다. 근거: docs/collab/2026-10-15-grade-criteria.md (Claude + Codex 합의)
@@ -427,8 +440,14 @@ const TV_CLIP_RE = /스푸파|스트리트 ?푸드 ?파이터|백종원|원나�
 const TW_TOPIC_RE = /night market|ningxia|raohe|\bmrt\b|high speed rail|\bhsr\b|7-?eleven|convenience store|cycling|bicycle|scooter|train|tainan|kaohsiung|taitung|hualien|taichung|alishan|sun moon lake|jiufen|shifen|kenting|hot spring|beitou|temple|safe|kindness|friendly|hospital|police|cost of living|living in taiwan|moving to taiwan|expat|culture shock|야시장|닝샤|라오허제|고속철|편의점|자전거|친절|감동|인정미|물가|타이난|가오슝|화롄|타이둥|타이중|아리산|온천|한달살기|親切|感動|夜市|コンビニ|子連れ|一人旅|移住/i;
 const GRADE_CUT = {S: 56, A: 46, B: 36};   // 점수 기준선 (조회수 편중 완화 + 위기·비교 가점 반영)
 const CUR = window.CURATION || {promote: [], demote: {}, exclude: []};
+const _PROM_SET = new Set(CUR.promote || []), _EXCL_SET = new Set(CUR.exclude || []);
+const _ISSUE_ANY = new RegExp(ISSUE_W.map(_escRe).join("|")), _HOOK_ANY = new RegExp(HOOK_W.map(_escRe).join("|"));
+const _TARGET_SET = new Set(["한국", "일본", "대만", "북한", "both"]);
+const _EXP_SRC_SET = new Set(["taiwan_exp", "global_topic", "global_topic_jp", "jp_topic", "global", "global_jp", "japan", "experience", "longform_exp", "kr_regional", "nk_travel"]);
 const nowMs = Date.now();
-const issueCount = t => { const m = ISSUE_W.filter(w => t.includes(w)); return m.filter(w => !m.some(o => o !== w && o.includes(w))).length; };   // '세계 최초'가 걸리면 '최초'는 세지 않는다
+const _isoAgo = d => new Date(nowMs - d * 86400000).toISOString().slice(0, 10);
+const _D14 = _isoAgo(14), _D30 = _isoAgo(30), _D90 = _isoAgo(90);
+const issueCount = t => { if (!_ISSUE_ANY.test(t)) return 0; const m = ISSUE_W.filter(w => t.includes(w)); return m.filter(w => !m.some(o => o !== w && o.includes(w))).length; };   // '세계 최초'가 걸리면 '최초'는 세지 않는다
 function momentum(v) {   // 조회수 증가 속도(하루 증가율). 유효 관측이 2개 이상일 때만 계산, 그 외 null
   if (!Array.isArray(v.views_history)) return null;
   const h = v.views_history.filter(x => Array.isArray(x) && x.length === 2 && typeof x[0] === "string" && !isNaN(Date.parse(x[0])) && typeof x[1] === "number" && isFinite(x[1]) && x[1] >= 0)
@@ -437,16 +456,14 @@ function momentum(v) {   // 조회수 증가 속도(하루 증가율). 유효 �
   const a = h[0], b = h[h.length - 1], hours = (Date.parse(b[0]) - Date.parse(a[0])) / 3600000;
   return hours >= 6 ? ((b[1] - a[1]) / hours * 24) / Math.max(a[1], 1) : null;
 }
-function scoreAll() {   // 모든 분류(_gc, _topics, _jt ...)가 끝난 뒤에 호출한다
-V.forEach(v => {
-  const t = v.title.toLowerCase(), views = v.views || 0, why = [];
+function scoreOne(v, buildWhy) {
+  const t = v._tl || (v._tl = (v.title || "").toLowerCase()), views = v.views || 0, why = buildWhy ? [] : null;
   // 1) 관문
-  const target = ["한국", "일본", "대만", "북한", "both"].includes(v._subj);
+  const target = _TARGET_SET.has(v._subj);
   const ic = issueCount(t);
-  const EXP_SRCS = ["taiwan_exp", "global_topic", "global_topic_jp", "jp_topic", "global", "global_jp", "japan", "experience", "longform_exp", "kr_regional", "nk_travel"];
-  const hasExpSrc = EXP_SRCS.includes(v.section) || (Array.isArray(v.sources) && v.sources.some(src => EXP_SRCS.includes(src)));
-  const exp = FOREIGN_RE.test(v.title) || v._kind === "foreign" || hasExpSrc;
-  const offTopic = OTHER_RE.test(v.title) && !["한국", "일본", "대만", "북한", "both"].includes(v._subj);   // 대상국(한·일·대만·북한)과 무관한 제3국 단독 영상만 제외
+  const hasExpSrc = _EXP_SRC_SET.has(v.section) || (Array.isArray(v.sources) && v.sources.some(src => _EXP_SRC_SET.has(src)));
+  const exp = v._kind === "foreign" || hasExpSrc || FOREIGN_RE.test(v.title);
+  const offTopic = !target && OTHER_RE.test(v.title);   // 대상국(한·일·대만·북한)과 무관한 제3국 단독 영상만 제외
   const topicOK = target && !offTopic && !REVERSE_RE.test(v.title) && !FAN_RE.test(v.title) && (exp || ic >= 1);
   // 롱폼 확인: 길이가 확인된 181초 이상만 등급을 준다 (쇼츠는 제외, 길이를 모르는 영상은 '길이 확인 필요'로 따로 둔다)
   v._pendingLen = topicOK && v.duration_sec == null;
@@ -455,59 +472,100 @@ V.forEach(v => {
   v._pending = false;
   // 2) 점수 (조회수 편중 완화 + 위기·도움·자국비교 최우선 + 단순 먹방·2차 반응 편집 감점)
   let s = 0;
-  s += Math.max(0, Math.min(24, (Math.log10(Math.max(views, 1)) - 3) / 4 * 24)); why.push("조회수 " + fmt(views));
-  if (v.subs != null && views >= 10000) { const r = views / Math.max(v.subs, 1000); s += Math.min(r / 15, 1) * 10; if (r >= 3) why.push("구독자 대비 " + r.toFixed(1) + "배" + (v.subs < 1000 ? " (구독자 1천 미만은 1천으로 보정)" : "")); }   // 구독자 결측은 1로 대체하지 않고, 극소 분모는 1천으로 보정
-  if (ic) { s += ic >= 2 ? 12 : 8; why.push("사건 단어 " + ic); }
-  const hw = HOOK_W.filter(w => t.includes(w)).length; if (hw) { s += hw >= 3 ? 12 : hw === 2 ? 9 : 6; why.push("후킹어 " + hw); }
+  s += Math.max(0, Math.min(24, (Math.log10(Math.max(views, 1)) - 3) / 4 * 24)); if (why) why.push("조회수 " + fmt(views));
+  if (v.subs != null && views >= 10000) { const r = views / Math.max(v.subs, 1000); s += Math.min(r / 15, 1) * 10; if (why && r >= 3) why.push("구독자 대비 " + r.toFixed(1) + "배" + (v.subs < 1000 ? " (구독자 1천 미만은 1천으로 보정)" : "")); }
+  if (ic) { s += ic >= 2 ? 12 : 8; if (why) why.push("사건 단어 " + ic); }
+  let hw = 0; if (_HOOK_ANY.test(t)) { for (let _hi = 0; _hi < HOOK_W.length; _hi++) if (t.includes(HOOK_W[_hi])) hw++; }
+  if (hw) { s += hw >= 3 ? 12 : hw === 2 ? 9 : 6; if (why) why.push("후킹어 " + hw); }
   v._hook = hw + ic;   // S 조건: 후킹어·사건 단어·위기/비교 신호 중 하나 이상 있어야 한다
-  const days = v.published ? (nowMs - new Date(v.published).getTime()) / 86400000 : 999;
-  if (days <= 14) { s += 8; why.push("최근 2주"); } else if (days <= 30) { s += 6; why.push("최근 한 달"); } else if (days <= 90) s += 3;
-  if (exp) { s += 10; why.push("외국인 체험·반응"); }
-  if (v._gc.length || (v._jgc && v._jgc.length) || v._topics.length || v._jt.length || (v._subj === "대만" && TW_TOPIC_RE.test(v.title))) { s += 10; why.push("분류된 주제"); }
-  const mo = momentum(v); if (mo != null && mo > 0) { s += Math.min(mo / 0.05, 1) * 5; why.push("조회수 일 +" + (mo * 100).toFixed(1) + "%"); }   // 증가 가점은 0~5 (감소해도 감점하지 않음)
+  const pub = v.published ? String(v.published).slice(0, 10) : "";
+  if (pub && pub.length === 10) { if (pub >= _D14) { s += 8; if (why) why.push("최근 2주"); } else if (pub >= _D30) { s += 6; if (why) why.push("최근 한 달"); } else if (pub >= _D90) s += 3; }
+  if (exp) { s += 10; if (why) why.push("외국인 체험·반응"); }
+  if (v._gc.length || (v._jgc && v._jgc.length) || v._topics.length || v._jt.length || (v._subj === "대만" && TW_TOPIC_RE.test(v.title))) { s += 10; if (why) why.push("분류된 주제"); }
+  const mo = v.views_history ? momentum(v) : null; if (mo != null && mo > 0) { s += Math.min(mo / 0.05, 1) * 5; if (why) why.push("조회수 일 +" + (mo * 100).toFixed(1) + "%"); }
   const isFood = FOOD_ONLY_TITLE_RE.test(v.title);
   const hasCrisis = CRISIS_TITLE_RE.test(v.title);
-  const hasCompare = COMPARE_TITLE_RE.test(v.title) || (!isFood && PRICE_NUM_RE.test(v.title));
-  if (hasCrisis) { s += 14; v._hook += 1; why.push("위기·도움·약자 대비 +14"); }
-  if (hasCompare) { s += 11; v._hook += 1; why.push("자국 비교·숫자 충격 +11"); }
-  if (isFood && !hasCrisis && !COMPARE_TITLE_RE.test(v.title)) { s -= 14; why.push("단순 먹방·야시장 -14"); }
-  if (REACTION_COMP_RE.test(v.title)) { s -= 18; why.push("2차 반응 편집 채널 -18"); }
-  if (TV_CLIP_RE.test(v.title)) { s -= 30; v._gate = false; why.push("TV 방송 클립 제외 -30"); }
-  if (BLACKLIST_CH_RE.test(v.channel || "")) { s = 0; v._gate = false; why.push("저작권 블랙리스트 채널 제외"); }
+  const cmpTitle = COMPARE_TITLE_RE.test(v.title);
+  const hasCompare = cmpTitle || (!isFood && PRICE_NUM_RE.test(v.title));
+  if (hasCrisis) { s += 14; v._hook += 1; if (why) why.push("위기·도움·약자 대비 +14"); }
+  if (hasCompare) { s += 11; v._hook += 1; if (why) why.push("자국 비교·숫자 충격 +11"); }
+  if (isFood && !hasCrisis && !cmpTitle) { s -= 14; if (why) why.push("단순 먹방·야시장 -14"); }
+  if (REACTION_COMP_RE.test(v.title)) { s -= 18; if (why) why.push("2차 반응 편집 채널 -18"); }
+  if (TV_CLIP_RE.test(v.title)) { s -= 30; v._gate = false; if (why) why.push("TV 방송 클립 제외 -30"); }
+  if (BLACKLIST_CH_RE.test(v.channel || "")) { s = 0; v._gate = false; if (why) why.push("저작권 블랙리스트 채널 제외"); }
   v._score = Math.max(0, Math.min(100, Math.round(s)));
   // 3) 등급 (관문을 통과한 영상만) + 상한 + 수동 검수
   let g = v._gate ? (v._score >= GRADE_CUT.S ? "S" : v._score >= GRADE_CUT.A ? "A" : v._score >= GRADE_CUT.B ? "B" : "C") : (v._score >= GRADE_CUT.A ? "A" : v._score >= GRADE_CUT.B ? "B" : "C");
-  if (!v._gate) why.push(v._pendingLen ? "길이 확인 필요 (수집기가 길이를 채우면 등급 판정)" : topicOK && v.duration_sec < LONG_MIN_SEC ? "숏폼(" + (LONG_MIN_SEC - 1) + "초 이하)이라 등급 제외" : "관문 미통과(대상국·외국인 체험/사건·역방향 여부)");
-  const official = INST_IDS.has(v.channel_id) || PROMO_RE.test(v.title);   // 기관·방송 상한은 공통 검토로 확인한 채널 ID 기준 (이름 부분 일치는 오분류가 많아 쓰지 않는다). 개인 분류 보정과 무관
-  if (CUR.promote.includes(v.id) && v._gate && !official) { g = "S"; why.push("수동 검수: S 승격"); }
-  if (g === "S" && !v._hook && !CUR.promote.includes(v.id)) { g = "A"; why.push("S는 후킹어·사건 단어가 필요해 A"); }
-  if (official && g === "S") { g = "A"; why.push("공식 기관·홍보 영상은 최대 A"); }
-  if (v.id in CUR.demote) { if (g === "S") g = "A"; why.push("수동 검수: 최대 A" + (CUR.demote[v.id] === "pending" ? " (사건·성과 확인 대기)" : "")); if (CUR.demote[v.id] === "pending") v._pending = true; }
-  if (CUR.exclude.includes(v.id)) { g = ""; why.push("수동 검수: 등급 제외"); }
-  v._grade = g; v._why = why.join(" · ");
-});
+  if (why && !v._gate) why.push(v._pendingLen ? "길이 확인 필요 (수집기가 길이를 채우면 등급 판정)" : topicOK && v.duration_sec < LONG_MIN_SEC ? "숏폼(" + (LONG_MIN_SEC - 1) + "초 이하)이라 등급 제외" : "관문 미통과(대상국·외국인 체험/사건·역방향 여부)");
+  const official = INST_IDS.has(v.channel_id) || PROMO_RE.test(v.title);
+  const isProm = _PROM_SET.has(v.id);
+  if (isProm && v._gate && !official) { g = "S"; if (why) why.push("수동 검수: S 승격"); }
+  if (g === "S" && !v._hook && !isProm) { g = "A"; if (why) why.push("S는 후킹어·사건 단어가 필요해 A"); }
+  if (official && g === "S") { g = "A"; if (why) why.push("공식 기관·홍보 영상은 최대 A"); }
+  if (v.id in CUR.demote) { if (g === "S") g = "A"; if (why) why.push("수동 검수: 최대 A" + (CUR.demote[v.id] === "pending" ? " (사건·성과 확인 대기)" : "")); if (CUR.demote[v.id] === "pending") v._pending = true; }
+  if (_EXCL_SET.has(v.id)) { g = ""; if (why) why.push("수동 검수: 등급 제외"); }
+  v._grade = g; if (why) v._why = why.join(" · ");
+}
+function scoreAll() {   // 모든 분류(_gc, _topics, _jt ...)가 끝난 뒤에 호출한다
+  for (let _vi = 0; _vi < V.length; _vi++) scoreOne(V[_vi], false);
 }
 // 일본 '터지는 주제' 4가지 (japan_topics_watch.py 의 TOPICS 기준을 그대로 읽어, 기존 영상까지 제목으로 같이 분류). 일본이 주제인 영상만 해당
 const JPT = Object.fromEntries(Object.entries(window.JP_TOPICS || {}).map(([n, t]) => [n, new RegExp(t.rule, "i")]));
 V.forEach(v => { v._jt = v._subj === "일본" ? Object.keys(JPT).filter(n => JPT[n].test(v.title)) : []; });
-// 글로벌 콘텐츠 12개 갈래·140꼭지 (global_topics_watch.py 의 GROUPS 기준을 그대로 읽어, 기존 영상까지 제목으로 같이 분류). 한국이 주제인 영상만 해당
-const GT = (window.GLOBAL_TOPICS || []).map(g => ({cat: g.cat, note: g.note, items: g.items.map(i => ({name: i.name, re: new RegExp(i.rule, "i")}))}));
+// 글로벌 콘텐츠 12개 갈래·140꼭지 (한국·일본): 초기 로딩 속도를 위해 수집기가 붙인 갈래(g_*/jg_*)를 즉시 반영하고, 4.6만 건 전체 제목 정규식 보강은 첫 화면 렌더 직후 비동기 청크로 진행해 화면 멈춤을 없앤다
+const _compileGroups = arr => (arr || []).map(g => ({cat: g.cat, note: g.note, items: g.items.map(i => ({name: i.name, re: new RegExp(i.rule, "i")}))}));
+const GT = _compileGroups(window.GLOBAL_TOPICS);
+const GTJ = _compileGroups(window.GLOBAL_TOPICS_JP);
 const GT_EX = window.GLOBAL_EXCLUDE ? new RegExp(window.GLOBAL_EXCLUDE, "i") : null;   // 영어 강의·회화 교재형 영상은 제외
-V.forEach(v => {
-  // 수집기가 검색 결과 순위로 붙인 꼭지(g_items/g_cats)와, 제목 규칙으로 판별한 꼭지를 합친다
-  v._gc = [...(v.g_cats || [])]; v._gi = [...(v.g_items || [])];
-  if (v._subj !== "한국") { v._gc = []; v._gi = []; return; }
-  if (GT_EX && GT_EX.test(v.title)) { v._gc = []; v._gi = []; return; }
-  GT.forEach(g => g.items.forEach(i => { if (i.re.test(v.title)) { if (!v._gi.includes(i.name)) v._gi.push(i.name); if (!v._gc.includes(g.cat)) v._gc.push(g.cat); } }));
-});
-// 글로벌 콘텐츠 일본 버전: 한국 버전과 같은 12갈래·140꼭지를 일본 상황으로 옮긴 것 (global_topics_jp_groups.py). 일본이 주제인 영상만 해당
-const GTJ = (window.GLOBAL_TOPICS_JP || []).map(g => ({cat: g.cat, note: g.note, items: g.items.map(i => ({name: i.name, re: new RegExp(i.rule, "i")}))}));
-V.forEach(v => {
-  v._jgc = [...(v.jg_cats || [])]; v._jgi = [...(v.jg_items || [])];   // 일본 수집기가 붙인 꼭지(jg_*)와 제목 규칙으로 판별한 꼭지를 합친다. 한국 버전(g_*)과 섞이지 않는다
-  if (v._subj !== "일본") { v._jgc = []; v._jgi = []; return; }
-  if (GT_EX && GT_EX.test(v.title)) { v._jgc = []; v._jgi = []; return; }
-  GTJ.forEach(g => g.items.forEach(i => { if (i.re.test(v.title)) { if (!v._jgi.includes(i.name)) v._jgi.push(i.name); if (!v._jgc.includes(g.cat)) v._jgc.push(g.cat); } }));
-});
+for (let _i = 0; _i < V.length; _i++) {
+  const v = V[_i];
+  const ex = GT_EX && GT_EX.test(v.title || "");
+  v._gc = (v._subj === "한국" && !ex && v.g_cats) ? v.g_cats.slice() : [];
+  v._gi = (v._subj === "한국" && !ex && v.g_items) ? v.g_items.slice() : [];
+  v._jgc = (v._subj === "일본" && !ex && v.jg_cats) ? v.jg_cats.slice() : [];
+  v._jgi = (v._subj === "일본" && !ex && v.jg_items) ? v.jg_items.slice() : [];
+}
+let _gtHydrateIdx = 0, _gtHydrated = false;
+function _hydrateTopicOne(v) {
+  const isKr = v._subj === "한국", isJp = v._subj === "일본";
+  if (!isKr && !isJp) return;
+  const title = v.title || "";
+  if (GT_EX && GT_EX.test(title)) return;
+  const groups = isKr ? GT : GTJ, gc = isKr ? v._gc : v._jgc, gi = isKr ? v._gi : v._jgi;
+  const prevLen = gc.length;
+  for (let j = 0; j < groups.length; j++) {
+    const g = groups[j], items = g.items;
+    for (let k = 0; k < items.length; k++) {
+      if (items[k].re.test(title)) {
+        if (!gi.includes(items[k].name)) gi.push(items[k].name);
+        if (!gc.includes(g.cat)) gc.push(g.cat);
+      }
+    }
+  }
+  if (!prevLen && gc.length) scoreOne(v, false);
+}
+function _refreshTopicChips() {
+  if (typeof _countArrField !== "function" || typeof document === "undefined") return;
+  const gcC = _countArrField("_gc"), giC = _countArrField("_gi"), jgcC = _countArrField("_jgc"), jgiC = _countArrField("_jgi");
+  const upd = (sel, map) => document.querySelectorAll(sel).forEach(b => { const s = b.querySelector("small"); if (s && b.dataset.k) s.textContent = map[b.dataset.k] || 0; });
+  upd("#gts .chip", gcC); upd("#gitems .chip", giC); upd("#jgts .chip", jgcC); upd("#jgitems .chip", jgiC);
+}
+function ensureGlobalTopicsHydrated() {
+  if (_gtHydrated) return;
+  while (_gtHydrateIdx < V.length) _hydrateTopicOne(V[_gtHydrateIdx++]);
+  _gtHydrated = true;
+  _refreshTopicChips();
+}
+function _scheduleTopicHydration() {
+  if (_gtHydrated || typeof setTimeout === "undefined") return;
+  const step = () => {
+    const end = Math.min(V.length, _gtHydrateIdx + 1500);
+    while (_gtHydrateIdx < end) _hydrateTopicOne(V[_gtHydrateIdx++]);
+    if (_gtHydrateIdx < V.length) setTimeout(step, 16);
+    else { _gtHydrated = true; _refreshTopicChips(); }
+  };
+  setTimeout(step, 80);
+}
 // Codex 세션의 전체 영상 재분류(제목 기준 체험 후보/관련 자료)를 같은 영상 ID 로 덧붙인다. 후보 검색에서 이미 상태가 붙은 영상은 그대로 둔다
 const EXA = window.EXPERIENCE_ASSIGNMENTS || {};
 V.forEach(v => { const a = Object.prototype.hasOwnProperty.call(EXA, v.id) ? EXA[v.id] : null;
@@ -629,11 +687,13 @@ const kindOf = v => {
 };
 // 여행 분류는 외국인 원본(kind=foreign)일 때만 참이다. 미확인은 제외
 function computeKinds() {
-  V.forEach(v => { const r = kindOf(v); v._kind = r[0]; v._kindWhy = r[1]; });
-  V.forEach(v => {
-    v._jpTrip = v._subj === "일본" && v._kind === "foreign" && !hasKana(v.title + v.channel) && hit(v.title.toLowerCase(), TRAVEL_W);
-    v._krTrip = v._subj === "한국" && v._kind === "foreign" && hit(v.title.toLowerCase(), TRAVEL_W) && KR_PLACE_RE.test(v.title) && !ABROAD_CITY_RE.test(v.title);
-  });
+  for (let i = 0; i < V.length; i++) {
+    const v = V[i], r = kindOf(v);
+    v._kind = r[0]; v._kindWhy = r[1];
+    const t = v.title || "";
+    v._jpTrip = v._subj === "일본" && v._kind === "foreign" && !hasKana(t + (v.channel || "")) && _TRAVEL_W_RE.test(t);
+    v._krTrip = v._subj === "한국" && v._kind === "foreign" && _TRAVEL_W_RE.test(t) && KR_PLACE_RE.test(t) && !ABROAD_CITY_RE.test(t);
+  }
   computeLists();
 }
 // 사용자가 정한 5개 목록 (근거: docs/collab/2026-10-17-five-lists.md, Claude + Codex 토론). 한 영상이 여러 목록에 속할 수 있고, 어디에도 속하지 못한 영상은 '분류 보류'에 둔다.
@@ -798,7 +858,7 @@ const hasList = k => listSel.has(k);
 const inList = v => !listSel.size || [...listSel].some(k => k === "hold" ? v._hold : v._lists.includes(k));
 const listCount = k => k === "all" ? V.length : V.filter(v => k === "hold" ? v._hold : v._lists.includes(k)).length;
 const listsEl = document.getElementById("lists");
-LISTS.forEach(([k, l]) => { const b = document.createElement("button"); b.className = "chip"; b.dataset.k = k; b.append(l); const s = document.createElement("small"); s.textContent = listCount(k); b.append(s);
+LISTS.forEach(([k, l]) => { const b = document.createElement("button"); b.className = "chip"; b.dataset.k = k; b.append(l); const s = document.createElement("small"); s.textContent = "0"; b.append(s);
   b.onclick = () => { if (!document.getElementById("hsview").hidden) setModeAll(false); if (k === "all") listSel.clear(); else if (listSel.has(k)) listSel.delete(k); else listSel.add(k); ls.set("lists", [...listSel]); render(); }; listsEl.append(b);
   // 그룹 구분선: 전체 | 노션 | 체험 | 국뽕채널 | 레퍼런스·벤치마킹 | 텔레그램 | 분류 보류 (다른 스크립트가 칩을 같은 그룹 안에 끼워 넣어도 구분선은 그룹 끝에 남는다)
   if (["all", "notion", "nkexp", "twguk", "bm", "alert_jp"].includes(k)) { const s = document.createElement("span"); s.className = "lsep"; s.textContent = "|"; s.setAttribute("aria-hidden", "true"); listsEl.append(s); } });
@@ -1081,6 +1141,7 @@ function render(opts) {
   const dc = document.querySelector('#mine [data-k="done"] small'); if (dc) dc.textContent = done.size;
   const sh = viewSel.has("hidden"), sd = viewSel.has("done");
   const krOn = giSel.size > 0 || gcSel.size > 0, jpOn = jgiSel.size > 0 || jgcSel.size > 0;
+  if ((krOn || jpOn) && !_gtHydrated) ensureGlobalTopicsHydrated();
   // 길이 필터(단일 선택): 기본은 숏폼만 제외(길이 미확인은 유지). 내 작업 필터(저장·메모·사용 완료·숨김)를 고르면 기본 제한을 풀어 내가 저장한 숏폼이 사라지지 않게 한다. 직접 고른 값이 우선
   const lm = document.getElementById("lenmode").value;
   const mineSel = ["fav", "memo", "done", "hidden"].some(k => viewSel.has(k));
@@ -1106,17 +1167,17 @@ function render(opts) {
     && (!trvSel.size || (trvSel.has("kr") && v._krTrip) || (trvSel.has("jp") && v._jpTrip))
     && licPass(v.id, viewSel)   // 라이선스 탭: 같은 영상 ID 의 상태로 걸러서 목록·나라·주제·길이 필터와 함께 쓴다
     && (!viewSel.has("viral") || v.viral) && (!viewSel.has("fav") || favs.has(v.id)) && (!viewSel.has("memo") || memos[v.id]) && (!viewSel.has("new") || isNew(v))
-    && (!q || (v.title + " " + v.channel + " " + (memos[v.id] || "")).toLowerCase().includes(q));
+    && (!q || (v._hay || ((v.title || "") + " " + (v.channel || "")).toLowerCase()).includes(q) || (memos[v.id] && memos[v.id].toLowerCase().includes(q)));
   const a0 = V.filter(pass), a = a0.filter(lenOK);   // a0: 길이 말고 다른 조건을 모두 통과한 영상 (길이 때문에 빠진 수를 세기 위해 따로 둔다)
   const lenExcluded = eff === "default" ? a0.length - a.length : 0;
   const val = v => sort === "score" ? (v._score ?? 0) : sort === "myscore" ? (v._sc && !v._sc.held ? scTot(v._sc) : -1) : sort === "views" ? v.views : sort === "ratio" ? ratio(v) : sort === "subs" ? (v.subs ?? -1) : sort === "length" ? (v.duration_sec ?? -1)
-    : sort === "pub" ? v.published : v.first_seen + v.published;
+    : sort === "pub" ? (v.published || "") : ((v.first_seen || "") + (v.published || ""));
   const dir = document.getElementById("dir").value === "asc" ? -1 : 1;
   // C 등급(보류 아님)은 정렬 기준과 방향에 상관없이 항상 맨 아래. 미채점·보류는 C보다 앞에 온다. 값을 모르는 영상(길이·구독자 미확인)은 방향과 상관없이 해당 그룹 안에서 맨 뒤. C 여부가 같을 때는 기존의 unknown·val 정렬을 그대로 유지한다
   const cTier = v => Boolean(v._sc && !v._sc.held && scGrade(v._sc) === "C") ? 1 : 0;
   const tier = v => sort === "myscore" ? (!v._sc || v._sc.held ? 1 : 0)
     : ((sort === "length" && v.duration_sec == null) || ((sort === "subs" || sort === "ratio") && v.subs == null)) ? 1 : 0;
-  a.sort((x, y) => { const cx = cTier(x), cy = cTier(y); if (cx !== cy) return cx - cy; const tx = tier(x), ty = tier(y); if (tx !== ty) return tx - ty; const p = val(x), q2 = val(y); return dir * (typeof p === "string" ? q2.localeCompare(p) : q2 - p); });
+  a.sort((x, y) => { const cx = cTier(x), cy = cTier(y); if (cx !== cy) return cx - cy; const tx = tier(x), ty = tier(y); if (tx !== ty) return tx - ty; const p = val(x), q2 = val(y); return dir * (typeof p === "string" ? (p === q2 ? 0 : q2 > p ? 1 : -1) : q2 - p); });
   updateUI(a.length, {lenExcluded, lm});
   ls.set("kindSeg", [...kindSel]);   // 출처 선택을 기억한다
   const g = document.getElementById("grid"); g.innerHTML = "";
@@ -1132,6 +1193,7 @@ function render(opts) {
     g.append(box);
   }
   const mkCard = v => {
+    if (v._why == null) scoreOne(v, true);
     const c = document.createElement("div"); c.className = "card kd-" + v._kind + (done.has(v.id) ? " done" : "");
     c.innerHTML = (isNew(v) ? '<span class="new">NEW</span>' : "") +
       `<button class="fav ${favs.has(v.id) ? "on" : ""}" title="저장">${favs.has(v.id) ? "★" : "☆"}</button>` +
@@ -1695,7 +1757,8 @@ function setModeAll(m) {
   if (mode === "v" && typeof render === "function" && V.length) render({keep: true});
 }
 document.getElementById("mv").onclick = () => setModeAll(false); document.getElementById("mc").onclick = () => setModeAll(true); document.getElementById("ms").onclick = () => setModeAll("s"); document.getElementById("mct").onclick = () => setModeAll("ct"); document.getElementById("mnw").onclick = () => setModeAll("nw"); document.getElementById("mth").onclick = () => setModeAll("th");
-["q", "sort", "dir", "lenmode"].forEach(i => document.getElementById(i).addEventListener("input", render));
+["sort", "dir", "lenmode"].forEach(i => document.getElementById(i).addEventListener("input", render));
+{ let _qt = null; document.getElementById("q").addEventListener("input", () => { clearTimeout(_qt); _qt = setTimeout(render, 120); }); }
 document.getElementById("exp").onclick = () => {
   const blob = new Blob([JSON.stringify({favs: [...favs], done: [...done], hidden: [...hidden], memos, kindCh, kindVid}, null, 1)], {type: "application/json"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "gukppong-backup.json"; a.click();
@@ -1814,9 +1877,9 @@ function showEstimate(out, r, vk) {
   box.append(ce("p", "sc-mute", "근거: 강한 반응어 문장 " + r.detail.strongN + "개 · 중간 반응어 " + r.detail.midN + "개 · 반전 표현 " + r.detail.twistN + "개 · 부정어 문장 " + r.detail.negN + "개. 소재 희소성은 갈래 다양성과 덜 알려진 지역 이름으로 거칠게 추정했어요."));
   out.append(box);
 }
-render(); ls.set("lastVisit", new Date().toISOString().slice(0, 10));
+render(); ls.set("lastVisit", new Date().toISOString().slice(0, 10)); _scheduleTopicHydration();
 </script>
-<script src="hot_shorts_view.js?v=hs1116"></script>
+<script src="hot_shorts_view.js?v=hs1116" defer></script>
 </body>
 </html>
 
