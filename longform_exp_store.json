@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -496593,7 +496593,109 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "대만 현지 체험 일상 한달살기"
+  },
+  "qHiFMsyR2_E": {
+   "id": "qHiFMsyR2_E",
+   "title": "4K SEOUL WALK, Insadong famous street in Seoul for foreigners Walk Director-2022 Korea Trip Vlog",
+   "channel": "FoodieThai",
+   "channel_id": "UCTtqhSv-1Bz8TBJF-E312Pw",
+   "subs": null,
+   "views": 962,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1166,
+   "published": "2022-01-01",
+   "first_seen": "2026-12-25",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigner first time Korea travel vlog"
+  },
+  "-MHK8Ppxfh0": {
+   "id": "-MHK8Ppxfh0",
+   "title": "\"명동에 1,427만 명이 몰려 왔다?!\" 한국 크리스마스를 구경하러 온 북미 외국인 여행자들, 명동 백화점 앞에서 발이 묶여 카메라만 드는 이유",
+   "channel": "글로벌한류",
+   "channel_id": "UCNO-pHf-2dHjURVhFNVutYA",
+   "subs": null,
+   "views": 5879,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1216,
+   "published": "2026-12-22",
+   "first_seen": "2026-12-25",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners Korea trip experience"
+  },
+  "ABezl1MHme4": {
+   "id": "ABezl1MHme4",
+   "title": "【海外の反応】「フランスの店とは次元が違う…」初来日のフランス人女性が東京の高級おまかせ寿司で絶句！物価も空港対応も別世界で帰国後「夢のよう」と大感動",
+   "channel": "日本に感動した日",
+   "channel_id": "UCpBmu7WhBuNpiA484G3deFg",
+   "subs": null,
+   "views": 2130,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 2764,
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 初めて 感動"
+  },
+  "rQXA2hh2YWw": {
+   "id": "rQXA2hh2YWw",
+   "title": "【海外の反応】「もう涙が出てきそう…」ブラジルから初めて日本を訪れた女性が到着数日で言葉を失った瞬間",
+   "channel": "日本に感動した日",
+   "channel_id": "UCpBmu7WhBuNpiA484G3deFg",
+   "subs": null,
+   "views": 15752,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 3410,
+   "published": "2026-12-23",
+   "first_seen": "2026-12-25",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 初めて 感動"
+  },
+  "5RZW5awE0qM": {
+   "id": "5RZW5awE0qM",
+   "title": "【総集編】外国人が感動した日本のものシリーズ７【海外の反応】【ゆっくり解説】",
+   "channel": "前向きJAPAN【海外の反応】",
+   "channel_id": "UC77DzWi4JYHSbEC5_BBjyoQ",
+   "subs": null,
+   "views": 6745,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 3895,
+   "published": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 初めて 感動"
+  },
+  "Ac-KaZzMc2s": {
+   "id": "Ac-KaZzMc2s",
+   "title": "🇹🇼 XIMENDING VLOG - First Time to eat Taiwanese Food, Night Market, Rainbow Six, Red House",
+   "channel": "Daphne Barcelona",
+   "channel_id": "UC0cUAnNawZugng09x6SVDKw",
+   "subs": null,
+   "views": 23468,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1428,
+   "published": "2025-12-13",
+   "first_seen": "2026-12-25",
+   "lf_country": "TW",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Taiwan night market experience"
   }
  },
- "collected_at": "2026-12-24T07:49:55Z"
+ "collected_at": "2026-12-24T19:39:02Z"
 }
