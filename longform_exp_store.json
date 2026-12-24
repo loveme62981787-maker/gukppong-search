@@ -2,9 +2,9 @@
  "schema": 1,
  "updated": "2026-12-24",
  "cursor": {
-  "KR": 8,
-  "JP": 8,
-  "TW": 8
+  "KR": 0,
+  "JP": 0,
+  "TW": 0
  },
  "items": {
   "dymrsnOOCps": {
@@ -496508,7 +496508,109 @@
    "lf_country": "KR",
    "lf_basis": "foreign_title",
    "lf_query": "foreigners love Taiwan reaction"
+  },
+  "m1LA26-fz-g": {
+   "id": "m1LA26-fz-g",
+   "title": "Hello Jeju | Solo Travel in Jeju Island, Detailed process for the first timer and budget Hostel",
+   "channel": "It’s me Melisa",
+   "channel_id": "UC1Gwcw9xh_JvJkEZ3laZXvA",
+   "subs": null,
+   "views": 2087,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1760,
+   "published": "2025-09-02",
+   "first_seen": "2026-12-24",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigner Jeju Busan travel vlog"
+  },
+  "V6Pvxxlh2WQ": {
+   "id": "V6Pvxxlh2WQ",
+   "title": "【海外の反応】「日本なんか来るんじゃなかった！」日本旅行を楽しんだ外国人の帰国後がヤバすぎるｗｗ",
+   "channel": "ガチ日本",
+   "channel_id": "UCJJaUG6zSrNSMS617wsXmWA",
+   "subs": null,
+   "views": 21,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 941,
+   "published": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "海外の反応 日本 旅行"
+  },
+  "WvgUVNRYaUQ": {
+   "id": "WvgUVNRYaUQ",
+   "title": "【海外の反応】「究極の文化体験だ…」外国人が日本の旅館に衝撃を受けまくる理由",
+   "channel": "日本びっくり速報【海外の反応】",
+   "channel_id": "UCLc7GqdzeZEo7bVv-pKhDgQ",
+   "subs": null,
+   "views": 39870,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1563,
+   "published": "2026-12-09",
+   "first_seen": "2026-12-24",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "日本 旅行 外國人 體驗"
+  },
+  "omFxEhHOAms": {
+   "id": "omFxEhHOAms",
+   "title": "【海外の反応】「日本旅行は人生最大のミスだった」日本食にハマりすぎた海外ニキ20選！",
+   "channel": "ニッポン初体験",
+   "channel_id": "UC-5jTONHezythcbI0mEdt7g",
+   "subs": null,
+   "views": 11985,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1482,
+   "published": "2026-12-22",
+   "first_seen": "2026-12-24",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "日本 旅行 外國人 體驗"
+  },
+  "QdZgZQ_wTmA": {
+   "id": "QdZgZQ_wTmA",
+   "title": "신기한 경험😳나라 사슴공원 당일치기부터 오사카 팝마트 쇼핑,도톤보리 구경하는 일본여행vlog🛍️POPMART OSAKA JAPAN AND NARA PARK ",
+   "channel": "진격의서우",
+   "channel_id": "UCBLXU-8pnhGI5U_QrpiBQtA",
+   "subs": null,
+   "views": 1123,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 910,
+   "published": "2026-09-01",
+   "first_seen": "2026-12-24",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "일본 소도시 현지 체험 일상"
+  },
+  "x47oN4x5kEo": {
+   "id": "x47oN4x5kEo",
+   "title": "대만 타이중 한달살기 인기 폭발하는 5만원대 가성비 호텔 추천 벌써 세 번째 대만 한달살기 전세금 뺀 1억 다 쓸 때까지 한달살기로 세계여행 중인 40대 부부",
+   "channel": "심지이즈백 simzi",
+   "channel_id": "UCXqCjSqT4YFWVAQfo2Td39A",
+   "subs": null,
+   "views": 33090,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1035,
+   "published": "2024-06-01",
+   "first_seen": "2026-12-24",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "대만 현지 체험 일상 한달살기"
   }
  },
- "collected_at": "2026-12-23T19:41:31Z"
+ "collected_at": "2026-12-24T07:49:55Z"
 }
