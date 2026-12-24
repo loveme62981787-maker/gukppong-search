@@ -25,7 +25,7 @@ MID_MAX_INCL = 779   # 779초 이하까지 제외 (13분 미만 제외, 780초=1
 # index.html 의 absorb 호출 순서(앞이 먼저 합쳐짐). VIDEOS 는 V 의 시작 목록
 ABSORB_ORDER = ["VIDEOS", "VIRAL", "EXPERIENCE", "JP_TOPIC_ITEMS", "GLOBAL_ITEMS", "GLOBAL_ITEMS_JP", "TOPIC_CANDIDATES", "REFERENCE",
                 "BENCHMARK", "ALERTS", "TAIWAN_EXP", "KR_REGIONAL", "LONGFORM_EXP", "CC_VIDEOS"]
-SKIP_FILES = {"hot_shorts.js", "hot_shorts_view.js"}   # 쇼츠 전용 데이터·화면은 보존
+SKIP_FILES = {"hot_shorts.js", "hot_shorts_view.js", "nk_travel.js"}   # 쇼츠·북한여행 전용 데이터·화면은 보존
 MARKER = ".prepare_pages"
 _ASSIGN = re.compile(r"(?:^|;)[ \t]*window\.(\w+)[ \t]*=[ \t]*(?=\[)", re.M)
 _LEN = re.compile(r"^(\d+):([0-5]\d)(?::([0-5]\d))?$")

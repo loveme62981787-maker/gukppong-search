@@ -37,7 +37,7 @@ COUNTRY_KO = {"KR": "한국", "JP": "일본", "TW": "대만"}
 LANG = {"KR": "ko", "JP": "ja", "TW": "zh-Hant"}
 # 사이트가 영상 목록으로 읽는 파일 (이미 있는 ID 판정용). 점수·알림 기록처럼 목록이 아닌 파일은 제외
 SITE_LISTS = ["videos", "experience", "viral", "japan_topics", "global_topics", "global_topics_jp", "topic_candidates", "reference", "benchmark", "alerts",
-              "taiwan_exp", "kr_regional", "cc_videos", "calltoon", "kr_news"]
+              "taiwan_exp", "kr_regional", "cc_videos", "calltoon", "kr_news", "nk_travel"]
 
 # 검색 풀 (q, 길이 구간). medium=4~20분, long=20분 초과 — 12분 이상을 모두 덮으려고 섞는다
 POOL = {
