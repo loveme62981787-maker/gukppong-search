@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -497086,7 +497086,92 @@
    "lf_country": "TW",
    "lf_basis": "foreign_title",
    "lf_query": "外國人 台灣 體驗 第一次"
+  },
+  "gZKegKk6UPc": {
+   "id": "gZKegKk6UPc",
+   "title": "2년만에 다시 온 도쿄여행 vlog🗼 | 인생맛집,팡메종,키티빈티지,나카노,실바니안덕질까지..👩‍❤️‍👨",
+   "channel": "강쥐G",
+   "channel_id": "UCMJiRC8ebr3BM1bqSGy3lXA",
+   "subs": null,
+   "views": 81512,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1713,
+   "published": "2026-05-31",
+   "first_seen": "2026-12-27",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "4YC5LCotezs": {
+   "id": "4YC5LCotezs",
+   "title": "이별하고 혼자 도쿄여행",
+   "channel": "유유정정",
+   "channel_id": "UC_modcCMM1Q8_F18tQZZX4g",
+   "subs": null,
+   "views": 46321,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1703,
+   "published": "2026-12-20",
+   "first_seen": "2026-12-27",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "k419HqOz0cc": {
+   "id": "k419HqOz0cc",
+   "title": "오타꾸 아내와 결혼기념일 여행 행군하기 ㅣ EP.2 후쿠오카",
+   "channel": "진돌",
+   "channel_id": "UCtLTQj-aLL3ov7AYEE2SofA",
+   "subs": null,
+   "views": 726007,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1406,
+   "published": "2024-12-20",
+   "first_seen": "2026-12-27",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "bg-dj6bvuhs": {
+   "id": "bg-dj6bvuhs",
+   "title": "⚠️활주로에 갇히고 시작하는 나혼자 후쿠오카 여행 브이로그. 쇼핑,맛집,더위에 절여진..",
+   "channel": "해시킴",
+   "channel_id": "UCrcn9XpaNhBCKcq20vc5d_A",
+   "subs": null,
+   "views": 166455,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 3316,
+   "published": "2024-06-18",
+   "first_seen": "2026-12-27",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "후쿠오카 도쿄 여행 브이로그"
+  },
+  "Gb0SjYzqfuE": {
+   "id": "Gb0SjYzqfuE",
+   "title": "대만여행 브이로그 🥟12월 날씨 | 타이중 야장 꼬치집 | 녹광계획 멋진 카페 | 타이중 최고의 느좋 장소를  찾아서...★ Taichung vlog",
+   "channel": "잇오용쓰itoyongs",
+   "channel_id": "UC2diR2cgWuyV0CliOhd3WpQ",
+   "subs": null,
+   "views": 4936,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1850,
+   "published": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "타이베이 대만 여행 브이로그"
   }
  },
- "collected_at": "2026-12-26T07:46:53Z"
+ "collected_at": "2026-12-26T18:18:47Z"
 }
