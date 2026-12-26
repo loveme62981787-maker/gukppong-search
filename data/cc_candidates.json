@@ -1180,6 +1180,23 @@
    "title": "Arashiyama Kyoto tour",
    "views": 1246
   },
+  "87Z9M4Bb0KU": {
+   "attempted_at": "2026-12-26T14:54:57Z",
+   "channel": "Annella Nissa",
+   "channel_id": "UCaGopcdjC261whdsyPg3KjA",
+   "country": "일본",
+   "duration_sec": 1126,
+   "error": null,
+   "fail_count": 0,
+   "first_seen": "2026-12-26",
+   "id": "87Z9M4Bb0KU",
+   "length": "18:46",
+   "published": "2023-09-19",
+   "query": "Japan travel vlog",
+   "status": "verified",
+   "title": "Come travel with me to Japan! | Travel Vlog",
+   "views": 97
+  },
   "8JjU8VEEmn4": {
    "attempted_at": "2026-11-14T14:06:12Z",
    "channel": "Ari TV",
@@ -8674,13 +8691,13 @@
    "views": 571
   },
   "oNNeQv9ufao": {
-   "attempted_at": "2026-12-19T14:12:27Z",
+   "attempted_at": "2026-12-26T14:54:57Z",
    "channel": "SlimSync",
    "channel_id": "UCNNxICfDrR9a85nco2flRdg",
    "country": "일본",
    "duration_sec": 723,
    "error": "unavailable",
-   "fail_count": 8,
+   "fail_count": 9,
    "first_seen": "2026-11-04",
    "id": "oNNeQv9ufao",
    "length": "12:03",
@@ -10469,7 +10486,7 @@
    "found": 25
   },
   "대만|Taiwan travel vlog": {
-   "at": "2026-12-24T00:23:09Z",
+   "at": "2026-12-26T14:54:55Z",
    "found": 25
   },
   "대만|Taiwan trip": {
@@ -10493,7 +10510,7 @@
    "found": 25
   },
   "일본|Japan travel vlog": {
-   "at": "2026-12-24T00:23:07Z",
+   "at": "2026-12-26T14:54:52Z",
    "found": 25
   },
   "일본|Japanese culture experience": {
@@ -10529,7 +10546,7 @@
    "found": 25
   },
   "한국|Korea convenience store food": {
-   "at": "2026-12-24T00:23:04Z",
+   "at": "2026-12-26T14:54:50Z",
    "found": 25
   },
   "한국|Korea travel vlog": {
@@ -10553,5 +10570,5 @@
    "found": 25
   }
  },
- "updated": "2026-12-26T05:55:06Z"
+ "updated": "2026-12-26T14:54:58Z"
 }
