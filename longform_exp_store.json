@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -497239,7 +497239,109 @@
    "lf_country": "JP",
    "lf_basis": "foreign_title",
    "lf_query": "日本 旅行 外國人 體驗"
+  },
+  "z_0ssOqRukw": {
+   "id": "z_0ssOqRukw",
+   "title": "\"한국에 도착하자마자 놀랐어요\" 한국 여행 시작하자마자 충격받은 외국인 3분 영상에 동유럽 5만 인구 놀란이유",
+   "channel": "한국투어",
+   "channel_id": "UCX_1aNg58mZE1gqOyXET5Nw",
+   "subs": null,
+   "views": 356,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1359,
+   "published": "2026-12-26",
+   "first_seen": "2026-12-28",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners Korea trip experience"
+  },
+  "pSoBn2GwU5A": {
+   "id": "pSoBn2GwU5A",
+   "title": "\"벨기에에는 없어요\" 한국에만 있는 체험과 음식에 경악하고 푹 빠진 외국인들｜한국기행｜알고e즘",
+   "channel": "EBSCulture (EBS 교양)",
+   "channel_id": "UCl_tB4AqPkkxuYcJQHz6dMw",
+   "subs": null,
+   "views": 6106,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 924,
+   "published": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 여행 체험"
+  },
+  "SfMFkU4Qg2Q": {
+   "id": "SfMFkU4Qg2Q",
+   "title": "요즘 외국인들은 한국 와서 이렇게 돈 번다, 하루 5시간만 일해주면 삼시 세끼 주고 숙박까지 책임져주는 농촌 체험｜한국기행｜#골라듄다큐",
+   "channel": "EBSDocumentary (EBS 다큐)",
+   "channel_id": "UCFCtZJTuJhE18k8IXwmXTYQ",
+   "subs": null,
+   "views": 93002,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 933,
+   "published": "2025-06-07",
+   "first_seen": "2026-12-28",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 여행 체험"
+  },
+  "qtI1lrgPC3Q": {
+   "id": "qtI1lrgPC3Q",
+   "title": "[#한국속으로] 두 외국인들의 1박2일 경주 체험!  천년고도의 도시 '경주'에서 살아보기｜[국내여행] KBS 방송",
+   "channel": "KBS 트래블-걸어서 세계속으로",
+   "channel_id": "UCFw4M1BJYYdN1YtS8SzlDzg",
+   "subs": null,
+   "views": 5519,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1340,
+   "published": "2023-04-14",
+   "first_seen": "2026-12-28",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 시골 체험"
+  },
+  "fjyMyeIEm_o": {
+   "id": "fjyMyeIEm_o",
+   "title": "【海外の反応】「北米では絶対にあり得ない！」カナダで高物価に悩む旅行者が初来日の東京で3分後に衝撃を受けた理由",
+   "channel": "日本に感動した日",
+   "channel_id": "UCpBmu7WhBuNpiA484G3deFg",
+   "subs": null,
+   "views": 2573,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 3205,
+   "published": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 初めて 感動"
+  },
+  "Qx4WDDhXK_I": {
+   "id": "Qx4WDDhXK_I",
+   "title": "英國情侶第一次逛台南娃娃機店就傻眼，店員一直幫忙好感動｜外國人反應 台灣 Claw Machine Taiwan Arcade",
+   "channel": "外國人又來了",
+   "channel_id": "UCG0x5ex3_-g5sNA1IYWc3kw",
+   "subs": null,
+   "views": 530,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 984,
+   "published": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "lf_country": "TW",
+   "lf_basis": "foreign_title",
+   "lf_query": "外國人 台灣 體驗 第一次"
   }
  },
- "collected_at": "2026-12-27T07:43:38Z"
+ "collected_at": "2026-12-27T18:34:51Z"
 }
