@@ -2,9 +2,9 @@
  "schema": 1,
  "updated": "2026-12-29",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -497528,7 +497528,75 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "대만 현지 체험 일상 한달살기"
+  },
+  "dJE3yRpcBa0": {
+   "id": "dJE3yRpcBa0",
+   "title": "“강남이 도쿄 여행객 다 뺏아왔다” 아시아 1등 도시는 일본이 최고라던 영국 남자들 강남대로 걸으며 촬영한 1분 영상에 1억 경악",
+   "channel": "대한해설사",
+   "channel_id": "UCJ-3Goygao2itTQntzNzaGg",
+   "subs": null,
+   "views": 8126,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1260,
+   "published": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "foreigners Korea trip experience"
+  },
+  "ME4PmMFyTTQ": {
+   "id": "ME4PmMFyTTQ",
+   "title": "한국 여행 처음 온 외국인 부부가 명동에서 길거리 음식 먹고 보인 충격적인 반응! 남산타워에서 서울 풍경 보고 감탄한 이유!",
+   "channel": "반가워 한국 : 외국인 K-여행 리뷰",
+   "channel_id": "UCZe9yF42c7rERbNDiPagneQ",
+   "subs": null,
+   "views": 1931,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1173,
+   "published": "2026-09-22",
+   "first_seen": "2026-12-29",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "외국인 한국 여행 체험"
+  },
+  "qF2UBGmA13Y": {
+   "id": "qF2UBGmA13Y",
+   "title": "「頼む前に助けに来てくれるの」初めての東京で、まるで別の人生だと話した理由【海外の反応】5044",
+   "channel": "最高JAPAN",
+   "channel_id": "UCQV-83_qZRSmPeDMOQPljpg",
+   "subs": null,
+   "views": 11843,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 3426,
+   "published": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "tourist Japan local experience"
+  },
+  "jHtM_xNs3Jo": {
+   "id": "jHtM_xNs3Jo",
+   "title": "【外国人の反応】海外女子が日本のネイル＆美容室に行ったら感動の嵐だった！",
+   "channel": "Jason Ray ジェイソンレイ",
+   "channel_id": "UCXd7ZrP2XODZlfrohNG9wzg",
+   "subs": null,
+   "views": 405949,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1799,
+   "published": "2026-02-21",
+   "first_seen": "2026-12-29",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 初めて 感動"
   }
  },
- "collected_at": "2026-12-28T23:29:58Z"
+ "collected_at": "2026-12-29T08:48:19Z"
 }
