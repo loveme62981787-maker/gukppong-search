@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "cursor": {
-  "KR": 4,
-  "JP": 4,
-  "TW": 4
+  "KR": 8,
+  "JP": 8,
+  "TW": 8
  },
  "items": {
   "dymrsnOOCps": {
@@ -497596,7 +497596,58 @@
    "lf_country": "JP",
    "lf_basis": "foreign_title",
    "lf_query": "外国人 日本 初めて 感動"
+  },
+  "3BUqeUXsQW0": {
+   "id": "3BUqeUXsQW0",
+   "title": "연말 감성 낭낭 3박4일 오사카 브이로그",
+   "channel": "miaoumiya",
+   "channel_id": "UCD3UAnhzrfDVq79ELlRoPhg",
+   "subs": null,
+   "views": 2997,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1134,
+   "published": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "오사카 교토 여행 브이로그"
+  },
+  "wfR3BYuehQ4": {
+   "id": "wfR3BYuehQ4",
+   "title": "오사카 여행 vlog ep.2🇯🇵 | 새벽 4시에 일어난 유니버셜 재팬 오픈런 후기 | 익스프레스 없이 닌텐도 어트랙션 한시간만에 정복 | 반나절 유니버셜 핵심코스 뿌시기",
+   "channel": "깅듀로그",
+   "channel_id": "UCNuiWtqwv-NFHkAoTE1p5wQ",
+   "subs": null,
+   "views": 111921,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 899,
+   "published": "2025-05-17",
+   "first_seen": "2026-12-30",
+   "lf_country": "JP",
+   "lf_basis": "ko_region",
+   "lf_query": "오사카 교토 여행 브이로그"
+  },
+  "qhcXE3a1Mzk": {
+   "id": "qhcXE3a1Mzk",
+   "title": "🇹🇼 4박5일 대만 여행 vlog 1 🧋총 경비 60만원! 💸 여행초보는 이대로만!🌟, 먹으러 간 타이베이 vlog (jmt를 곁들인), 혼여행, 역대급 가성비 숙소 추천 🏨",
+   "channel": "이나리 LEENARI",
+   "channel_id": "UCijddB5L1kCtfyEXpMRqDWg",
+   "subs": null,
+   "views": 123268,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1923,
+   "published": "2026-07-21",
+   "first_seen": "2026-12-30",
+   "lf_country": "TW",
+   "lf_basis": "ko_region",
+   "lf_query": "타이베이 대만 여행 브이로그"
   }
  },
- "collected_at": "2026-12-29T08:48:19Z"
+ "collected_at": "2026-12-29T20:56:46Z"
 }
