@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -497715,7 +497715,41 @@
    "lf_country": "TW",
    "lf_basis": "foreign_title",
    "lf_query": "台灣 外國人 人情味 小吃"
+  },
+  "4-3lY50Yk5s": {
+   "id": "4-3lY50Yk5s",
+   "title": "The beauty of Korea and its Culture shock experienced by foreigners in a visit to Korea #Kinfluencer",
+   "channel": "NIGERIAN KOREAN LOVER",
+   "channel_id": "UCmYN0ZnPMb_ZSlEBigSgA2Q",
+   "subs": null,
+   "views": 798,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1974,
+   "published": "2024-09-08",
+   "first_seen": "2026-12-31",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners Korea trip experience"
+  },
+  "wSSymtxSeMg": {
+   "id": "wSSymtxSeMg",
+   "title": "美國哥哥第一次體驗台北熱門景點 // 外國人超愛體驗釣蝦子(4K)[小貝逛台灣 #234]",
+   "channel": "小貝米漿 Logan Beck",
+   "channel_id": "UCXpbSh6g1ZWHxk-UQv86VzA",
+   "subs": null,
+   "views": 376268,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 980,
+   "published": "2019-08-30",
+   "first_seen": "2026-12-31",
+   "lf_country": "TW",
+   "lf_basis": "foreign_title",
+   "lf_query": "外國人 台灣 體驗 第一次"
   }
  },
- "collected_at": "2026-12-30T08:31:07Z"
+ "collected_at": "2026-12-30T20:25:46Z"
 }
