@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 02:07",
+  "updated": "2026-12-30 11:26",
   "items": [
     {
       "id": "kogl_148978640",
@@ -21,36 +21,55 @@
       "hook": "내년 전통시장 온누리상품권 소비혜택 확대…명절엔 [15%]"
     },
     {
-      "id": "gn_3189216038",
+      "id": "gn_5815505761",
       "category": "economy",
-      "title": "[인생 2막] 국민연금 월 100만원으로 노후를 살 수 있을까",
-      "summary": "강릉뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84ZGp0Snh0U1FDbWdNRVpQZVJjQklOWVlsQWUyNHhraHF4ODAtMGlEUlVvOXJta0twSlBUM0Y3eTRCOVZLXzNvMnY0enpKTTlQbGNpYTFrREUwLWFQVWdLRl9fMjlHT3BNWVFCZXlabw?oc=5",
+      "title": "[비바100] 60세 퇴직해도 국민연금은 65세부터⋯‘소득 크레바스’ 넘으려면",
+      "summary": "브릿지경제 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vWFpFbXdta3dEWXF5Tm1GVjlva2ZOcTJKTVQ1UHFhcFdpUDVtN0hnUEQ4dnlsbFhqMkdGU0NOaGRWZ2FhY19tRTlBbFRWSW9UZDFld1F4Wk0xQQ?oc=5",
       "thumb": "",
-      "source": "강릉뉴스",
+      "source": "브릿지경제",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "badges": [
-        "월 100만원"
+        "60세",
+        "65세"
       ],
-      "score": 89,
-      "hook": "국민연금 월 100만원으로 노후를 살 수 있을까 [월 100만원]"
+      "score": 98,
+      "hook": "60세 퇴직해도 국민연금은 65세부터⋯‘소득 크 [60세]"
     },
     {
-      "id": "gn_7169821471",
+      "id": "gn_1874365356",
       "category": "economy",
-      "title": "KB금융, 국민연금 햇빛발전소 건립에 3억원 지원",
-      "summary": "코리아리포트 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnYlVQVUdUTmNwc2xnLTJpTk5qM2I3WkxvY0NyaVNmc2o1cVprVDdjVnAweEVZcE5iTEpXZ2UyeEJWTld4akxxd050T0pzZV9ZZDRhUzdQNlp3MzlBR1BPSmhiQkhyaFV4SWRyY3p2VDc?oc=5",
+      "title": "월급 400만원 직장인, 내년 국민연금 매달 1만원 더 낸다",
+      "summary": "m.edaily.co.kr 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVFBPNzh2LUVzX1JWWjFybEZKR2d6VEJGNGtyWFZ3UnMxR1dLZXF3OVNDdU1MQ0xaZWpaRlJDZHFXWlpNczE5NzktTU5ZV1R0R2VtVHFkTklzMGZuQ3p4TGtGWk8xQk1TQ251VTB6REgyUlRFeVJsTWxHeDZhREdERg?oc=5",
       "thumb": "",
-      "source": "코리아리포트",
+      "source": "m.edaily.co.kr",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "badges": [
-        "3억원"
+        "400만원",
+        "1만원"
       ],
-      "score": 89,
-      "hook": "KB금융, 국민연금 햇빛발전소 건립에 3억원 지 [3억원]"
+      "score": 98,
+      "hook": "월급 400만원 직장인, 내년 국민연금 매달 1 [400만원]"
+    },
+    {
+      "id": "kogl_148978924",
+      "category": "kogl1",
+      "title": "2027년 공무원 보수 3.9% 인상, 달라지는 수당은?",
+      "summary": "문화체육관광부에서 운영하는 대한민국 정책을 제공하는 포털사이트로 정책뉴스, 정책포커스, 국민이말하는정책, 정책기고, 문화칼럼, 사실은이렇습니다, 멀티미디어뉴스, 보도자료, 브리핑자료, 연설문, 채용정보 등을 서비스합니다.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978924",
+      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/29/540855203cd16327bb18a8bb185d5ade.jpg",
+      "source": "대한민국 정책브리핑",
+      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
+      "published": "2026-12-28",
+      "badges": [
+        "2027년",
+        "3.9%"
+      ],
+      "score": 87,
+      "hook": "2027년 공무원 보수 3.9% 인상, 달라지는 [2027년]"
     },
     {
       "id": "kogl_148978926",
@@ -72,91 +91,63 @@
       "hook": "직장인 세부담 줄인다…소득세 과표구간 상향·식대 [2027년]"
     },
     {
-      "id": "gn_5944405742",
+      "id": "gn_6175673694",
       "category": "economy",
-      "title": "국민연금, 전주에 '햇빛발전소' 설립…지역사회 상생형",
+      "title": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
       "summary": "연합뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IT1dHMEpqTXBTV2xUNVNnR2xJMFh4T0VlSmxOcG01MkZTM2xPcTBBZnBlU1J2dlNTR05zYTh1TVcyZUFBZkVsV1h4V2hVOHNNN1J1M2V5WjNoR1HSAWBBVV95cUxQRXZlUXNSV3ZQdTVwTERPcG5tZ2ZYWXVaMFllSXlyb2wtbkx4RXNUSk9uQnhGaWZzdlhIOHdPUFNKMmVDRVZ2WlhwZHVRMjQ3blJPLVdUQkZvajRlNzdBM2k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZVkc1R0RQQjFRNkdjZ21rNmJkbUJ3YVNVeVlBVUgxdUJocEl4aWd5Q1pqa1o3NURhRHBqWndqS0Z2ZVZiQ1ZsR3lWLVF4V3dwWEJtQ2VCeC0tUlXSAWBBVV95cUxPcFVrWVY2UERhc25XX3IxSEd3NUNRdDJIdnVoTWluelQ3dzhqR0xkaFZiM2ZiWlZMa1RXQVo5Mk9NcldrNEMxYXM5alp6UXJHX2lTMmUxWFFZNjNqN29FTTY?oc=5",
       "thumb": "",
       "source": "연합뉴스",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "badges": [],
       "score": 80,
-      "hook": "국민연금, 전주에 '햇빛발전소' 설립…지역사회 "
+      "hook": "전주대∼서울 시외버스, 내달 11일부터 국민연금"
     },
     {
-      "id": "gn_6088891573",
+      "id": "gn_3500457850",
       "category": "economy",
-      "title": "[새얼굴]신수호 국민연금공단 춘천지사장",
-      "summary": "강원일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTXVPRm9ZQnpKblM2M3NTcGs5aXZXcU5uTXUzSTVTWVpOaW1yWDdVcmtCZjlJNlh4Y3FpZGNjUk55MkxqeGFyNGRtVnhoSzZORlYzX0p5cG9Qc1E?oc=5",
+      "title": "부산銀 \"국민연금, 내년 현물환 달러 매수 월평균 15억弗 추산\"",
+      "summary": "KB Think 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZDVXUWhub3NteFdWdEdkN2czeHJQVndJOS1OVVM4dzNGcGdtX01SNmlqcFVkYlI0bWV1T3A1MVBxVkc3N0lSdnRxU2o5QWhFcThtY2g5NXQ0YnM5UmtHR3Y1NGQ1MWFJOENvOUZaenFRUQ?oc=5",
       "thumb": "",
-      "source": "강원일보",
+      "source": "KB Think",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "badges": [],
       "score": 80,
-      "hook": "신수호 국민연금공단 춘천지사장"
+      "hook": "부산銀 \"국민연금, 내년 현물환 달러 매수 월평"
     },
     {
-      "id": "gn_6477835677",
+      "id": "gn_3900740901",
       "category": "economy",
-      "title": "KB금융, 국민연금공단 태양광발전소 건립 지원",
-      "summary": "재외동포신문 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yanVUNHVQZ3ZmOHIzZFM2aWJOQXNoZ0ZKUXV5QmhYdEpvTTVSdng3MkpuY0xBZThZdWlWM2ZmTGtBRWZKRVNkdlhOT3Bwckh1VUVTVHJiRWVlV29PNUZxSE1nVkFabFg1VG82RA?oc=5",
-      "thumb": "",
-      "source": "재외동포신문",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
-      "badges": [],
-      "score": 80,
-      "hook": "KB금융, 국민연금공단 태양광발전소 건립 지원"
-    },
-    {
-      "id": "gn_6859701102",
-      "category": "economy",
-      "title": "국민연금공단, 지역주민과 함께 만든 'NPS 햇빛발전소' 준공",
-      "summary": "전라일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43OVNQQW9XaHEzRG5idDhzQk1Yc1JnS2l0NnQzVEdBMm9rQ1dNc0dlWmlhZ3dVOGVhcThGVURYeVJFa1ZxdkdQbTMybEJjUThybXpTcnRpUkNfMGZzRmhPdFBqdzVRWHVSWHgtM0I3Z0rSAXBBVV95cUxONzlTUEFvV2hxM0RuYnQ4c0JNWHNSZ0tpdDZ0M1RHQTJva0NXTXNHZVppYWd3VThlYXE4RlVEWHlSRWtWcXZHUG0zMmxCY1E4cm16U3J0aVJDXzBmc0ZoT3RQanc1UVh1Ulh4LTNCN2dK?oc=5",
-      "thumb": "",
-      "source": "전라일보",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
-      "badges": [],
-      "score": 80,
-      "hook": "국민연금공단, 지역주민과 함께 만든 'NPS 햇"
-    },
-    {
-      "id": "gn_4392598752",
-      "category": "economy",
-      "title": "KB금융, 국민연금공단에 ‘NPS 햇빛발전소’ 준공…지역사회 나눔 실천",
+      "title": "건강보험·국민연금 주요 복지정책 논의하는데...검토 시간은 고작 '하루' 안팎",
       "summary": "BBS불교방송 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ieDkwaVhUU0dfM2ItNFZVRG9NNjV3MkpsaURqQWI1WGkweERGcXhjQ0pLN2xMeGROak5LdFZDZ3pnR3U3NnI0d3M3SkpjRzktWnZGcDN5LUhjdHZZYlB4N3N6bGw3Z3J5Zl9J?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IbW5FUU5lUldrTm5NUHo5MEtxdkk1R05vckdPWTR3SFhObXU5bUJwSm5NWGE2U1RJNDVIZWZyWW1vT0pYRWFnUV9kYk8wVklVZ3N4LUF1NF82RTFZZHQwR1FLczhvaTRLQkYw?oc=5",
       "thumb": "",
       "source": "BBS불교방송",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "badges": [],
       "score": 80,
-      "hook": "KB금융, 국민연금공단에 ‘NPS 햇빛발전소’ "
+      "hook": "건강보험·국민연금 주요 복지정책 논의하는데..."
     },
     {
-      "id": "gn_8426475894",
+      "id": "gn_8598518660",
       "category": "economy",
-      "title": "국민연금, 'NPS 햇빛발전소' 준공…\"발전 수익 지역 환원\"",
-      "summary": "뉴시스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVmV4UXJVWHZIYVI5XzJ6ZEdoSHBMZ0NybFVTWnNXdUFnSW1uQ1NXNUpiOTA1VzFGZHljMklFdFNYTHhkY1lzbjA0cldkbTgxWTNTbC0wc1h4VVNiLVA2MjI5TnBMQUZ3ekFENzhGZ2VhRmdzQWhCaNIBeEFVX3lxTE5pVmV4UXJVWHZIYVI5XzJ6ZEdoSHBMZ0NybFVTWnNXdUFnSW1uQ1NXNUpiOTA1VzFGZHljMklFdFNYTHhkY1lzbjA0cldkbTgxWTNTbC0wc1h4VVNiLVA2MjI5TnBMQUZ3ekFENzhGZ2VhRmdzQWhCaA?oc=5",
+      "title": "대구 기초연금 상향, 노인 빈곤 해소한다",
+      "summary": "세명일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wYTdtMTF1U1hNUEpMc1djN0p5ajN3VWV2ZXVEaVREZFdEWTBsQVFHRGtSRnBldzdlaVl5ZDdqd0xvZDEtQVhPVWNGaUo2OFdfTmpaSjZCd0hPdEJtNkxSeWZqaFdwenNzVjlZQUMzMTI?oc=5",
       "thumb": "",
-      "source": "뉴시스",
+      "source": "세명일보",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
       "published": "2026-12-29",
       "badges": [],
       "score": 80,
-      "hook": "국민연금, 'NPS 햇빛발전소' 준공…\"발전 수"
+      "hook": "대구 기초연금 상향, 노인 빈곤 해소한다"
     },
     {
-      "id": "gn_7400063658",
+      "id": "gn_8251820097",
       "category": "economy",
       "title": "[출시 그후] 219만원짜리 아이폰, 케이스 씌우니 317g…아이폰18 프로맥스 소비자 평가는?",
       "summary": "더파워 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -172,18 +163,21 @@
       "hook": "219만원짜리 아이폰, 케이스 씌우니 317g… [219만원]"
     },
     {
-      "id": "gn_1446557109",
+      "id": "gn_4527414039",
       "category": "economy",
-      "title": "‘폴더블 전쟁’ 호기롭게 참전했지만…끝내 갤럭시 못 넘은 아이폰 [2026 스마트폰 결산]",
-      "summary": "매일경제 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mR0o2cEF5c2wxRnIyYzRuWDBrRXNEV2JSMUowb3VUNUx1cU5HWkVfRFdHNGpxUE12ZWJzdVE4Q09BbC1qU3c?oc=5",
+      "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+      "summary": "데이터뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcFNxbzdXa0JqWWlIRk1XaDRSS0dOOGQ1eDZkbWlFOVd0Wm1MYXNZX2tzZmFBRlR2bmJrQmdrTi1VVmZ0bEt5SG9ubl9aRGU1OUVFaTZwZnVoNU1iWnJN?oc=5",
       "thumb": "",
-      "source": "매일경제",
+      "source": "데이터뉴스",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-28",
-      "badges": [],
-      "score": 72,
-      "hook": "‘폴더블 전쟁’ 호기롭게 참전했지만…끝내 갤럭시"
+      "published": "2026-12-29",
+      "badges": [
+        "2027년",
+        "60%"
+      ],
+      "score": 74,
+      "hook": "삼성전자, 2027년 전사 영업이익률 60% 넘 [2027년]"
     },
     {
       "id": "kogl_148978925",
@@ -194,7 +188,7 @@
       "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/29/7b75034f2229a0c6c02059a92c175920.jpg",
       "source": "대한민국 정책브리핑",
       "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "badges": [
         "10년",
         "230.5조 원",
@@ -203,6 +197,22 @@
       ],
       "score": 69,
       "hook": "철도 투자 10년간 230.5조 원 '역대 최대 [10년]"
+    },
+    {
+      "id": "gn_3589928436",
+      "category": "economy",
+      "title": "전남광주, 20조원 통합지원금 활용 시민 의견 듣는다",
+      "summary": "전남일보|진일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXQlRLTmI0bUxYR2FqV0RqTHJodl8xdHd4OUtiQmg3SC1NSXR1VEwySGJ1aHRxOUFDT21YQUVXWXYzVlNvazMwbWZPUDQ2d1VIeXc2MldhM1hteTJ0VmlQeUNmdDlXeV84OEtpZ2dBYw?oc=5",
+      "thumb": "",
+      "source": "전남일보|진일보",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-30",
+      "badges": [
+        "20조원"
+      ],
+      "score": 69,
+      "hook": "전남광주, 20조원 통합지원금 활용 시민 의견  [20조원]"
     },
     {
       "id": "kogl_148978635",
@@ -260,7 +270,21 @@
       "hook": "내년 내일배움카드 AI 직업훈련 대폭 확대…비수 [1만 명]"
     },
     {
-      "id": "gn_7315198376",
+      "id": "gn_6471811573",
+      "category": "economy",
+      "title": "산업용 전기료 인하 부담 누가 지나…발전업계, 전력시장 개편 재검토 촉구",
+      "summary": "직썰 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ma3VZVWlPTlpBZGpXWVpOeDhxdWV2VVRPMjdaejFFNThveDl0MXZFV0YxUkJPRjlWZUE1ZUZETWVKd01CRTZpVVpPRjZFTThJdU1hMVlZZ3RlTVBXVWVXOGxYV0F4ajZ50gFsQVVfeXFMUG5tbDFfU3VESXUzZ1RtY1hHY2JfanFJaDVRVEY2OGlrUmR6cmhFektDZlRLaGVVYm5ueUx6NTY4MlA4RUJhZDNJcVZlSHRQd21kd3BQX0JqajNaVHV6YnBoUWxsM29najVUTHVV?oc=5",
+      "thumb": "",
+      "source": "직썰",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-29",
+      "badges": [],
+      "score": 68,
+      "hook": "산업용 전기료 인하 부담 누가 지나…발전업계, "
+    },
+    {
+      "id": "gn_5279172142",
       "category": "economy",
       "title": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
       "summary": "연합뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -274,7 +298,7 @@
       "hook": "고용보험 기준 '시간'→'소득' 개편…실업급여 "
     },
     {
-      "id": "gn_5871328094",
+      "id": "gn_5864398837",
       "category": "celeb",
       "title": "역대 최고의 한국 축구선수 순위… 1위 손흥민, 2위 차범근, 홍명보는?",
       "summary": "위키트리 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -291,7 +315,7 @@
       "hook": "역대 최고의 한국 축구선수 순위… 1위 손흥민, [1위]"
     },
     {
-      "id": "gn_6262742392",
+      "id": "gn_4738406738",
       "category": "economy",
       "title": "삼성전자 낸드 불황 버팀목은 '기업용 SSD', 전영현 SK하이닉스·마이크론 추격에 1위 수성 부담",
       "summary": "비즈니스포스트 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -307,7 +331,7 @@
       "hook": "삼성전자 낸드 불황 버팀목은 '기업용 SSD', [1위]"
     },
     {
-      "id": "gn_4613752025",
+      "id": "gn_2321700776",
       "category": "economy",
       "title": "2027년부터 전국에 동일하게 적용되던 산업용 전기요금 체계가 지역별 차등 방식으로 전환",
       "summary": "정경시사 FOCUS 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -323,49 +347,33 @@
       "hook": "2027년부터 전국에 동일하게 적용되던 산업용  [2027년]"
     },
     {
-      "id": "gn_1706863164",
-      "category": "economy",
-      "title": "[N2포커스] 반토막 난 삼성전자, 배당락 후 반등할까…목표가 최고 53만원",
-      "summary": "뉴스투데이 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rNmZTUjFtbXd3TWRYdkFpU09YZFNNLVJvZzQwR3hDLVNJbTFLVjFUaFU0R1ZLcEtGSXpkYXdvR0ttNWxtWDB5NkJ5YkRNbzNlSllQclA3WjQyMC1vdlE?oc=5",
-      "thumb": "",
-      "source": "뉴스투데이",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-28",
-      "badges": [
-        "53만원"
-      ],
-      "score": 65,
-      "hook": "반토막 난 삼성전자, 배당락 후 반등할까…목표가 [53만원]"
-    },
-    {
-      "id": "gn_3166600355",
+      "id": "gn_2600443966",
       "category": "celeb",
-      "title": "아이돌 개인 브랜드평판 12월 빅데이터 분석... 1위 방탄소년단 정국 , 2위 방탄소년단 지민, 3위 에스파 카리나",
-      "summary": "핀포인트뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RcWo3RGZ4c2FuLUdra1k3dFBjRzJ1ZTZwZ1VEMHdtM3g4cTZuNzc0cHJRZnZTVnBxRDZxSGExcHVFdDhLb3psd2hpdVdfVjVnVnh0NzQ2TWFBczd4d1p1eUFUNW9Sc2dNaTdkOXQ5a3IzNkk?oc=5",
+      "title": "방탄소년단(BTS) 1위, 12월 스타 브랜드평판 정상..2위 유재석·3위 임영웅",
+      "summary": "브레이크뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9xa2ttV0JVUC1LdDNzRkh5anpjZmlDM2VxcHpITG1iTmdxQkI5bjF1NWQwRmtBcTU5V3pTYjk1ZXBWdw?oc=5",
       "thumb": "",
-      "source": "핀포인트뉴스",
+      "source": "브레이크뉴스",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-28",
+      "published": "2026-12-30",
       "badges": [
         "1위",
         "2위",
         "3위"
       ],
       "score": 64,
-      "hook": "아이돌 개인 브랜드평판 12월 빅데이터 분석.. [1위]"
+      "hook": "방탄소년단 1위, 12월 스타 브랜드평판 정상. [1위]"
     },
     {
-      "id": "gn_5180802020",
+      "id": "gn_5966420720",
       "category": "celeb",
-      "title": "[빅데이터로본다] 가수 2026년 12월 브랜드평판... 1위 방탄소년단, 2위 임영웅, 3위 에이티즈",
+      "title": "[빅데이터로본다] 스타 2026년 12월 브랜드평판... 1위 방탄소년단, 2위 유재석, 3위 임영웅",
       "summary": "일간투데이 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PdmN6U0lkTUs0SHBnZllaXzBsREJ6bDFDZ00xQnZ6Wk5EQjNMdXZWNEFoUElSbEx1RE9LNjJRY2tBVGhZSS1yOFN5V3c1UDkxLWZkc21ycC16MVdKZGRoaXdTY3E0UGtSYWdz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByMkw0SmdaWEpIQXUtQnluUWRmU3ZEZFlYV2FxaEtld2o5MmxOa3loRXZQd3l5d1J2aTZZelBsUmZkVU5vZFNZSzFLMkNXSmlGcGZwSFoxY09qYXFDQldMYU1qbUxRSW1iV0s4?oc=5",
       "thumb": "",
       "source": "일간투데이",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-27",
+      "published": "2026-12-29",
       "badges": [
         "2026년",
         "1위",
@@ -373,10 +381,27 @@
         "3위"
       ],
       "score": 64,
-      "hook": "가수 2026년 12월 브랜드평판... 1위 방 [2026년]"
+      "hook": "스타 2026년 12월 브랜드평판... 1위 방 [2026년]"
     },
     {
-      "id": "gn_2325596401",
+      "id": "kogl_148978943",
+      "category": "kogl1",
+      "title": "내년 소상공인 정책금융 16조 6500억 원 신규 공급",
+      "summary": "내년에 정부가 금융 문턱을 낮추고 성장 기회는 넓히기 위해 소상공인을 대상으로 총 16조 6500억 원 규모의 정책금융을 신규 공급한다. 중소벤처기업부는 29일 '2027년 소상공",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978943",
+      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/29/8c73dacde23a2e6940ca5da12c7a69de.jpg",
+      "source": "대한민국 정책브리핑",
+      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
+      "published": "2026-12-29",
+      "badges": [
+        "6500억 원",
+        "2027년"
+      ],
+      "score": 63,
+      "hook": "내년 소상공인 정책금융 16조 6500억 원 신 [6500억 원]"
+    },
+    {
+      "id": "gn_5985497713",
       "category": "economy",
       "title": "`출범 1년` 기후부, 첫 조직 개편…메가프로젝트 등 56명 증원",
       "summary": "국제신문 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -426,38 +451,69 @@
       "hook": "'청년 AI 첫 일자리' 지원…채용 기업에 1인 [235만 원]"
     },
     {
-      "id": "kogl_148978943",
-      "category": "kogl1",
-      "title": "내년 소상공인 정책금융 16조 6500억 원 신규 공급",
-      "summary": "내년에 정부가 금융 문턱을 낮추고 성장 기회는 넓히기 위해 소상공인을 대상으로 총 16조 6500억 원 규모의 정책금융을 신규 공급한다. 중소벤처기업부는 29일 '2027년 소상공",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978943",
-      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/29/8c73dacde23a2e6940ca5da12c7a69de.jpg",
-      "source": "대한민국 정책브리핑",
-      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-14",
-      "badges": [
-        "6500억 원",
-        "2027년"
-      ],
-      "score": 63,
-      "hook": "내년 소상공인 정책금융 16조 6500억 원 신 [6500억 원]"
+      "id": "gn_1355135328",
+      "category": "economy",
+      "title": "전남광주특별시, 각 권역 순회하며 통합지원금 활용의견 듣는다",
+      "summary": "KBC광주방송 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FVFJfeFVwWlQ5Rm5mNG5rNnhNbjNGY0NveEZNLU1KSm5IRGpwbTVMcG5GSGVMbm5oNGpEM21jVlR6NUpSM3ZjNHhuWXhnV3dfVzBFWWtfS2JFWUNjeGZodg?oc=5",
+      "thumb": "",
+      "source": "KBC광주방송",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-30",
+      "badges": [],
+      "score": 60,
+      "hook": "전남광주특별시, 각 권역 순회하며 통합지원금 활"
     },
     {
-      "id": "gn_5792392183",
+      "id": "gn_2330154934",
       "category": "celeb",
-      "title": "손흥민은 한 시즌 23골, 日 역대 1위는 통산 23골…'0분' 엔도가 떠올린 EPL 10년",
+      "title": "방탄소년단, '팬앤스타' 그룹랭킹 86주 연속 1위…2026년 유종의 미",
+      "summary": "더팩트 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vTV9YVWppZDlkRTFKLXVUcl9MZ3BzSTRtMEJNdW1sNjdIQS1sN0FwSWplWWtwT3lyX2pQZXhyRmFIRTZoVHA2bmJ3Z1VRQzVrUGF6T0N4QjR6Y0ZZVW1fRFRMUQ?oc=5",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/BTS_for_Samsung_Galaxy%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "더팩트",
+      "license": "✅ Wikimedia CC BY 3.0 (사진 출처: Samsung Saudi Arabia)",
+      "published": "2026-12-30",
+      "badges": [
+        "1위",
+        "2026년"
+      ],
+      "score": 58,
+      "hook": "방탄소년단, '팬앤스타' 그룹랭킹 86주 연속  [1위]"
+    },
+    {
+      "id": "gn_7245746716",
+      "category": "celeb",
+      "title": "스타 브랜드평판 12월 1위 방탄소년단…유재석·임영웅 2·3위",
+      "summary": "포인트데일리 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnb1kwWnVmZmNPaDNlUFNyTERNSEpKWTdzNFVvMS1pM3J3M3BiQWFYUjhWQlZ1TzFSY3FfNUZTZVRRaUxzN25GekJvdnZCX3BBSUhQS0ZPb1RPNWZPYXNubDN3Nm45NW5SZzB1ZkhMVzDSAXRBVV95cUxNS0JsOHc2WjdmaE1RbmlBRVNNeFdtQUF3bnJaak8xcEtYbHZYdno4c2dnWlptUDNqUFVEM0VsLVJQMUM1V2R2OFFQcG04RmRoamhwNGpEZFNQUTQ5Z2NBcVRHRno2MWs3Tm9rM001XzY2TUFSMw?oc=5",
+      "thumb": "",
+      "source": "포인트데일리",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-29",
+      "badges": [
+        "월 1위",
+        "3위"
+      ],
+      "score": 58,
+      "hook": "스타 브랜드평판 12월 1위 방탄소년단…유재석· [월 1위]"
+    },
+    {
+      "id": "gn_3189626912",
+      "category": "celeb",
+      "title": "15번 덜 공연하고도 세계 1위…BTS, ‘아리랑’으로 1조원의 벽을 넘었다",
       "summary": "데일리25 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbW9Sc3ZwOXd5eWdsbmV5VjEzTGdRZ2ZlRGlVeHVPUC1kWVhXRmxnaUZJN0NCRlJIVXI0RkR2ZmlFT0xHTUt3c2dkSnlDYktVbHhwbjBsR3FUVThHN3MxZjA1ZktBelhyNk5qSw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NbVkzNndPeG02ZjN0SFpnRm5zSEdWeXdYUzhGQkpCb25MMXI3MWpmTW5IX0hnWVV3T0s1VnNZTURVSUVPcGhxWWdVWUdVclhwNWkyLXJ6RGRYR0dkbWV6Mjg2MUJmOWpuZ055RE93?oc=5",
       "thumb": "",
       "source": "데일리25",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
       "published": "2026-12-27",
       "badges": [
         "1위",
-        "10년"
+        "1조원"
       ],
       "score": 58,
-      "hook": "손흥민은 한 시즌 23골, 日 역대 1위는 통산 [1위]"
+      "hook": "15번 덜 공연하고도 세계 1위…BTS, ‘아리 [1위]"
     },
     {
       "id": "kogl_148978942",
@@ -468,27 +524,41 @@
       "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/29/0022161ce1ecac59594c979831c26512.jpg",
       "source": "대한민국 정책브리핑",
       "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "badges": [],
       "score": 57,
       "hook": "양극화 해소에 현장 목소리 반영…대통령 직속 '"
     },
     {
-      "id": "kogl_148978587",
-      "category": "kogl1",
-      "title": "12월 24일부터 비대면진료가 정식 시행됩니다!",
-      "summary": "문화체육관광부에서 운영하는 대한민국 정책을 제공하는 포털사이트로 정책뉴스, 정책포커스, 국민이말하는정책, 정책기고, 문화칼럼, 사실은이렇습니다, 멀티미디어뉴스, 보도자료, 브리핑자료, 연설문, 채용정보 등을 서비스합니다.",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978587",
-      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/23/598827ba3c28e685be53ae24ce8a5b98.jpg",
-      "source": "대한민국 정책브리핑",
-      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-29",
+      "id": "gn_4116521552",
+      "category": "economy",
+      "title": "베트남에서 아이폰 18 프로 가격이 계속 하락하고 있습니다.",
+      "summary": "Vietnam.vn 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xb1ZwcU40OTBRZkRGU0s4ZGJiU2RLcWFPRG1DYWZkZk5nOHBES0lVcHpmcDEyekhOTEdtc3hBRF81X0wzbDNvVDdGUmFkenY4eTUzQnJuNWc3TUVlOVNTaTZ2Z2F1RGdac3JudzhFSXZBSEdJOFpkdXZB?oc=5",
+      "thumb": "",
+      "source": "Vietnam.vn",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-30",
       "badges": [],
-      "score": 57,
-      "hook": "12월 24일부터 비대면진료가 정식 시행됩니다!"
+      "score": 56,
+      "hook": "베트남에서 아이폰 18 프로 가격이 계속 하락하"
     },
     {
-      "id": "gn_4383107603",
+      "id": "gn_5475697490",
+      "category": "economy",
+      "title": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\"50만전자 가능\"",
+      "summary": "한국경제 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5",
+      "thumb": "",
+      "source": "한국경제",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-29",
+      "badges": [],
+      "score": 56,
+      "hook": "삼성전자 4분기 영업익 '사상 최대' 찍는다…\""
+    },
+    {
+      "id": "gn_8626004756",
       "category": "economy",
       "title": "[2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가 바꾼 AI 패권①",
       "summary": "녹색경제신문 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -502,7 +572,7 @@
       "hook": "삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 "
     },
     {
-      "id": "gn_3375839641",
+      "id": "gn_4083116745",
       "category": "economy",
       "title": "메모리 가격 정점 전망…삼성전자·SK하이닉스, 실적 고점은 다를까",
       "summary": "톱스타뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -514,6 +584,38 @@
       "badges": [],
       "score": 56,
       "hook": "메모리 가격 정점 전망…삼성전자·SK하이닉스, "
+    },
+    {
+      "id": "kogl_148978954",
+      "category": "kogl1",
+      "title": "재생에너지 6.8GW 전력망 접속 앞당긴다…이르면 내년",
+      "summary": "기후에너지환경부는 재생에너지 발전설비 6.8GW를 기존 계획보다 앞당겨 이르면 내년부터 전력망에 연결한다. 또한 늘어나는 재생에너지를 수용하기 위해 오는 2030년까지 전국에 15",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978954",
+      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/29/ac26725f0f5232e9d37013c1bcc568b0.jpg",
+      "source": "대한민국 정책브리핑",
+      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
+      "published": "2026-12-30",
+      "badges": [
+        "2030년"
+      ],
+      "score": 54,
+      "hook": "재생에너지 6.8GW 전력망 접속 앞당긴다…이르 [2030년]"
+    },
+    {
+      "id": "kogl_148978617",
+      "category": "kogl1",
+      "title": "공공기관 174곳 지방이전…내년 하반기부터 혁신도시·세종으로",
+      "summary": "정부가 수도권에 있는 공공기관 174곳을 지방으로 이전하는 제2차 공공기관 지방이전을 내년 하반기부터 본격 추진한다. 이전기관은 12개 혁신도시와 세종을 중심으로 배치하되, 지역별",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978617",
+      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/23/de98ed868f0c4787f47de3a5f8582927.jpg",
+      "source": "대한민국 정책브리핑",
+      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
+      "published": "2026-12-30",
+      "badges": [
+        "10년"
+      ],
+      "score": 54,
+      "hook": "공공기관 174곳 지방이전…내년 하반기부터 혁신 [10년]"
     },
     {
       "id": "kogl_148978957",
@@ -532,55 +634,7 @@
       "hook": "담합 조사 개시 후 1순위로 자진 신고해도 과징 [25%]"
     },
     {
-      "id": "kogl_148978954",
-      "category": "kogl1",
-      "title": "재생에너지 6.8GW 전력망 접속 앞당긴다…이르면 내년",
-      "summary": "기후에너지환경부는 재생에너지 발전설비 6.8GW를 기존 계획보다 앞당겨 이르면 내년부터 전력망에 연결한다. 또한 늘어나는 재생에너지를 수용하기 위해 오는 2030년까지 전국에 15",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978954",
-      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/29/ac26725f0f5232e9d37013c1bcc568b0.jpg",
-      "source": "대한민국 정책브리핑",
-      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-29",
-      "badges": [
-        "2030년"
-      ],
-      "score": 54,
-      "hook": "재생에너지 6.8GW 전력망 접속 앞당긴다…이르 [2030년]"
-    },
-    {
-      "id": "kogl_148978617",
-      "category": "kogl1",
-      "title": "공공기관 174곳 지방이전…내년 하반기부터 혁신도시·세종으로",
-      "summary": "정부가 수도권에 있는 공공기관 174곳을 지방으로 이전하는 제2차 공공기관 지방이전을 내년 하반기부터 본격 추진한다. 이전기관은 12개 혁신도시와 세종을 중심으로 배치하되, 지역별",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978617",
-      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/23/de98ed868f0c4787f47de3a5f8582927.jpg",
-      "source": "대한민국 정책브리핑",
-      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-29",
-      "badges": [
-        "10년"
-      ],
-      "score": 54,
-      "hook": "공공기관 174곳 지방이전…내년 하반기부터 혁신 [10년]"
-    },
-    {
-      "id": "kogl_148978966",
-      "category": "kogl1",
-      "title": "(보도설명)국가 부채비율 개선은 경제성장과 채무관리노력이 함께 반영된 결과입니다",
-      "summary": "2026.12.29 문화일보 「국가 부채비율 41%로 떨어져도 이자부담은 커져 한국 경제 '부채착시'」 보도 관련입니다.자세한 내용은 첨부파일을 참고하여 주시기 바랍니",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978966",
-      "thumb": "https://www.korea.kr/images/event/korea_logo_actually_2024.jpg",
-      "source": "대한민국 정책브리핑",
-      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
-      "published": "2026-12-29",
-      "badges": [
-        "41%"
-      ],
-      "score": 54,
-      "hook": "국가 부채비율 개선은 경제성장과 채무관리노력이  [41%]"
-    },
-    {
-      "id": "gn_6203725510",
+      "id": "gn_3622510849",
       "category": "economy",
       "title": "산업용 전기료 지역별 인하…“현대제철 400億·세아베스틸지주 200億 절감”",
       "summary": "철강금속신문 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -594,11 +648,11 @@
       "hook": "산업용 전기료 지역별 인하…“현대제철 400億·"
     },
     {
-      "id": "gn_6139508619",
+      "id": "gn_1063684364",
       "category": "economy",
       "title": "메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결",
       "summary": "한국방송뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ERS10NkhUS0hTazVvOUZyM2U3QU12OHg5RjJvenF6Sy1CSmZ3aS14Q29BT3dBY2hiUXk3dEpGaVg4eG1ZZnRMVm9YZ09qcVRLQkYyTlNvVXZUbFh1?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJYnlCR2FDdGNfNlcxTXQ2Nm1VOWY0dUl4VlJvWHhiM3dfMVdlZnJiaDdBN2xKNldydW1lUkNFblhEdFV2TlFXMjhzZGlfZTFRNXlsYkpESUxQV3ZMSkE?oc=5",
       "thumb": "",
       "source": "한국방송뉴스",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
@@ -608,21 +662,7 @@
       "hook": "메가프로젝트 지원, 순환경제사회 전환 등 기후부"
     },
     {
-      "id": "gn_4063154080",
-      "category": "economy",
-      "title": "메가프로젝트 지원에 힘 싣는 기후부…조직 개편 단행",
-      "summary": "기후에너지데이터뱅크 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aVHpfUi13Uk1PYXlfUkdjT2lTOFVHdmtRTXZSX0hDY2p6YnFJZjctMTdDMnhKc0I2VVRKMHZqMXRZdXUtZnR3ZDhyUXBGRURRQmZ4Y0hvTGxla05zRmc?oc=5",
-      "thumb": "",
-      "source": "기후에너지데이터뱅크",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
-      "badges": [],
-      "score": 54,
-      "hook": "메가프로젝트 지원에 힘 싣는 기후부…조직 개편 "
-    },
-    {
-      "id": "gn_1361053744",
+      "id": "gn_6184086555",
       "category": "economy",
       "title": "정부, ‘녹색대전환’ 가속화 위해 기후부 조직 대폭 개편…1실 2국 4과 신설",
       "summary": "넷제로뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -636,55 +676,55 @@
       "hook": "정부, ‘녹색대전환’ 가속화 위해 기후부 조직 "
     },
     {
-      "id": "gn_6066833165",
-      "category": "economy",
-      "title": "2027년에 스마트폰을 고르는 것은 어려울 것이다.",
-      "summary": "Vietnam.vn 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2YWRIcnRWRFhvbEFfQ3RFYlM2eDdnOFJDcjItODRUU2NlWXl2SzNiZ2NnOUFhaEp4LUtYcUJQTjBaY3V4S0E1SW0zMG1NRlkycnkxdHBoOWRnTU15MXd2R1lyTjJESEJ4eFE?oc=5",
+      "id": "gn_2648247940",
+      "category": "celeb",
+      "title": "BTS, 빌보드 연말 듀오·그룹 1위 3번째… ‘아리랑’ 음반 판매 1위",
+      "summary": "이뉴스코리아 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUFJSV2RsbjQ2ajNtZHR0a1p2VHJ4VXRDaVN1cExuYUdYaEdVOEsxZXRLZ3hFRjZaZEU2YXBtRVdlUW1WUVhWNGgwMnZNSU0?oc=5",
       "thumb": "",
-      "source": "Vietnam.vn",
+      "source": "이뉴스코리아",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-29",
-      "badges": [
-        "2027년"
-      ],
-      "score": 49,
-      "hook": "2027년에 스마트폰을 고르는 것은 어려울 것이 [2027년]"
-    },
-    {
-      "id": "gn_6792917738",
-      "category": "celeb",
-      "title": "방탄소년단 정국·지민, 아이돌 개인 브랜드평판 1·2위",
-      "summary": "포인트데일리 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91WHFfY1dfLW5iSTU2U0hFOWw4dFl2emNYWXBRbnVDZFRUb1FwWEthVkJ3WUdUdjNoRHUxY0ZwMk1saFNSWjMxX0xRNWdnRkNvalFHal91bllYZl9SazR6X1RoRUNJTXVaMTI4UG9qeHjSAXRBVV95cUxNVWQ0dlBZVzVkVnR6R29vLThOazI5eHJNUjdPYTFTSXM0SFlGbDktTktJWW14OFJBMjJ5SWpmUlV2dUFqNmo1bTVyZGo3OHhOY1ZhYmZWQl9RMVdkclJiYVpOVWlLNEtDcV84MmgxWlRfRnloag?oc=5",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/BTS_for_Samsung_Galaxy%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "포인트데일리",
-      "license": "✅ Wikimedia CC BY 3.0 (사진 출처: Samsung Saudi Arabia)",
-      "published": "2026-12-28",
-      "badges": [
-        "2위"
-      ],
-      "score": 49,
-      "hook": "방탄소년단 정국·지민, 아이돌 개인 브랜드평판  [2위]"
-    },
-    {
-      "id": "gn_4026778201",
-      "category": "celeb",
-      "title": "방탄소년단 진, 크리스마스 함께하고 싶은 스타 1위",
-      "summary": "톱스타뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YSW9BMjZ2aTJIZERRa1J5RHplVFVFeUVpYWZJMWhwN054NENGRE9rY1lRRkNtTnEwczNad2tqM05VTDNDaXpLREhMZm5nbFcxQTRWQlI2MTFtSmdKZ1EzQzdNY21hdXFRS3R1TC13R1BlZw?oc=5",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/BTS_for_Samsung_Galaxy%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "톱스타뉴스",
-      "license": "✅ Wikimedia CC BY 3.0 (사진 출처: Samsung Saudi Arabia)",
-      "published": "2026-12-28",
+      "published": "2026-12-30",
       "badges": [
         "1위"
       ],
       "score": 49,
-      "hook": "방탄소년단 진, 크리스마스 함께하고 싶은 스타  [1위]"
+      "hook": "BTS, 빌보드 연말 듀오·그룹 1위 3번째…  [1위]"
     },
     {
-      "id": "gn_3287194800",
+      "id": "gn_1307403700",
+      "category": "celeb",
+      "title": "에스파 카리나, 세계에서 가장 아름다운 얼굴 2위…K팝 스타 대거 상위권",
+      "summary": "https://www.ppss.kr/ 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByeTR4UG5kb2w2YlBuMGZ5TG45aFg1UW1HRE9fRmgtZGluNTVmNDdZdmM1d1EtRmVBSDFkaTJQeWFxbGxBN01DU243enk1NGN0cjJYMkxDb2NMWWpCejlqOHJZYVQ?oc=5",
+      "thumb": "",
+      "source": "https://www.ppss.kr/",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-30",
+      "badges": [
+        "2위"
+      ],
+      "score": 49,
+      "hook": "에스파 카리나, 세계에서 가장 아름다운 얼굴 2 [2위]"
+    },
+    {
+      "id": "gn_7935067451",
+      "category": "celeb",
+      "title": "방탄소년단 1위 탈환…유재석·임영웅까지 스타 브랜드평판 '빅3'",
+      "summary": "핀포인트뉴스 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41MGgwODUxdnFKODJpMnpLaVFiRHJmTXdCU3kxYjFnRzhMZUloa3dXcmNiSXpPcmF6S0h3ZlRUeXRsSE5TdlZQOTdhMlVpRkVybzVPV0dmQWRwZ1JPaHB6Z2tGOG90S1A2Vy1QbFFnQlFpQ28?oc=5",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/BTS_for_Samsung_Galaxy%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "핀포인트뉴스",
+      "license": "✅ Wikimedia CC BY 3.0 (사진 출처: Samsung Saudi Arabia)",
+      "published": "2026-12-29",
+      "badges": [
+        "1위"
+      ],
+      "score": 49,
+      "hook": "방탄소년단 1위 탈환…유재석·임영웅까지 스타 브 [1위]"
+    },
+    {
+      "id": "gn_5568514793",
       "category": "celeb",
       "title": "'두 배 빠른 속도' 홀란, 손흥민 기록 넘었다...149경기 128골로 EPL 통산 16위",
       "summary": "마니아타임즈 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
@@ -700,66 +740,46 @@
       "hook": "'두 배 빠른 속도' 홀란, 손흥민 기록 넘었다 [16위]"
     },
     {
-      "id": "gn_1733180638",
-      "category": "celeb",
-      "title": "홀란, 손흥민 제치고 EPL 통산 득점 16위…149경기 128골",
-      "summary": "신아일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fb1hBdmFPbzlqbmxLYUh4aG95T25MVklqbnBodk1vU2tyNGU5TnQyQ2hYVXlRYU1vQ19wSEpDV0xrRGNhRm9tYUpMUklielk0X0hQQzZoRVZYNFZ0ZVk3V3dacllHdTFGOUhMSTliUW4?oc=5",
-      "thumb": "",
-      "source": "신아일보",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-27",
-      "badges": [
-        "16위"
-      ],
-      "score": 49,
-      "hook": "홀란, 손흥민 제치고 EPL 통산 득점 16위… [16위]"
-    },
-    {
-      "id": "gn_9091750712",
-      "category": "celeb",
-      "title": "[오피셜] '333경기 127골' 손흥민 결국 추월 당했다...98분당 1골→149경기 128골, 홀란에 PL 통산 득점 16위 내줘",
-      "summary": "인터풋볼 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVQlpRYWszWVBGNjhoMzQyR1N3OTFRVkJ2cFliX09EMXhtT1cwRlNLWS1ETWowN1NMd3hzelZ5OXMyMU5NSFpfRkNON0VQOVczeGo5bFZlRlo1aEc4UXEyWk1WNVJTcHkzb0pkclJPOE1wcVJk?oc=5",
-      "thumb": "",
-      "source": "인터풋볼",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-27",
-      "badges": [
-        "16위"
-      ],
-      "score": 49,
-      "hook": "'333경기 127골' 손흥민 결국 추월 당했다 [16위]"
-    },
-    {
-      "id": "gn_8533979254",
-      "category": "celeb",
-      "title": "[pl.review] 'PL 127골' 손흥민 기록이 괴물에게 깨졌다...‘홀란드 1골 1도움’ 맨시티, 뉴캐슬 2-1 격파→PL 2위 사수!",
-      "summary": "포포투 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTGZ3NnhNMWFNX1ZqdHZrM19UT1EyZHIwcXpYYkRNUFl2Q2FFUDhnMEtvS0NSbTlnbHMzcmF5VGktbVd6R3NQYnVISldVeUZCMUtTZEhycUwzMVQzekpiZlRIM0FCampuMDVDckNQQ1dZUQ?oc=5",
-      "thumb": "",
-      "source": "포포투",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-26",
-      "badges": [
-        "2위"
-      ],
-      "score": 49,
-      "hook": "'PL 127골' 손흥민 기록이 괴물에게 깨졌다 [2위]"
-    },
-    {
-      "id": "kogl_148978964",
+      "id": "kogl_148978983",
       "category": "kogl1",
-      "title": "(법무부 알림) 출입국 홈페이지 개인정보 유출 관련",
-      "summary": "[출입국 홈페이지의 개인정보 유출 관련 추가로 알려드립니다]ㅇ 법무부는 지난 12. 13.(일) 전자여행허가(K-ETA), 12. 14.(월) 비자포털, 하이코리아,",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978964",
-      "thumb": "https://www.korea.kr/images/event/korea_logo_actually_2024.jpg",
+      "title": "복잡했던 반려동물 보험금 청구, 더 간편해집니다!",
+      "summary": "문화체육관광부에서 운영하는 대한민국 정책을 제공하는 포털사이트로 정책뉴스, 정책포커스, 국민이말하는정책, 정책기고, 문화칼럼, 사실은이렇습니다, 멀티미디어뉴스, 보도자료, 브리핑자료, 연설문, 채용정보 등을 서비스합니다.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978983",
+      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/30/0ba157ff58e060a5ca7c402024c0502c.jpg",
+      "source": "대한민국 정책브리핑",
+      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
+      "published": "2026-12-30",
+      "badges": [],
+      "score": 45,
+      "hook": "복잡했던 반려동물 보험금 청구, 더 간편해집니다"
+    },
+    {
+      "id": "kogl_148978984",
+      "category": "kogl1",
+      "title": "양구·횡성·전주 새롭게 태어난다!",
+      "summary": "문화체육관광부에서 운영하는 대한민국 정책을 제공하는 포털사이트로 정책뉴스, 정책포커스, 국민이말하는정책, 정책기고, 문화칼럼, 사실은이렇습니다, 멀티미디어뉴스, 보도자료, 브리핑자료, 연설문, 채용정보 등을 서비스합니다.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978984",
+      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/30/f8700ee04b8af84ddf538fa1952499cd.jpg",
       "source": "대한민국 정책브리핑",
       "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
       "published": "2026-12-29",
       "badges": [],
       "score": 45,
-      "hook": "출입국 홈페이지 개인정보 유출 관련"
+      "hook": "양구·횡성·전주 새롭게 태어난다!"
+    },
+    {
+      "id": "kogl_148978975",
+      "category": "kogl1",
+      "title": "국민 문화예술 현장 경험 늘고, 취향·경험 중심 여가활동 확대",
+      "summary": "문화체육관광부에서 운영하는 대한민국 정책을 제공하는 포털사이트로 정책뉴스, 정책포커스, 국민이말하는정책, 정책기고, 문화칼럼, 사실은이렇습니다, 멀티미디어뉴스, 보도자료, 브리핑자료, 연설문, 채용정보 등을 서비스합니다.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978975",
+      "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/30/a47cac2515717ed54e0076265d2cf57e.jpg",
+      "source": "대한민국 정책브리핑",
+      "license": "✅ 공공누리 제1유형 (사진·본문 상업적 무료)",
+      "published": "2026-12-13",
+      "badges": [],
+      "score": 45,
+      "hook": "국민 문화예술 현장 경험 늘고, 취향·경험 중심"
     },
     {
       "id": "kogl_148978935",
@@ -776,32 +796,32 @@
       "hook": "정부, '휴머노이드 로봇 안전 가이드' 마련…국"
     },
     {
-      "id": "gn_2197708728",
+      "id": "gn_6343408656",
       "category": "economy",
-      "title": "양기욱 전 산업부 실장, 한전 사장 취업심사 통과…인선 급물살",
-      "summary": "전기신문 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00WEtOOVVHbnhxNzZIdmlwdWNkOUZqYWRPOENRRjhTMHE2Mmc0MGV6bTRMZlUxYmgycEQxYUJuTmZnUTg2NVRSaEFHWmpTNWQ5VjNGakpYZ1Z5eGpnUUd3UzJMV0FUSFZwcF94MdIBcEFVX3lxTE9hSWVXMHZqMk9LSVNEZjU0STAtUi1JRzBSQlBWV0JmVDdMWVhfSzBrdk12RU9mRFdwMHF0TjRWbmRSdEJlVUxDMzdoTlU0YXUzQzlrcmtVNVdkWGVwVzJTaG5wMFlDUGJFSzdoOW14Wmo?oc=5",
+      "title": "[기자의 눈] 반복되는 에너지 신년기획, 내후년에는 달라지길",
+      "summary": "기후에너지데이터뱅크 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02aDY4LTcteGExM3dBcTdJV2hnYWgwTHd4dUVpSEp2X3VBY18xWTVZeHl0SXhjWWpSVHhDclRpZ1gwdF9kcTBlV1ZZUFR2Q3ktdkhBaHJsS24xVnRycWc?oc=5",
       "thumb": "",
-      "source": "전기신문",
+      "source": "기후에너지데이터뱅크",
+      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
+      "published": "2026-12-30",
+      "badges": [],
+      "score": 40,
+      "hook": "반복되는 에너지 신년기획, 내후년에는 달라지길"
+    },
+    {
+      "id": "gn_5447384289",
+      "category": "economy",
+      "title": "[2026 키워드-칩플레이션] 반도체 호황의 그늘, 가전·모바일 덮친 원가 부담",
+      "summary": "FETV 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4Tnk0MUlqWkgtZXk4ZEFXTmc5a3FDcVpWQmk4enVDZEQyMWdtUEFDd3AwN0pDTlVYcHhVazBtYTkxenZLUmkxenlXMUdhWGtQbVdlOXhGdVAwdWl1UDBkZDRXMi1GOEY1?oc=5",
+      "thumb": "",
+      "source": "FETV",
       "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
       "published": "2026-12-29",
       "badges": [],
       "score": 40,
-      "hook": "양기욱 전 산업부 실장, 한전 사장 취업심사 통"
-    },
-    {
-      "id": "gn_3795414214",
-      "category": "economy",
-      "title": "김태성 “쿠바 사태 영향 제한적… 내년 코스피 5500~5700선 분기점”",
-      "summary": "천지일보 보도 · 핵심 숫자/팩트를 추출해 음슴체 비교 대본 및 자체 뉴스 브리핑 카드로 안전 제작",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9saTNSZC1GdTltRk9GemJuMDMtS2RldjFQdmJRZldCcXZTWEcxNWVIalQ1cElEQnZTUFY2M2pZblQzMVpXRmphemYtTTFVLS1lY3JCUTVJS2loZHZoQjEtS2twaFNYZDRpbXc?oc=5",
-      "thumb": "",
-      "source": "천지일보",
-      "license": "🛡 팩트·숫자만 추출 (자체 인용카드 + Pixabay 스톡 사용)",
-      "published": "2026-12-28",
-      "badges": [],
-      "score": 40,
-      "hook": "김태성 “쿠바 사태 영향 제한적… 내년 코스피 "
+      "hook": "[2026 키워드"
     }
   ]
 }
