@@ -2,9 +2,9 @@
  "schema": 1,
  "updated": "2027-01-01",
  "cursor": {
-  "KR": 0,
-  "JP": 0,
-  "TW": 0
+  "KR": 4,
+  "JP": 4,
+  "TW": 4
  },
  "items": {
   "dymrsnOOCps": {
@@ -530984,7 +530984,75 @@
    "lf_country": "TW",
    "lf_basis": "ko_region",
    "lf_query": "대만 현지 체험 일상 한달살기"
+  },
+  "kCspfXHz7pU": {
+   "id": "kCspfXHz7pU",
+   "title": "Why Foreigners Visit Two Beauty Stores in One Seoul Trip",
+   "channel": "샤론의 해외반응",
+   "channel_id": "UCdSkIbsscRRoUlxtv6keqGg",
+   "subs": null,
+   "views": 6,
+   "country": "한국",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1314,
+   "published": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "lf_country": "KR",
+   "lf_basis": "foreign_title",
+   "lf_query": "foreigners Korea trip experience"
+  },
+  "VwnHG3jSw5w": {
+   "id": "VwnHG3jSw5w",
+   "title": "【海外の反応】「なぜ日本にしかないの!?」日本のコンビニを体験した外国人が帰国後に母国の棚を見て絶望w",
+   "channel": "日本のリアル",
+   "channel_id": "UCI_ILPv1P-TEzwqE2kBcw8A",
+   "subs": null,
+   "views": 28451,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1152,
+   "published": "2026-12-27",
+   "first_seen": "2027-01-01",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 旅行 体験"
+  },
+  "ekrhSTWsA8E": {
+   "id": "ekrhSTWsA8E",
+   "title": "【海外の反応】「25年間、損してた…」アメリカ人姉妹が、東京の鉄板焼きで急に悲しくなってしまった理由#海外の反応 #日本旅行 #外国人観光客.",
+   "channel": "【海外の反応】ロマンJPレビュー",
+   "channel_id": "UCsjwDQJlnxfpfCuM_A3bzcA",
+   "subs": null,
+   "views": 304,
+   "country": "일본",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 1180,
+   "published": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "lf_country": "JP",
+   "lf_basis": "foreign_title",
+   "lf_query": "外国人 日本 旅行 体験"
+  },
+  "F2tcgCBcUeQ": {
+   "id": "F2tcgCBcUeQ",
+   "title": "【香港 vs 台灣】香港廟街「觀光陷阱？老實說只有五分」…另一群外國人逛台灣夜市：「這是我這輩子吃過最好吃的」",
+   "channel": "為什麼是台灣 Why Taiwan",
+   "channel_id": "UCyhasJqX1l0sAc0jktRVXaA",
+   "subs": null,
+   "views": 11634,
+   "country": "대만",
+   "section": "longform_exp",
+   "length": null,
+   "duration_sec": 860,
+   "published": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "lf_country": "TW",
+   "lf_basis": "foreign_title",
+   "lf_query": "外國人 台灣 體驗 第一次"
   }
  },
- "collected_at": "2026-12-31T20:40:39Z"
+ "collected_at": "2027-01-01T08:52:54Z"
 }
